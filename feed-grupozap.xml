@@ -6,10 +6,159 @@
     <Provider>Casa Imobiliaria ES</Provider>
     <Email>contato@casaimobiliariaes.com.br</Email>
     <ContactName>Casa Imobiliaria ES</ContactName>
-    <PublishDate>2026-11-30T18:28:16</PublishDate>
+    <PublishDate>2026-12-02T01:20:22</PublishDate>
     <Telephone>(27) 3070-4717</Telephone>
   </Header>
   <Listings>
+    <Listing>
+      <ListingID>LE-30925</ListingID>
+      <Title><![CDATA[Locação: Linda cobertura triplex com vista mar em Itapuã- Vila Velha - LE]]></Title>
+      <TransactionType>For Sale</TransactionType>
+      <PublicationType>STANDARD</PublicationType>
+      <DetailViewUrl>https://casaimobiliariaes.com.br/ad/900/</DetailViewUrl>
+      <Media>
+        <Item medium="image" caption="img1" primary="true">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-10-29-at-10.41.04-2.jpeg</Item>
+        <Item medium="image" caption="img2">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-10-29-at-10.41.03-2.jpeg</Item>
+        <Item medium="image" caption="img3">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-10-29-at-10.41.03-3.jpeg</Item>
+        <Item medium="image" caption="img4">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-10-29-at-10.41.03-1.jpeg</Item>
+        <Item medium="image" caption="img5">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-10-29-at-10.41.03.jpeg</Item>
+        <Item medium="image" caption="img6">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-10-29-at-10.41.04-1.jpeg</Item>
+        <Item medium="image" caption="img7">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-10-29-at-10.41.04-4.jpeg</Item>
+        <Item medium="image" caption="img8">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-10-29-at-10.41.07.jpeg</Item>
+        <Item medium="image" caption="img9">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-10-29-at-10.41.04.jpeg</Item>
+        <Item medium="image" caption="img10">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-10-29-at-10.41.05-1.jpeg</Item>
+        <Item medium="image" caption="img11">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-10-29-at-10.41.05-4.jpeg</Item>
+        <Item medium="image" caption="img12">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-10-29-at-10.41.05.jpeg</Item>
+        <Item medium="image" caption="img13">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-10-29-at-10.41.06-1.jpeg</Item>
+        <Item medium="image" caption="img14">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-10-29-at-10.41.06-2.jpeg</Item>
+        <Item medium="image" caption="img15">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-10-29-at-10.41.06.jpeg</Item>
+      </Media>
+      <Details>
+        <UsageType>Residential</UsageType>
+        <PropertyType>Residential / Penthouse</PropertyType>
+        <Description><![CDATA[Uma excelente oportunidade para quem busca espaço, conforto, privacidade e uma localização privilegiada a poucos passos do mar! Localizada na quadra do mar, em Itapoã, uma das regiões mais desejadas de Vila Velha, esta magnífica cobertura triplex possui 206 m² de área privativa, com ambientes amplos, excelente distribuição e uma vista encantadora para o mar. O imóvel conta com 4 quartos, sendo 2 suítes, 2 vagas de garagem e 2 salas que proporcionam ambientes distintos para convivência e momentos de lazer com a família. Com excelente iluminação natural e sol da manhã, a cobertura é montada com armários em marcenaria de excelente qualidade, oferecendo sofisticação, funcionalidade e ótimo aproveitamento dos espaços. Outro grande diferencial é o terraço, um ambiente especial para desfrutar de momentos de descontração, apreciar a vista para o mar e receber familiares e amigos. Diferenciais do imóvel: 206 m² de área privativa; Cobertura triplex; 4 quartos, sendo 2 suítes; 2 vagas de garagem; 2 salas; Sol da manhã; Vista para o mar; Armários em marcenaria de excelente qualidade; Terraço; Imóvel desocupado, pronto para receber seus novos proprietários. Localização privilegiada: Na quadra do mar, em Itapoã, Vila Velha, próximo à praia, restaurantes, supermercados, comércio e serviços. Valor de locação: R$ 7.000,00 Condomínio R$900,00 Uma cobertura diferenciada, ideal para quem valoriza espaço, localização nobre e o privilégio de morar pertinho do mar. Agende sua visita e venha conhecer esta excelente oportunidade em Itapoã! valor do condomínio R$900,00 Ulan Bator CEP]]></Description>
+        <ListPrice currency="BRL">7000</ListPrice>
+        <LivingArea unit="square metres">206</LivingArea>
+        <Bedrooms>4</Bedrooms>
+        <Bathrooms>4</Bathrooms>
+        <Garage type="Parking Space">2</Garage>
+      </Details>
+      <Location displayAddress="Neighborhood">
+        <Country abbreviation="BR">Brasil</Country>
+        <State abbreviation="ES"><![CDATA[Espirito Santo]]></State>
+        <City><![CDATA[Vila Velha]]></City>
+        <Neighborhood><![CDATA[Itapoã]]></Neighborhood>
+        <PostalCode>29100-000</PostalCode>
+      </Location>
+      <ContactInfo>
+        <Name>Casa Imobiliaria ES</Name>
+        <Email>contato@casaimobiliariaes.com.br</Email>
+        <Website>https://casaimobiliariaes.com.br</Website>
+        <Telephone>(27) 3070-4717</Telephone>
+      </ContactInfo>
+    </Listing>
+    <Listing>
+      <ListingID>LE-30905</ListingID>
+      <Title><![CDATA[Apartamento Alto padrão 3 Quartos c/Suíte em JARDIM CAMBURI! - LE]]></Title>
+      <TransactionType>For Sale</TransactionType>
+      <PublicationType>STANDARD</PublicationType>
+      <DetailViewUrl>https://casaimobiliariaes.com.br/ad/apartamento-alto-padrao-3-quartos-c-suite-em-jardim-camburi/</DetailViewUrl>
+      <Media>
+        <Item medium="image" caption="img1" primary="true">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/1.jpg</Item>
+        <Item medium="image" caption="img2">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/2.jpg</Item>
+        <Item medium="image" caption="img3">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/3.jpg</Item>
+        <Item medium="image" caption="img4">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/4.jpg</Item>
+        <Item medium="image" caption="img5">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/5.jpg</Item>
+        <Item medium="image" caption="img6">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/6.jpg</Item>
+        <Item medium="image" caption="img7">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/7.jpg</Item>
+        <Item medium="image" caption="img8">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/8.jpg</Item>
+        <Item medium="image" caption="img9">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/9.jpg</Item>
+        <Item medium="image" caption="img10">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/10.jpg</Item>
+        <Item medium="image" caption="img11">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/11.jpg</Item>
+        <Item medium="image" caption="img12">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/12.jpg</Item>
+        <Item medium="image" caption="img13">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/13.jpg</Item>
+        <Item medium="image" caption="img14">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/14.jpg</Item>
+        <Item medium="image" caption="img15">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/15.jpg</Item>
+        <Item medium="image" caption="img16">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/16.jpg</Item>
+        <Item medium="image" caption="img17">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/17.jpg</Item>
+        <Item medium="image" caption="img18">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/18.jpg</Item>
+      </Media>
+      <Details>
+        <UsageType>Residential</UsageType>
+        <PropertyType>Residential / Apartment</PropertyType>
+        <Description><![CDATA[Apartamento 3 Quartos no Condomínio Alice Palombini – JARDIM CAMBURI Excelente apartamento no Condomínio Alice Palombini, localizado no bairro JARDIM CAMBURI, em Vitoria. O imóvel está pronto para morar e conta com 3 quartos, 2 banheiros sendo 1 com suíte, sala, varanda ampla e 2 vagas de garagem (coberta). O condomínio oferece uma estrutura completa de lazer e comodidade, com piscinas, playground, sauna, churrasqueira e salão de festas gourmet. Conta ainda com 2 elevadores, portaria e segurança 24 horas, proporcionando mais conforto e tranquilidade aos moradores. A localização é um dos destaques, com fácil acesso a farmácias, supermercados, praças, escolas e aos principais comércios e serviços da região, facilitando a rotina e garantindo praticidade no dia a dia. Entre em contato e agende sua visita para conhecer este imóvel! AND]]></Description>
+        <ListPrice currency="BRL">1300000</ListPrice>
+        <LivingArea unit="square metres">80</LivingArea>
+        <Bedrooms>3</Bedrooms>
+        <Bathrooms>2</Bathrooms>
+        <Garage type="Parking Space">2</Garage>
+      </Details>
+      <Location displayAddress="Neighborhood">
+        <Country abbreviation="BR">Brasil</Country>
+        <State abbreviation="ES"><![CDATA[Espirito Santo]]></State>
+        <City><![CDATA[Vitória]]></City>
+        <Neighborhood><![CDATA[Jardim Camburi]]></Neighborhood>
+        <PostalCode>29160-000</PostalCode>
+      </Location>
+      <ContactInfo>
+        <Name>Casa Imobiliaria ES</Name>
+        <Email>contato@casaimobiliariaes.com.br</Email>
+        <Website>https://casaimobiliariaes.com.br</Website>
+        <Telephone>(27) 3070-4717</Telephone>
+      </ContactInfo>
+    </Listing>
+    <Listing>
+      <ListingID>LE-30857</ListingID>
+      <Title><![CDATA[APARTAMENTO À VENDA 2 QUARTOS/SUÍTE – ED. MONTE VERDE - LE]]></Title>
+      <TransactionType>For Sale</TransactionType>
+      <PublicationType>STANDARD</PublicationType>
+      <DetailViewUrl>https://casaimobiliariaes.com.br/ad/apartamento-a-venda-2-quartos-suite-ed-monte-verde/</DetailViewUrl>
+      <Media>
+        <Item medium="image" caption="img1" primary="true">https://casaimobiliariaes.com.br/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-30-at-16.46.09.jpeg</Item>
+        <Item medium="image" caption="img2">https://casaimobiliariaes.com.br/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-30-at-16.46.14-3.jpeg</Item>
+        <Item medium="image" caption="img3">https://casaimobiliariaes.com.br/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-30-at-16.46.12-1.jpeg</Item>
+        <Item medium="image" caption="img4">https://casaimobiliariaes.com.br/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-30-at-16.46.12.jpeg</Item>
+        <Item medium="image" caption="img5">https://casaimobiliariaes.com.br/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-30-at-16.46.14-2.jpeg</Item>
+        <Item medium="image" caption="img6">https://casaimobiliariaes.com.br/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-30-at-16.46.14-1.jpeg</Item>
+        <Item medium="image" caption="img7">https://casaimobiliariaes.com.br/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-30-at-16.46.15-2.jpeg</Item>
+        <Item medium="image" caption="img8">https://casaimobiliariaes.com.br/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-30-at-16.46.15.jpeg</Item>
+        <Item medium="image" caption="img9">https://casaimobiliariaes.com.br/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-30-at-16.46.15-1.jpeg</Item>
+        <Item medium="image" caption="img10">https://casaimobiliariaes.com.br/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-30-at-16.46.13.jpeg</Item>
+        <Item medium="image" caption="img11">https://casaimobiliariaes.com.br/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-30-at-16.46.12-2.jpeg</Item>
+        <Item medium="image" caption="img12">https://casaimobiliariaes.com.br/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-30-at-16.46.14.jpeg</Item>
+        <Item medium="image" caption="img13">https://casaimobiliariaes.com.br/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-30-at-16.46.13-1.jpeg</Item>
+        <Item medium="image" caption="img14">https://casaimobiliariaes.com.br/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-30-at-16.46.13-2.jpeg</Item>
+        <Item medium="image" caption="img15">https://casaimobiliariaes.com.br/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-30-at-16.46.09-2.jpeg</Item>
+        <Item medium="image" caption="img16">https://casaimobiliariaes.com.br/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-30-at-16.46.10.jpeg</Item>
+        <Item medium="image" caption="img17">https://casaimobiliariaes.com.br/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-30-at-16.46.10-2.jpeg</Item>
+        <Item medium="image" caption="img18">https://casaimobiliariaes.com.br/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-30-at-16.46.10-3.jpeg</Item>
+        <Item medium="image" caption="img19">https://casaimobiliariaes.com.br/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-30-at-16.46.10-4.jpeg</Item>
+        <Item medium="image" caption="img20">https://casaimobiliariaes.com.br/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-30-at-16.46.11.jpeg</Item>
+      </Media>
+      <Details>
+        <UsageType>Residential</UsageType>
+        <PropertyType>Residential / Apartment</PropertyType>
+        <Description><![CDATA[APARTAMENTO À VENDA 2 QUARTOS/SUÍTE – ED. MONTE VERDE | ITAPUÃ – VILA VELHA Excelente oportunidade para quem busca conforto, sofisticação e uma vista privilegiada para o mar! Apartamento em andar alto, com sol da manhã e uma maravilhosa vista para o mar, proporcionando ambientes agradáveis, bem iluminados e ventilados. Características do imóvel: &#8211; 2 quartos, sendo 1 suíte; &#8211; Sala ampla para dois ambientes; &#8211; Varanda com vista para o mar; &#8211; Cozinha integrada à área de serviço; &#8211; Sol da manhã; &#8211; Andar alto; &#8211; 1 vaga de garagem coberta. Condomínio com lazer completo na cobertura! Uma área de lazer diferenciada, com uma vista maravilhosa, oferecendo: &#8211; Mini mercado autônomo; &#8211; Academia; &#8211; Pub; &#8211; Sala de jogos; &#8211; Sauna; &#8211; Piscina; &#8211; Churrasqueira; &#8211; Salão de festas; &#8211; Espaço gourmet; &#8211; Brinquedoteca. More em uma localização privilegiada de Itapuã, em um condomínio que reúne conforto, lazer e uma vista incrível. Não perca essa oportunidade de morar bem e desfrutar de uma vista espetacular todos os dias! Entre em contato e agende sua visita. LG/BOM]]></Description>
+        <ListPrice currency="BRL">860000</ListPrice>
+        <LivingArea unit="square metres">60</LivingArea>
+        <Bedrooms>2</Bedrooms>
+        <Bathrooms>1</Bathrooms>
+        <Garage type="Parking Space">1</Garage>
+      </Details>
+      <Location displayAddress="Neighborhood">
+        <Country abbreviation="BR">Brasil</Country>
+        <State abbreviation="ES"><![CDATA[Espirito Santo]]></State>
+        <City><![CDATA[Vila Velha]]></City>
+        <Neighborhood><![CDATA[Itapoã]]></Neighborhood>
+        <PostalCode>29100-000</PostalCode>
+      </Location>
+      <ContactInfo>
+        <Name>Casa Imobiliaria ES</Name>
+        <Email>contato@casaimobiliariaes.com.br</Email>
+        <Website>https://casaimobiliariaes.com.br</Website>
+        <Telephone>(27) 3070-4717</Telephone>
+      </ContactInfo>
+    </Listing>
     <Listing>
       <ListingID>LE-30830</ListingID>
       <Title><![CDATA[Oportunidade 2 quartos com suíte, closet e varanda em Valparaiso. - LE]]></Title>
@@ -88,7 +237,7 @@
         <UsageType>Residential</UsageType>
         <PropertyType>Residential / Apartment</PropertyType>
         <Description><![CDATA[Apartamento no Condomínio Parque Valence O apartamento conta com 2 quartos, sala, cozinha e banheiro, além de acabamento amadeirado na sala e nos quartos, trazendo um toque aconchegante aos ambientes. Possui sol intermediário, garantindo boa iluminação natural e conforto térmico, além de ventilação cruzada. O condomínio oferece uma área de lazer para toda a família, com churrasqueira, salão de festas, playground e piscinas adulto e infantil. Conta ainda com portaria 24 horas e câmeras de segurança em todo o condomínio, proporcionando mais tranquilidade e segurança aos moradores. Localizado em Balneário de Carapebus, o imóvel oferece praticidade no dia a dia, com comércios e praias nas proximidades, ideal para quem busca conforto, lazer e qualidade de vida. Agende sua visita e venha conhecer! VIK]]></Description>
-        <ListPrice currency="BRL">260000</ListPrice>
+        <ListPrice currency="BRL">240000</ListPrice>
         <Bedrooms>2</Bedrooms>
         <Bathrooms>1</Bathrooms>
         <Garage type="Parking Space">1</Garage>
@@ -515,58 +664,6 @@
       </ContactInfo>
     </Listing>
     <Listing>
-      <ListingID>LE-21453</ListingID>
-      <Title><![CDATA[2 quartos com suíte em Jacaraipe – garagem coberta, Elevador e piscina - LE]]></Title>
-      <TransactionType>For Sale</TransactionType>
-      <PublicationType>STANDARD</PublicationType>
-      <DetailViewUrl>https://casaimobiliariaes.com.br/ad/2-quartos-com-suite-em-jacaraipe-garagem-coberta-elevador-e-piscina/</DetailViewUrl>
-      <Media>
-        <Item medium="image" caption="img1" primary="true">https://casaimobiliariaes.com.br/wp-content/uploads/2026/08/7c5b7838-555e-401a-abc5-e81cd6b88aeb.jpg</Item>
-        <Item medium="image" caption="img2">https://casaimobiliariaes.com.br/wp-content/uploads/2026/08/3dc9fb8e-5ab2-48e1-b4c5-a7cf37d85fa4.jpg</Item>
-        <Item medium="image" caption="img3">https://casaimobiliariaes.com.br/wp-content/uploads/2026/08/5113aedf-196d-47fb-bf5f-000541783984.jpg</Item>
-        <Item medium="image" caption="img4">https://casaimobiliariaes.com.br/wp-content/uploads/2026/08/40db828b-80fe-4cfa-b810-71dca8d3db65.jpg</Item>
-        <Item medium="image" caption="img5">https://casaimobiliariaes.com.br/wp-content/uploads/2026/08/ec56feb0-dd7e-40d3-882b-df21fc48a7cf.jpg</Item>
-        <Item medium="image" caption="img6">https://casaimobiliariaes.com.br/wp-content/uploads/2026/08/209094c0-a70b-4c48-bf98-7054e376cc82.jpg</Item>
-        <Item medium="image" caption="img7">https://casaimobiliariaes.com.br/wp-content/uploads/2026/08/8d6a4941-578d-478b-a7b1-95dcbbd1422b.jpg</Item>
-        <Item medium="image" caption="img8">https://casaimobiliariaes.com.br/wp-content/uploads/2026/08/4a86dec6-f028-4914-ba65-9aa27d90d6dc.jpg</Item>
-        <Item medium="image" caption="img9">https://casaimobiliariaes.com.br/wp-content/uploads/2026/08/cfd2b1e2-4b52-4cc0-9165-92ebfd62d7d5.jpg</Item>
-        <Item medium="image" caption="img10">https://casaimobiliariaes.com.br/wp-content/uploads/2026/08/455805c9-d24b-4f81-aac6-101afd3fa9e1.jpg</Item>
-        <Item medium="image" caption="img11">https://casaimobiliariaes.com.br/wp-content/uploads/2026/08/326ba5d5-cf3a-4acf-8f2c-17e6ef2a370f.jpg</Item>
-        <Item medium="image" caption="img12">https://casaimobiliariaes.com.br/wp-content/uploads/2026/08/f7d42e93-f3ec-4801-8bd6-f0b3a220c453.jpg</Item>
-        <Item medium="image" caption="img13">https://casaimobiliariaes.com.br/wp-content/uploads/2026/08/8c562752-fbcb-489d-93fe-7a3801fd4d16.jpg</Item>
-        <Item medium="image" caption="img14">https://casaimobiliariaes.com.br/wp-content/uploads/2026/08/3acf6b4a-ca4a-44d6-bd0b-42e110823430.jpg</Item>
-        <Item medium="image" caption="img15">https://casaimobiliariaes.com.br/wp-content/uploads/2026/08/c47b61ec-d24d-42dd-bd85-a61cb5c68a06.jpg</Item>
-        <Item medium="image" caption="img16">https://casaimobiliariaes.com.br/wp-content/uploads/2026/08/103fd958-5460-4499-a50a-01a2a4b0308a.jpg</Item>
-        <Item medium="image" caption="img17">https://casaimobiliariaes.com.br/wp-content/uploads/2026/08/51be83b4-1875-42f2-b9f0-c567f1f147a8.jpg</Item>
-        <Item medium="image" caption="img18">https://casaimobiliariaes.com.br/wp-content/uploads/2026/08/ae3c7d73-3c34-4d04-b614-d1a083d7e2e7.jpg</Item>
-        <Item medium="image" caption="img19">https://casaimobiliariaes.com.br/wp-content/uploads/2026/08/cd0e6f43-9c69-4da9-9af8-bc489ad65ecf.jpg</Item>
-        <Item medium="image" caption="img20">https://casaimobiliariaes.com.br/wp-content/uploads/2026/08/e52d3635-a815-4010-b33f-7a48367effc2.jpg</Item>
-      </Media>
-      <Details>
-        <UsageType>Residential</UsageType>
-        <PropertyType>Residential / Apartment</PropertyType>
-        <Description><![CDATA[Edifício Alfredo de Tassi Apartamento com 2 quartos, sendo um suíte, bem arejados, ambos com ar-condicionado, varanda com vista para o mar de Jacaraípe, sala ampla para dois ambientes, cozinha com armários e fogão, banheiro e área de serviço. Unidade com sol da manhã e excelente ventilação, proporcionando mais conforto e abundante iluminação natural em todos os ambientes. Reformado recentemente, com porcelanato Bianco Gres 90 x 90 cm em todos os ambientes, portas em madeira maciça, cozinha com pia e bancada em quartzito natural Botanic Green, banheiros com pia em mármore Super White e box. O condomínio é fechado e conta com piscina, elevadores e portaria eletrônica, garantindo mais segurança, conforto e tranquilidade para toda a família. Localizado em rua tranquila e residencial, próximo a mercados, escolas e comércios em geral, com fácil acesso ao transporte público e na quadra do mar de Jacaraípe. Agende sua visita e venha conhecer! FRAN]]></Description>
-        <ListPrice currency="BRL">450000</ListPrice>
-        <LivingArea unit="square metres">77</LivingArea>
-        <Bedrooms>2</Bedrooms>
-        <Bathrooms>1</Bathrooms>
-        <Garage type="Parking Space">1</Garage>
-      </Details>
-      <Location displayAddress="Neighborhood">
-        <Country abbreviation="BR">Brasil</Country>
-        <State abbreviation="ES"><![CDATA[Espirito Santo]]></State>
-        <City><![CDATA[Serra]]></City>
-        <Neighborhood><![CDATA[Estância Monazítica]]></Neighborhood>
-        <PostalCode>29160-000</PostalCode>
-      </Location>
-      <ContactInfo>
-        <Name>Casa Imobiliaria ES</Name>
-        <Email>contato@casaimobiliariaes.com.br</Email>
-        <Website>https://casaimobiliariaes.com.br</Website>
-        <Telephone>(27) 3070-4717</Telephone>
-      </ContactInfo>
-    </Listing>
-    <Listing>
       <ListingID>LE-30563</ListingID>
       <Title><![CDATA[Excelente apartamento 2 quartos com varanda no Reserva do Parque - LE]]></Title>
       <TransactionType>For Sale</TransactionType>
@@ -953,6 +1050,20 @@
         <Item medium="image" caption="img4">https://casaimobiliariaes.com.br/wp-content/uploads/2026/11/cc95efc0-d2d0-4e4a-95b5-a74803788848.jpeg</Item>
         <Item medium="image" caption="img5">https://casaimobiliariaes.com.br/wp-content/uploads/2026/11/da93dc69-0577-4884-ab76-e47001d3bd9f.jpeg</Item>
         <Item medium="image" caption="img6">https://casaimobiliariaes.com.br/wp-content/uploads/2026/11/c11c8e27-3cd8-4d79-a828-7113ec4185ee.jpeg</Item>
+        <Item medium="image" caption="img7">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-01-at-11.05.04.jpeg</Item>
+        <Item medium="image" caption="img8">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-01-at-11.05.05.jpeg</Item>
+        <Item medium="image" caption="img9">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-01-at-lll.jpeg</Item>
+        <Item medium="image" caption="img10">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-01-at-11.05.06.jpeg</Item>
+        <Item medium="image" caption="img11">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-01-at-11.05.08.jpeg</Item>
+        <Item medium="image" caption="img12">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-01-at-11.05.08llll.jpeg</Item>
+        <Item medium="image" caption="img13">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-01-at-11.05.08hhhh.jpeg</Item>
+        <Item medium="image" caption="img14">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-01-at-11.05.09.jpeg</Item>
+        <Item medium="image" caption="img15">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-01-at-11.05.08-1.jpeg</Item>
+        <Item medium="image" caption="img16">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-01-at-11.05.06-1.jpeg</Item>
+        <Item medium="image" caption="img17">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-01-at-uuuu.jpeg</Item>
+        <Item medium="image" caption="img18">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/jjjjj.jpeg</Item>
+        <Item medium="image" caption="img19">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-01-at-11.05.05-1.jpeg</Item>
+        <Item medium="image" caption="img20">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-01-at-11.05.03.jpeg</Item>
       </Media>
       <Details>
         <UsageType>Residential</UsageType>
@@ -1976,26 +2087,28 @@
       <PublicationType>STANDARD</PublicationType>
       <DetailViewUrl>https://casaimobiliariaes.com.br/ad/linda-casa-duplex-a-200m-da-praia-de-manguinhos/</DetailViewUrl>
       <Media>
-        <Item medium="image" caption="img1" primary="true">https://casaimobiliariaes.com.br/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-12-at-19.35.39-3.jpeg</Item>
-        <Item medium="image" caption="img2">https://casaimobiliariaes.com.br/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-12-at-19.35.40-2.jpeg</Item>
-        <Item medium="image" caption="img3">https://casaimobiliariaes.com.br/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-12-at-19.35.40.jpeg</Item>
-        <Item medium="image" caption="img4">https://casaimobiliariaes.com.br/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-12-at-19.35.40-1.jpeg</Item>
-        <Item medium="image" caption="img5">https://casaimobiliariaes.com.br/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-12-at-19.35.41-1.jpeg</Item>
-        <Item medium="image" caption="img6">https://casaimobiliariaes.com.br/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-12-at-19.35.39-1.jpeg</Item>
-        <Item medium="image" caption="img7">https://casaimobiliariaes.com.br/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-12-at-19.35.39-2.jpeg</Item>
-        <Item medium="image" caption="img8">https://casaimobiliariaes.com.br/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-12-at-19.35.35.jpeg</Item>
-        <Item medium="image" caption="img9">https://casaimobiliariaes.com.br/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-12-at-19.35.39.jpeg</Item>
-        <Item medium="image" caption="img10">https://casaimobiliariaes.com.br/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-12-at-19.35.37.jpeg</Item>
-        <Item medium="image" caption="img11">https://casaimobiliariaes.com.br/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-12-at-19.35.37-2.jpeg</Item>
-        <Item medium="image" caption="img12">https://casaimobiliariaes.com.br/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-12-at-19.35.38-2.jpeg</Item>
-        <Item medium="image" caption="img13">https://casaimobiliariaes.com.br/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-12-at-19.35.38-3.jpeg</Item>
-        <Item medium="image" caption="img14">https://casaimobiliariaes.com.br/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-12-at-19.35.36.jpeg</Item>
+        <Item medium="image" caption="img1" primary="true">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-01-at-16.53.47.jpeg</Item>
+        <Item medium="image" caption="img2">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-01-at-16.53.46.jpeg</Item>
+        <Item medium="image" caption="img3">https://casaimobiliariaes.com.br/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-12-at-19.35.39-3.jpeg</Item>
+        <Item medium="image" caption="img4">https://casaimobiliariaes.com.br/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-12-at-19.35.40-2.jpeg</Item>
+        <Item medium="image" caption="img5">https://casaimobiliariaes.com.br/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-12-at-19.35.40.jpeg</Item>
+        <Item medium="image" caption="img6">https://casaimobiliariaes.com.br/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-12-at-19.35.40-1.jpeg</Item>
+        <Item medium="image" caption="img7">https://casaimobiliariaes.com.br/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-12-at-19.35.41-1.jpeg</Item>
+        <Item medium="image" caption="img8">https://casaimobiliariaes.com.br/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-12-at-19.35.39-1.jpeg</Item>
+        <Item medium="image" caption="img9">https://casaimobiliariaes.com.br/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-12-at-19.35.39-2.jpeg</Item>
+        <Item medium="image" caption="img10">https://casaimobiliariaes.com.br/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-12-at-19.35.35.jpeg</Item>
+        <Item medium="image" caption="img11">https://casaimobiliariaes.com.br/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-12-at-19.35.39.jpeg</Item>
+        <Item medium="image" caption="img12">https://casaimobiliariaes.com.br/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-12-at-19.35.37.jpeg</Item>
+        <Item medium="image" caption="img13">https://casaimobiliariaes.com.br/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-12-at-19.35.37-2.jpeg</Item>
+        <Item medium="image" caption="img14">https://casaimobiliariaes.com.br/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-12-at-19.35.38-2.jpeg</Item>
+        <Item medium="image" caption="img15">https://casaimobiliariaes.com.br/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-12-at-19.35.38-3.jpeg</Item>
+        <Item medium="image" caption="img16">https://casaimobiliariaes.com.br/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-12-at-19.35.36.jpeg</Item>
       </Media>
       <Details>
         <UsageType>Residential</UsageType>
         <PropertyType>Residential / Home</PropertyType>
         <Description><![CDATA[CASA A 200 METROS DA PRAIA – MANGUINHOS Excelente oportunidade! Linda casa em uma das melhores localizações de Manguinhos, a apenas 200 metros da praia, em uma região privilegiada. O imóvel possui 300 m² de área construída, em um terreno de 420 m², com excelente iluminação natural, recebendo 100% do sol da manhã. Características do imóvel: &#8211; 04 quartos, sendo 01 suíte; &#8211; Ampla sala; &#8211; Cozinha espaçosa; &#8211; Área de serviço; &#8211; Quarto e banheiro no térreo, projetados para atender pessoas com necessidades especiais; &#8211; Pé-direito alto; &#8211; Ambientes muito ventilados; &#8211; Acabamentos em madeira nobre Peroba-Mica; &#8211; Garagem para mais de 06 veículos; &#8211; Cerca elétrica e câmeras de segurança. Diferenciais: Casa projetada por arquitetos e engenheiros de primeira linha, com excelente projeto arquitetônico, conforto e funcionalidade. Existe a opção de venda com os móveis, em sua maioria da Tok Stok. Documentação em dia, apta para financiamento bancário. Construção concluída em janeiro de 2006. Uma casa especial, que reúne localização privilegiada, conforto, segurança e proximidade com o mar! CEP: 29173-037 RM/JBL.]]></Description>
-        <ListPrice currency="BRL">2280000</ListPrice>
+        <ListPrice currency="BRL">2400000</ListPrice>
         <LivingArea unit="square metres">420</LivingArea>
         <Bedrooms>4</Bedrooms>
         <Bathrooms>2</Bathrooms>
@@ -3702,7 +3815,7 @@
       <Details>
         <UsageType>Residential</UsageType>
         <PropertyType>Residential / Penthouse</PropertyType>
-        <Description><![CDATA[Uma excelente oportunidade para quem busca espaço, conforto, privacidade e uma localização privilegiada a poucos passos do mar! Localizada na quadra do mar, em Itapoã, uma das regiões mais desejadas de Vila Velha, esta magnífica cobertura triplex possui 206 m² de área privativa, com ambientes amplos, excelente distribuição e uma vista encantadora para o mar. O imóvel conta com 4 quartos, sendo 2 suítes, 2 vagas de garagem e 2 salas que proporcionam ambientes distintos para convivência e momentos de lazer com a família. Com excelente iluminação natural e sol da manhã, a cobertura é montada com armários em marcenaria de excelente qualidade, oferecendo sofisticação, funcionalidade e ótimo aproveitamento dos espaços. Outro grande diferencial é o terraço, um ambiente especial para desfrutar de momentos de descontração, apreciar a vista para o mar e receber familiares e amigos. Diferenciais do imóvel: 206 m² de área privativa; Cobertura triplex; 4 quartos, sendo 2 suítes; 2 vagas de garagem; 2 salas; Sol da manhã; Vista para o mar; Armários em marcenaria de excelente qualidade; Terraço; Imóvel desocupado, pronto para receber seus novos proprietários. Localização privilegiada: Na quadra do mar, em Itapoã, Vila Velha, próximo à praia, restaurantes, supermercados, comércio e serviços. Valor de venda: R$ 1.800.000,00 Uma cobertura diferenciada, ideal para quem valoriza espaço, localização nobre e o privilégio de morar pertinho do mar. Agende sua visita e venha conhecer esta excelente oportunidade em Itapoã! LC 29.101-800]]></Description>
+        <Description><![CDATA[Uma excelente oportunidade para quem busca espaço, conforto, privacidade e uma localização privilegiada a poucos passos do mar! Localizada na quadra do mar, em Itapoã, uma das regiões mais desejadas de Vila Velha, esta magnífica cobertura triplex possui 206 m² de área privativa, com ambientes amplos, excelente distribuição e uma vista encantadora para o mar. O imóvel conta com 4 quartos, sendo 2 suítes, 2 vagas de garagem e 2 salas que proporcionam ambientes distintos para convivência e momentos de lazer com a família. Com excelente iluminação natural e sol da manhã, a cobertura é montada com armários em marcenaria de excelente qualidade, oferecendo sofisticação, funcionalidade e ótimo aproveitamento dos espaços. Outro grande diferencial é o terraço, um ambiente especial para desfrutar de momentos de descontração, apreciar a vista para o mar e receber familiares e amigos. Diferenciais do imóvel: 206 m² de área privativa; Cobertura triplex; 4 quartos, sendo 2 suítes; 2 vagas de garagem; 2 salas; Sol da manhã; Vista para o mar; Armários em marcenaria de excelente qualidade; Terraço; Imóvel desocupado, pronto para receber seus novos proprietários. Localização privilegiada: Na quadra do mar, em Itapoã, Vila Velha, próximo à praia, restaurantes, supermercados, comércio e serviços. Valor de venda: R$ 1.800.000,00 Condomínio R$900,00 Uma cobertura diferenciada, ideal para quem valoriza espaço, localização nobre e o privilégio de morar pertinho do mar. Agende sua visita e venha conhecer esta excelente oportunidade em Itapoã! LC 29.101-800]]></Description>
         <ListPrice currency="BRL">1800000</ListPrice>
         <LivingArea unit="square metres">206</LivingArea>
         <Bedrooms>4</Bedrooms>
@@ -4605,9 +4718,11 @@
       <Details>
         <UsageType>Residential</UsageType>
         <PropertyType>Residential / Apartment</PropertyType>
-        <Description><![CDATA[TAJ HOME RESORT | LUXO, EXCLUSIVIDADE E UMA VISTA ETERNA PARA O MAR Um verdadeiro refúgio de sofisticação, conforto e alto padrão! Apresentamos este magnífico apartamento no TAJ Home Resort , localizado na exclusiva Torre Lotus , ideal para quem busca uma experiência de moradia diferenciada, onde o luxo se encontra com a beleza incomparável do mar. Com 250 m² de área privativa , em andar médio, este imóvel oferece ambientes amplos, elegantes e cuidadosamente planejados para proporcionar conforto, privacidade e bem-estar a toda a família. Destaques deste imóvel exclusivo: 250 m² de área privativa; 4 suítes , proporcionando conforto e privacidade; Localizado na exclusiva Torre Lotus ; Andar médio; Vista eterna para o mar , um privilégio para contemplar todos os dias; 4 vagas de garagem , oferecendo praticidade e comodidade. Lazer de resort, sem sair de casa! O TAJ Home Resort proporciona uma experiência de vida extraordinária, com uma infraestrutura de lazer inspirada nos melhores resorts, ideal para desfrutar momentos inesquecíveis com a família e receber amigos com todo o conforto e sofisticação que você merece. Um empreendimento que combina arquitetura imponente, exclusividade, qualidade de vida e o privilégio de viver cercado por beleza e tranquilidade. 💎 Valor de investimento: R$ 7.000.965,00 TAJ Home Resort – Torre Lotus. Mais do que um endereço, um estilo de vida reservado a quem valoriza o extraordinário. 📲 Entre em contato para obter mais informações e agendar uma apresentação exclusiva deste magnífico imóvel. IMAGENS REFERENTES AO APARTAMENTO DECORADO LC TAJ HOME RESORT 29.101-330]]></Description>
-        <ListPrice currency="BRL">7000961</ListPrice>
-        <LivingArea unit="square metres">250</LivingArea>
+        <Description><![CDATA[TAJ HOME RESORT | LUXO, EXCLUSIVIDADE E UMA VISTA ETERNA PARA O MAR Um verdadeiro refúgio de sofisticação, conforto e alto padrão! Apresentamos este magnífico apartamento no TAJ Home Resort , localizado na exclusiva Torre Lotus , ideal para quem busca uma experiência de moradia diferenciada, onde o luxo se encontra com a beleza incomparável do mar. Com 250 m² de área privativa , em andar médio, este imóvel oferece ambientes amplos, elegantes e cuidadosamente planejados para proporcionar conforto, privacidade e bem-estar a toda a família. Destaques deste imóvel exclusivo: 250 m² de área privativa; 4 suítes , proporcionando conforto e privacidade; Localizado na exclusiva Torre Lotus ; Andar médio; Vista eterna para o mar , um privilégio para contemplar todos os dias; 4 vagas de garagem , oferecendo praticidade e comodidade. Lazer de resort, sem sair de casa! O TAJ Home Resort proporciona uma experiência de vida extraordinária, com uma infraestrutura de lazer inspirada nos melhores resorts, ideal para desfrutar momentos inesquecíveis com a família e receber amigos com todo o conforto e sofisticação que você merece. Um empreendimento que combina arquitetura imponente, exclusividade, qualidade de vida e o privilégio de viver cercado por beleza e tranquilidade. 💎 Valor de investimento: R$ 6.728.000,00 TAJ Home Resort – Torre Lotus. Mais do que um endereço, um estilo de vida reservado a quem valoriza o extraordinário. 📲 Entre em contato para obter mais informações e agendar uma apresentação exclusiva deste magnífico imóvel. IMAGENS REFERENTES AO APARTAMENTO DECORADO Valor referente a unidade 403 LOTUS LC TAJ HOME RESORT 29.101-330]]></Description>
+        <ListPrice currency="BRL">6729000</ListPrice>
+        <LivingArea unit="square metres">274</LivingArea>
+        <Bedrooms>4</Bedrooms>
+        <Bathrooms>6</Bathrooms>
         <Garage type="Parking Space">4</Garage>
       </Details>
       <Location displayAddress="Neighborhood">
@@ -5844,11 +5959,11 @@
       <PublicationType>STANDARD</PublicationType>
       <DetailViewUrl>https://casaimobiliariaes.com.br/ad/porteira-fechada-cond-tropical-vivenda-2q-reformado/</DetailViewUrl>
       <Media>
-        <Item medium="image" caption="img1" primary="true">https://casaimobiliariaes.com.br/wp-content/uploads/2026/10/WhatsApp-Image-2026-10-30-at-15.04.28.jpeg</Item>
-        <Item medium="image" caption="img2">https://casaimobiliariaes.com.br/wp-content/uploads/2026/10/WhatsApp-Image-2026-10-30-at-15.04.27-1.jpeg</Item>
-        <Item medium="image" caption="img3">https://casaimobiliariaes.com.br/wp-content/uploads/2026/10/WhatsApp-Image-2026-10-30-at-15.04.28-1.jpeg</Item>
-        <Item medium="image" caption="img4">https://casaimobiliariaes.com.br/wp-content/uploads/2026/10/WhatsApp-Image-2026-10-30-at-15.04.27.jpeg</Item>
-        <Item medium="image" caption="img5">https://casaimobiliariaes.com.br/wp-content/uploads/2026/10/WhatsApp-Image-2026-10-08-at-16.47.25-4.jpeg</Item>
+        <Item medium="image" caption="img1" primary="true">https://casaimobiliariaes.com.br/wp-content/uploads/2026/10/WhatsApp-Image-2026-10-08-at-16.47.25-4.jpeg</Item>
+        <Item medium="image" caption="img2">https://casaimobiliariaes.com.br/wp-content/uploads/2026/10/WhatsApp-Image-2026-10-30-at-15.04.28.jpeg</Item>
+        <Item medium="image" caption="img3">https://casaimobiliariaes.com.br/wp-content/uploads/2026/10/WhatsApp-Image-2026-10-30-at-15.04.27-1.jpeg</Item>
+        <Item medium="image" caption="img4">https://casaimobiliariaes.com.br/wp-content/uploads/2026/10/WhatsApp-Image-2026-10-30-at-15.04.28-1.jpeg</Item>
+        <Item medium="image" caption="img5">https://casaimobiliariaes.com.br/wp-content/uploads/2026/10/WhatsApp-Image-2026-10-30-at-15.04.27.jpeg</Item>
         <Item medium="image" caption="img6">https://casaimobiliariaes.com.br/wp-content/uploads/2026/10/WhatsApp-Image-2026-10-08-at-16.47.24.jpeg</Item>
         <Item medium="image" caption="img7">https://casaimobiliariaes.com.br/wp-content/uploads/2026/10/WhatsApp-Image-2026-10-08-at-17.21.28-3.jpeg</Item>
         <Item medium="image" caption="img8">https://casaimobiliariaes.com.br/wp-content/uploads/2026/10/WhatsApp-Image-2026-10-08-at-16.47.25-1.jpeg</Item>
@@ -5863,7 +5978,7 @@
         <UsageType>Residential</UsageType>
         <PropertyType>Residential / Apartment</PropertyType>
         <Description><![CDATA[Lindo apartamento à venda PORTEIRA FECHADA no Condomínio Tropical Vivenda em Jardim Tropical &#8211; Serra &#8211; ES 02 quartos reformado Porcelanato 70X70 Fechamento de varanda Frente e vista livre Elevador Painel ripado, marcenaria nova (a instalar), fogão cooktop novo, bancadas em granito, cortinas novas instaladas, mesa, sofá, tudo novo e de bom gosto, pronto para morar!! Lazer com piscina, salão de festas, churrasqueira, quadra, mini mercado. Oportunidade pra quem procura um imóvel pronto para morar! RM / AL.]]></Description>
-        <ListPrice currency="BRL">365000</ListPrice>
+        <ListPrice currency="BRL">337000</ListPrice>
         <LivingArea unit="square metres">50</LivingArea>
         <Bedrooms>2</Bedrooms>
         <Bathrooms>1</Bathrooms>
@@ -6703,8 +6818,8 @@
       <Details>
         <UsageType>Residential</UsageType>
         <PropertyType>Residential / Apartment</PropertyType>
-        <Description><![CDATA[Apresentamos este magnífico apartamento frente para o mar , localizado na Praia de Itapoã, em um dos endereços mais exclusivos e valorizados da região, conhecido como “Beverly Hills” de Vila Velha . Com impressionantes 240 m² , o imóvel foi projetado para proporcionar uma experiência única de conforto, sofisticação e exclusividade. São 4 suítes , ambientes amplos e elegantes e alto padrão de acabamento , com destaque para o sofisticado piso em porcelanato e a cortina de vidro , que valoriza a integração dos ambientes e proporciona uma vista privilegiada para o mar. O edifício conta com elevador panorâmico , agregando ainda mais exclusividade e requinte ao empreendimento. Para momentos de lazer e confraternização, o condomínio oferece uma estrutura VIP e completa , com ambientes cuidadosamente planejados, incluindo espaço gourmet e salão de festas , além de uma ampla área de lazer para toda a família. Um imóvel verdadeiramente diferenciado para quem busca alto padrão, localização privilegiada, conforto e a exclusividade de morar de frente para o mar . Destaques do imóvel: 240 m² de área privativa 4 suítes Frente para o mar Alto padrão de acabamento Piso em porcelanato Cortina de vidro Elevador panorâmico Lazer VIP e completo Espaço gourmet Salão de festas Localização nobre na Praia de Itapoã (Beverly Hills) Valor de venda: R$ 6.702.270,00 Condomínio: aproximadamente R$ 1.800,00/mês Um endereço para poucos. Uma vista para sempre. Um imóvel à altura de quem busca o extraordinário. LC Marina Bay]]></Description>
-        <ListPrice currency="BRL">6702270</ListPrice>
+        <Description><![CDATA[Apresentamos este magnífico apartamento frente para o mar , localizado na Praia de Itapoã, em um dos endereços mais exclusivos e valorizados da região, conhecido como “Beverly Hills” de Vila Velha . Com impressionantes 240 m² , o imóvel foi projetado para proporcionar uma experiência única de conforto, sofisticação e exclusividade. São 4 suítes , ambientes amplos e elegantes e alto padrão de acabamento , com destaque para o sofisticado piso em porcelanato e a cortina de vidro , que valoriza a integração dos ambientes e proporciona uma vista privilegiada para o mar. O edifício conta com elevador panorâmico , agregando ainda mais exclusividade e requinte ao empreendimento. Para momentos de lazer e confraternização, o condomínio oferece uma estrutura VIP e completa , com ambientes cuidadosamente planejados, incluindo espaço gourmet e salão de festas , além de uma ampla área de lazer para toda a família. Um imóvel verdadeiramente diferenciado para quem busca alto padrão, localização privilegiada, conforto e a exclusividade de morar de frente para o mar . Destaques do imóvel: 240 m² de área privativa 4 suítes Frente para o mar Alto padrão de acabamento Piso em porcelanato Cortina de vidro Elevador panorâmico Lazer VIP e completo Espaço gourmet Salão de festas Localização nobre na Praia de Itapoã (Beverly Hills) Valor de venda: R$ 5.738.000,00 Condomínio: aproximadamente R$ 1.800,00/mês Um endereço para poucos. Uma vista para sempre. Um imóvel à altura de quem busca o extraordinário. LC Marina Bay]]></Description>
+        <ListPrice currency="BRL">5738000</ListPrice>
         <LivingArea unit="square metres">240</LivingArea>
         <Bedrooms>4</Bedrooms>
         <Bathrooms>5</Bathrooms>
@@ -7233,11 +7348,11 @@
       <PublicationType>STANDARD</PublicationType>
       <DetailViewUrl>https://casaimobiliariaes.com.br/ad/casa-duplex-de-alto-padrao-em-jardim-camburi-vitoria-es/</DetailViewUrl>
       <Media>
-        <Item medium="image" caption="img1" primary="true">https://casaimobiliariaes.com.br/wp-content/uploads/2026/11/20261106_140458-scaled.jpg</Item>
-        <Item medium="image" caption="img2">https://casaimobiliariaes.com.br/wp-content/uploads/2026/11/20261106_140705-scaled.jpg</Item>
-        <Item medium="image" caption="img3">https://casaimobiliariaes.com.br/wp-content/uploads/2026/11/20261106_140521-scaled.jpg</Item>
-        <Item medium="image" caption="img4">https://casaimobiliariaes.com.br/wp-content/uploads/2026/11/20261106_140512-scaled.jpg</Item>
-        <Item medium="image" caption="img5">https://casaimobiliariaes.com.br/wp-content/uploads/2026/11/20261106_140529-scaled.jpg</Item>
+        <Item medium="image" caption="img1" primary="true">https://casaimobiliariaes.com.br/wp-content/uploads/2026/11/20261106_140705-scaled.jpg</Item>
+        <Item medium="image" caption="img2">https://casaimobiliariaes.com.br/wp-content/uploads/2026/11/20261106_140458-scaled.jpg</Item>
+        <Item medium="image" caption="img3">https://casaimobiliariaes.com.br/wp-content/uploads/2026/11/20261106_140529-scaled.jpg</Item>
+        <Item medium="image" caption="img4">https://casaimobiliariaes.com.br/wp-content/uploads/2026/11/20261106_140521-scaled.jpg</Item>
+        <Item medium="image" caption="img5">https://casaimobiliariaes.com.br/wp-content/uploads/2026/11/20261106_140512-scaled.jpg</Item>
         <Item medium="image" caption="img6">https://casaimobiliariaes.com.br/wp-content/uploads/2026/11/20261106_140549-scaled.jpg</Item>
         <Item medium="image" caption="img7">https://casaimobiliariaes.com.br/wp-content/uploads/2026/11/20261106_140628-scaled.jpg</Item>
         <Item medium="image" caption="img8">https://casaimobiliariaes.com.br/wp-content/uploads/2026/11/20261106_140640-scaled.jpg</Item>
@@ -9697,6 +9812,9 @@
         <Item medium="image" caption="img3">https://casaimobiliariaes.com.br/wp-content/uploads/2026/08/60fd90cc-193a-467b-b05c-fc9b2aaadff1.jpg</Item>
         <Item medium="image" caption="img4">https://casaimobiliariaes.com.br/wp-content/uploads/2026/08/10431a98-5a48-43a6-a214-ba2928e434bc.jpg</Item>
         <Item medium="image" caption="img5">https://casaimobiliariaes.com.br/wp-content/uploads/2026/08/b46ab83e-f639-448f-996f-63bb4e0d8d67.jpg</Item>
+        <Item medium="image" caption="img6">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-01-at-11.06.49.jpeg</Item>
+        <Item medium="image" caption="img7">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-01-at-11.06.488.jpeg</Item>
+        <Item medium="image" caption="img8">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-01-at-11.06.48.jpeg</Item>
       </Media>
       <Details>
         <UsageType>Residential</UsageType>
