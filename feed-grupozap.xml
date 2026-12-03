@@ -6,10 +6,347 @@
     <Provider>Casa Imobiliaria ES</Provider>
     <Email>contato@casaimobiliariaes.com.br</Email>
     <ContactName>Casa Imobiliaria ES</ContactName>
-    <PublishDate>2026-12-02T01:20:22</PublishDate>
+    <PublishDate>2026-12-03T06:20:36</PublishDate>
     <Telephone>(27) 3070-4717</Telephone>
   </Header>
   <Listings>
+    <Listing>
+      <ListingID>LE-31085</ListingID>
+      <Title><![CDATA[AMPLO APARTAMENTO 3 QUARTOS, SUÍTE- BENTO FERREIRA - LE]]></Title>
+      <TransactionType>For Sale</TransactionType>
+      <PublicationType>STANDARD</PublicationType>
+      <DetailViewUrl>https://casaimobiliariaes.com.br/ad/amplo-apartamento-3-quartos-suite-bento-ferreira/</DetailViewUrl>
+      <Media>
+        <Item medium="image" caption="img1" primary="true">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/4e79749d-8dee-4c50-9b5b-f41edc7062be.jpg</Item>
+        <Item medium="image" caption="img2">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/65c94c0a-ccaf-412b-b487-751bcbe350b5.jpg</Item>
+        <Item medium="image" caption="img3">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/78de8407-6583-4da0-a571-4fcec631d75c-1.jpg</Item>
+        <Item medium="image" caption="img4">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/3368d469-eb1d-4f2c-b0ee-d0daeeaf6414.jpg</Item>
+        <Item medium="image" caption="img5">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/10ebb408-0c13-4d0a-9f73-9f93c68b72d9.jpg</Item>
+        <Item medium="image" caption="img6">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/41cebc1e-0323-46e7-bb43-a4e58bf1d617.jpg</Item>
+        <Item medium="image" caption="img7">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/182908ba-e523-4403-bdab-630a3103aace.jpg</Item>
+        <Item medium="image" caption="img8">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/405b16c3-26c6-4767-906a-f0eb937229b0.jpg</Item>
+        <Item medium="image" caption="img9">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/c32d0d4d-2c37-4bc5-922d-badbee6a0963-1.jpg</Item>
+      </Media>
+      <Details>
+        <UsageType>Residential</UsageType>
+        <PropertyType>Residential / Apartment</PropertyType>
+        <Description><![CDATA[Sobre. More em um dos bairros mais desejados de Vitória, com conforto, segurança e qualidade de vida! Excelente oportunidade para morar ou investir, um dos bairros mais valorizados e completos de Vitória/ES, ideal para quem busca praticidade no dia a dia sem abrir mão do conforto e do lazer. Este apartamento de frente, localizado em andar alto e com privilegiado sol da manhã, reúne características muito desejadas por quem procura um imóvel diferenciado com área de 100m². Características do imóvel 3 quartos, sendo 1 suíte; Elevadores. Apartamento de frente; Sol da manhã. Varanda. 2 vagas de garagem soltas e cobertas. Lazer completo na cobertura Uma estrutura perfeita para aproveitar momentos especiais com a família e os amigos, sem precisar sair de casa: Piscina; Sauna; Academia; Salão de festas. Churrasqueira; Brinquedoteca. Segurança e comodidade Condomínio com excelente estrutura de lazer; Duas vagas de garagem independentes e cobertas. Localização: BENTO FERREIRA– Vitória/ES. Uma excelente oportunidade para quem deseja viver com conforto em uma das regiões mais procuradas da capital capixaba, com lazer completo, segurança e praticidade. Entre em contato e agende sua visita! Venha conhecer de perto essa oportunidade e descubra seu próximo endereço. Tel(27) 99812.7017 Creci 7594. MONTE CARLO CEP 29050680. MG/JH]]></Description>
+        <ListPrice currency="BRL">1361391</ListPrice>
+        <LivingArea unit="square metres">100</LivingArea>
+        <Bedrooms>3</Bedrooms>
+        <Bathrooms>2</Bathrooms>
+        <Garage type="Parking Space">2</Garage>
+      </Details>
+      <Location displayAddress="Neighborhood">
+        <Country abbreviation="BR">Brasil</Country>
+        <State abbreviation="ES"><![CDATA[Espirito Santo]]></State>
+        <City><![CDATA[Vitória]]></City>
+        <Neighborhood><![CDATA[Bento Ferreira]]></Neighborhood>
+        <PostalCode>29160-000</PostalCode>
+      </Location>
+      <ContactInfo>
+        <Name>Casa Imobiliaria ES</Name>
+        <Email>contato@casaimobiliariaes.com.br</Email>
+        <Website>https://casaimobiliariaes.com.br</Website>
+        <Telephone>(27) 3070-4717</Telephone>
+      </ContactInfo>
+    </Listing>
+    <Listing>
+      <ListingID>LE-31045</ListingID>
+      <Title><![CDATA[AMPLO APARTAMENTO DECORADO MOBILIADO 3 QUARTOS, SUÍTE- BENTO FERREIRA - LE]]></Title>
+      <TransactionType>For Sale</TransactionType>
+      <PublicationType>STANDARD</PublicationType>
+      <DetailViewUrl>https://casaimobiliariaes.com.br/ad/amplo-apartamento-decorado-mobiliado-3-quartos-suite-bento-ferreira/</DetailViewUrl>
+      <Media>
+        <Item medium="image" caption="img1" primary="true">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/download.png</Item>
+        <Item medium="image" caption="img2">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/4b20b5c5-cf0f-440e-be90-d752dfcb254e.jpg</Item>
+        <Item medium="image" caption="img3">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/2c4e90f3-81db-4171-9c60-4fb379cf3f92.jpg</Item>
+        <Item medium="image" caption="img4">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/cf747ae5-41a0-40d9-a01b-30768fc5b91b.jpg</Item>
+        <Item medium="image" caption="img5">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/e73c8da7-ae3f-4c76-8fe1-fc70d94f6374.jpg</Item>
+        <Item medium="image" caption="img6">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/198ca2ba-6d40-45e0-b545-a9cd5ae6639c.jpg</Item>
+        <Item medium="image" caption="img7">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/1c18e46f-9b1c-44bf-8ce7-fd79578402ec.jpg</Item>
+        <Item medium="image" caption="img8">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/ca3ae95a-2c37-4bb9-99b8-dbddc08677de.jpg</Item>
+        <Item medium="image" caption="img9">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/4dd8298d-bd17-41d1-818a-19459912842f.jpg</Item>
+        <Item medium="image" caption="img10">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/88bf1c33-bdf0-4670-8232-1a285f2eeb1b.jpg</Item>
+        <Item medium="image" caption="img11">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/a8459cc1-54bd-47b5-bedf-7e408445a357.jpg</Item>
+        <Item medium="image" caption="img12">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/239cc0bb-0ca6-4c27-ab07-6c4e5b06f301.jpg</Item>
+        <Item medium="image" caption="img13">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/437e1471-5e8c-4860-9ce6-13968fa9f642.jpg</Item>
+        <Item medium="image" caption="img14">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/447f2eaa-5eb0-4bd8-8e4c-a1cd00e8a6ba.jpg</Item>
+        <Item medium="image" caption="img15">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/e67b919d-7675-4816-9b48-d0b4d90bf03f.jpg</Item>
+        <Item medium="image" caption="img16">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/ea639344-2d31-4427-9335-42c6236fe3b5.jpg</Item>
+        <Item medium="image" caption="img17">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/1a886f6b-c685-4683-b062-cf80df29a2b9.jpg</Item>
+        <Item medium="image" caption="img18">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/583efa30-3a24-4ce4-a8f4-0662f71cc933.jpg</Item>
+        <Item medium="image" caption="img19">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/2e3cabe1-8839-4a5c-af08-99067a6faae8.jpg</Item>
+      </Media>
+      <Details>
+        <UsageType>Residential</UsageType>
+        <PropertyType>Residential / Apartment</PropertyType>
+        <Description><![CDATA[Sobre More em um dos bairros mais desejados de Vitória, com conforto, segurança e qualidade de vida! Excelente oportunidade para morar ou investir, um dos bairros mais valorizados e completos de Vitória/ES, ideal para quem busca praticidade no dia a dia sem abrir mão do conforto e do lazer. Este apartamento de frente, localizado em andar alto e com privilegiado sol da manhã, reúne características muito desejadas por quem procura um imóvel diferenciado com área de 117m². Características do imóvel 3 quartos, sendo 1 suíte; Elevadores. Apartamento de frente; Sol da manhã. Varanda. 2 vagas de garagem soltas e cobertas. Lazer completo na cobertura Uma estrutura perfeita para aproveitar momentos especiais com a família e os amigos, sem precisar sair de casa: Piscina; Sauna; Academia; Salão de festas. Churrasqueira; Brinquedoteca. Segurança e comodidade Condomínio com excelente estrutura de lazer; Duas vagas de garagem independentes e cobertas. Localização: BENTO FERREIRA– Vitória/ES. Uma excelente oportunidade para quem deseja viver com conforto em uma das regiões mais procuradas da capital capixaba, com lazer completo, segurança e praticidade. Entre em contato e agende sua visita! Venha conhecer de perto essa oportunidade e descubra seu próximo endereço. ED. MONTE CARLO. CEP. 29050-680 Tel (27) 99812.7017 Creci 7594 MG/JH]]></Description>
+        <ListPrice currency="BRL">1644456</ListPrice>
+        <LivingArea unit="square metres">117</LivingArea>
+        <Bedrooms>3</Bedrooms>
+        <Bathrooms>2</Bathrooms>
+        <Garage type="Parking Space">2</Garage>
+      </Details>
+      <Location displayAddress="Neighborhood">
+        <Country abbreviation="BR">Brasil</Country>
+        <State abbreviation="ES"><![CDATA[Espirito Santo]]></State>
+        <City><![CDATA[Vitória]]></City>
+        <Neighborhood><![CDATA[Bento Ferreira]]></Neighborhood>
+        <PostalCode>29160-000</PostalCode>
+      </Location>
+      <ContactInfo>
+        <Name>Casa Imobiliaria ES</Name>
+        <Email>contato@casaimobiliariaes.com.br</Email>
+        <Website>https://casaimobiliariaes.com.br</Website>
+        <Telephone>(27) 3070-4717</Telephone>
+      </ContactInfo>
+    </Listing>
+    <Listing>
+      <ListingID>LE-31034</ListingID>
+      <Title><![CDATA[Apartamento com 2 Quartos à venda, 70m² – Bento Ferreira - LE]]></Title>
+      <TransactionType>For Sale</TransactionType>
+      <PublicationType>STANDARD</PublicationType>
+      <DetailViewUrl>https://casaimobiliariaes.com.br/ad/apartamento-com-2-quartos-a-venda-70m%c2%b2-bento-ferreira/</DetailViewUrl>
+      <Media>
+        <Item medium="image" caption="img1" primary="true">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/b6cb41fe-ffcd-44f8-b4a9-a8fbde03b6e5.jpg</Item>
+        <Item medium="image" caption="img2">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/2afe0dae-f288-4e63-862f-8b46d4f104d4.jpg</Item>
+        <Item medium="image" caption="img3">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/f50642e9-9a7f-4997-bf86-9f4592393896.jpg</Item>
+        <Item medium="image" caption="img4">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/4969e9a1-126b-4a94-890d-e9d3727a9f1f.jpg</Item>
+        <Item medium="image" caption="img5">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/13cdf8f9-ef95-4e78-b742-0ffb73e02c7a.jpg</Item>
+        <Item medium="image" caption="img6">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/655dda82-a855-427e-a06c-98b75be05bb6.jpg</Item>
+        <Item medium="image" caption="img7">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/f1c78a67-ad3a-422d-a4a9-4ccbbfb4d45c.jpg</Item>
+        <Item medium="image" caption="img8">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/0dd5ba98-dc62-4d1c-86f5-d5437fd0684b.jpg</Item>
+        <Item medium="image" caption="img9">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/6f47e1cc-6cf8-4c00-99b2-79344f194129.jpg</Item>
+        <Item medium="image" caption="img10">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/c32d0d4d-2c37-4bc5-922d-badbee6a0963.jpg</Item>
+      </Media>
+      <Details>
+        <UsageType>Residential</UsageType>
+        <PropertyType>Residential / Apartment</PropertyType>
+        <Description><![CDATA[More em um dos bairros mais desejados de Vitória/ES, com conforto, segurança e qualidade de vida! Este apartamento em Bento Ferreira, um dos bairros mais valorizados e completos da capital capixaba, é uma excelente oportunidade para quem busca praticidade no dia a dia sem abrir mão do conforto e do lazer. O imóvel conta com 2 quartos, todos com varanda, 70 m² de área útil e sol da manhã, proporcionando ambientes agradáveis, bem iluminados e ventilados. Dispõe ainda de 1 ou 2 vagas de garagem soltas e cobertas, oferecendo mais comodidade e praticidade. O condomínio possui lazer completo na cobertura, com piscina, sauna, academia, salão de festas e churrasqueira, uma estrutura ideal para aproveitar momentos especiais com a família e os amigos sem precisar sair de casa. Conta também com excelente estrutura de lazer, segurança e comodidade. Localizado em Bento Ferreira, Vitória/ES, o imóvel reúne características muito desejadas por quem procura um apartamento diferenciado para morar ou investir, em uma das regiões mais procuradas da cidade. Entre em contato e agende sua visita! Venha conhecer de perto essa oportunidade e descobrir seu próximo endereço. MG/JH ED. MONTE CARLO. CEP. 29050-680.]]></Description>
+        <ListPrice currency="BRL">990000</ListPrice>
+        <LivingArea unit="square metres">70</LivingArea>
+        <Bedrooms>2</Bedrooms>
+        <Bathrooms>2</Bathrooms>
+        <Garage type="Parking Space">1</Garage>
+      </Details>
+      <Location displayAddress="Neighborhood">
+        <Country abbreviation="BR">Brasil</Country>
+        <State abbreviation="ES"><![CDATA[Espirito Santo]]></State>
+        <City><![CDATA[Vitória]]></City>
+        <Neighborhood><![CDATA[Bento Ferreira]]></Neighborhood>
+        <PostalCode>29160-000</PostalCode>
+      </Location>
+      <ContactInfo>
+        <Name>Casa Imobiliaria ES</Name>
+        <Email>contato@casaimobiliariaes.com.br</Email>
+        <Website>https://casaimobiliariaes.com.br</Website>
+        <Telephone>(27) 3070-4717</Telephone>
+      </ContactInfo>
+    </Listing>
+    <Listing>
+      <ListingID>LE-30960</ListingID>
+      <Title><![CDATA[TERRENO ESTRATÉGICO PARA LOCAÇÃO – 1.800 M²/NOVO HORIZONTE, SERRA – ES - LE]]></Title>
+      <TransactionType>For Sale</TransactionType>
+      <PublicationType>STANDARD</PublicationType>
+      <DetailViewUrl>https://casaimobiliariaes.com.br/ad/terreno-estrategico-para-locacao-1-800-m%c2%b2-novo-horizonte-serra-es/</DetailViewUrl>
+      <Media>
+        <Item medium="image" caption="img1" primary="true">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/wide_outdoor_urban_vacant_lot_scene_in_daylight_a-1.webp</Item>
+        <Item medium="image" caption="img2">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/Espaco-Aberto-com-Casa-e-Arvores-1.webp</Item>
+        <Item medium="image" caption="img3">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/Terreno-Urbano-Aberto-e-Ensolarado-1.webp</Item>
+        <Item medium="image" caption="img4">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/Lote-Urbano-Vazio-em-Dia-Ensolarado-1.webp</Item>
+        <Item medium="image" caption="img5">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/wide_outdoor_urban_vacant_lot_scene_in_daylight_a.webp</Item>
+      </Media>
+      <Details>
+        <UsageType>Residential</UsageType>
+        <PropertyType>Residential / Land Lot</PropertyType>
+        <Description><![CDATA[Oportunidade empresarial na Serra ES Área com 1.800 M² para locação em Novo Horizonte ESPAÇO, POTENCIAL E OPORTUNIDADE PARA GRANDES NEGÓCIOS! Sua empresa precisa de espaço para crescer, expandir ou implantar uma nova operação? Apresentamos uma excelente oportunidade de locação: terreno com 1.800 m² com pequena construção, situado no bairro Novo Horizonte, na Serra – ES. Uma área ampla, com excelente potencial de aproveitamento, ideal para empresas que buscam um espaço para desenvolver projetos comerciais, empresariais ou operacionais. OPORTUNIDADE PARA DIVERSOS SEGMENTOS: Empresas de médio e grande porte; Centros de distribuição; Depósitos e galpões; Pátios empresariais; Estacionamentos; Empresas de logística e operações comerciais; Implantação de novos empreendimentos. Transportadoras Com 1.800 m² de área disponível, este imóvel oferece possibilidades para empresas que precisam de espaço para estruturar suas atividades e planejar sua expansão. INFORMAÇÕES DO IMÓVEL Área total: 1.800 m² Localização: Novo Horizonte – Serra/ES Modalidade: LOCAÇÃO VALOR: R$ 17.000,00 MENSAIS Uma oportunidade para empresas que pensam grande e procuram espaço para transformar seus projetos em realidade. Entre em contato para mais informações e agende uma visita. O ESPAÇO CERTO PARA O PRÓXIMO PASSO DO SEU NEGÓCIO! 29.163-331 PA]]></Description>
+        <ListPrice currency="BRL">17000</ListPrice>
+        <LivingArea unit="square metres">1800</LivingArea>
+      </Details>
+      <Location displayAddress="Neighborhood">
+        <Country abbreviation="BR">Brasil</Country>
+        <State abbreviation="ES"><![CDATA[Espirito Santo]]></State>
+        <City><![CDATA[Serra]]></City>
+        <Neighborhood><![CDATA[Novo Horizonte]]></Neighborhood>
+        <PostalCode>29160-000</PostalCode>
+      </Location>
+      <ContactInfo>
+        <Name>Casa Imobiliaria ES</Name>
+        <Email>contato@casaimobiliariaes.com.br</Email>
+        <Website>https://casaimobiliariaes.com.br</Website>
+        <Telephone>(27) 3070-4717</Telephone>
+      </ContactInfo>
+    </Listing>
+    <Listing>
+      <ListingID>LE-31016</ListingID>
+      <Title><![CDATA[Casa com 3 quartos Residencial Jardins de Manguinhos YAHOO - LE]]></Title>
+      <TransactionType>For Sale</TransactionType>
+      <PublicationType>STANDARD</PublicationType>
+      <DetailViewUrl>https://casaimobiliariaes.com.br/ad/casa-residencial-jardins-de-anguinhos-yahoo/</DetailViewUrl>
+      <Media>
+        <Item medium="image" caption="img1" primary="true">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-02-at-11.32.45-1.jpeg</Item>
+        <Item medium="image" caption="img2">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/Interior-Moderno-com-Vista-para-o-Jardim.png</Item>
+        <Item medium="image" caption="img3">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/Sala-Moderna-com-Cozinha-Integrada.png</Item>
+        <Item medium="image" caption="img4">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/Interior-Moderno-Minimalista-com-Escada-e-Cozinha.png</Item>
+        <Item medium="image" caption="img5">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-02-at-11.42.26.jpeg</Item>
+        <Item medium="image" caption="img6">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-02-at-11.42.22-3.jpeg</Item>
+        <Item medium="image" caption="img7">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-02-at-11.42.22-1.jpeg</Item>
+        <Item medium="image" caption="img8">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-02-at-11.42.22-2.jpeg</Item>
+        <Item medium="image" caption="img9">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-02-at-11.42.22.jpeg</Item>
+        <Item medium="image" caption="img10">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-02-at-11.42.24.jpeg</Item>
+        <Item medium="image" caption="img11">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-02-at-11.42.23.jpeg</Item>
+        <Item medium="image" caption="img12">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-02-at-11.42.21-3.jpeg</Item>
+        <Item medium="image" caption="img13">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-02-at-11.42.21-1.jpeg</Item>
+        <Item medium="image" caption="img14">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-02-at-11.42.24-1.jpeg</Item>
+        <Item medium="image" caption="img15">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-02-at-11.42.21-2.jpeg</Item>
+        <Item medium="image" caption="img16">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-02-at-11.42.21.jpeg</Item>
+        <Item medium="image" caption="img17">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-02-at-11.32.45-2.jpeg</Item>
+      </Media>
+      <Details>
+        <UsageType>Residential</UsageType>
+        <PropertyType>Residential / Home</PropertyType>
+        <Description><![CDATA[RESIDENCIAL JARDINS DE MANGUINHOS – YAHOO Exclusividade, conforto e sofisticação em Morada de Laranjeiras | Serra/ES Residencial Jardins de Manguinhos, um empreendimento pensado para quem busca qualidade de vida, arquitetura contemporânea e excelente potencial de valorização. Localizado em uma das regiões que mais crescem na Serra/ES, o residencial reúne apenas 09 casas exclusivas, distribuídas em dois pavimentos, com projeto moderno e ambientes amplos, cuidadosamente planejados para proporcionar conforto e funcionalidade no dia a dia. Destaques do empreendimento 135 m² de área construída 03 quartos, sendo 01 suíte Espaço office Sala integrada à cozinha em conceito aberto Área gourmet privativa 03 banheiros Garagem coberta para 02 veículos Fachada moderna e imponente Excelente iluminação natural e ventilação cruzada Infraestrutura para ar-condicionado Split nos quartos e sala Preparação para energia solar, cerca elétrica e videomonitoramento Portões em alumínio branco com visor em vidro Portas e janelas em alumínio preto Acabamento de alto padrão, com materiais de primeira linha Arquitetura pensada para viver bem Cada detalhe do Residencial Jardins de Manguinhos foi desenvolvido para unir estética, conforto e durabilidade. A cozinha integrada à sala e à área gourmet cria um ambiente acolhedor para receber amigos e familiares, enquanto a suíte principal oferece espaço generoso, com possibilidade de implantação de closet integrado ao banheiro. Além disso, a construção segue rigorosamente as normas técnicas e os projetos de engenharia, aplicando boas práticas construtivas que garantem segurança e maior vida útil ao imóvel. Um investimento inteligente Situado em uma região de constante crescimento e valorização, o Residencial Jardins de Manguinhos oferece excelente custo-benefício para quem deseja morar bem ou investir em um patrimônio sólido e promissor. Previsão de entrega: Julho de 2026. As unidades possuem características e valores variáveis conforme localização e disponibilidade. Entre em contato para receber informações atualizadas, condições comerciais e agendar uma apresentação exclusiva. Observação: Imagens meramente ilustrativas. Os acabamentos e especificações técnicas devem ser consultados no Memorial Descritivo do empreendimento. RNT]]></Description>
+        <ListPrice currency="BRL">1100000</ListPrice>
+        <LivingArea unit="square metres">135</LivingArea>
+        <Bedrooms>3</Bedrooms>
+        <Bathrooms>2</Bathrooms>
+        <Garage type="Parking Space">2</Garage>
+      </Details>
+      <Location displayAddress="Neighborhood">
+        <Country abbreviation="BR">Brasil</Country>
+        <State abbreviation="ES"><![CDATA[Espirito Santo]]></State>
+        <City><![CDATA[Serra]]></City>
+        <Neighborhood><![CDATA[Manguinhos]]></Neighborhood>
+        <PostalCode>29160-000</PostalCode>
+      </Location>
+      <ContactInfo>
+        <Name>Casa Imobiliaria ES</Name>
+        <Email>contato@casaimobiliariaes.com.br</Email>
+        <Website>https://casaimobiliariaes.com.br</Website>
+        <Telephone>(27) 3070-4717</Telephone>
+      </ContactInfo>
+    </Listing>
+    <Listing>
+      <ListingID>LE-30993</ListingID>
+      <Title><![CDATA[LINDA CASA 3 QUARTOS -RESIDENCIAL JARDINS DE MANGUINHOS - LE]]></Title>
+      <TransactionType>For Sale</TransactionType>
+      <PublicationType>STANDARD</PublicationType>
+      <DetailViewUrl>https://casaimobiliariaes.com.br/ad/linda-casa-residencial-jardins-de-manguinhos/</DetailViewUrl>
+      <Media>
+        <Item medium="image" caption="img1" primary="true">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-02-at-11.05.28-2.jpeg</Item>
+        <Item medium="image" caption="img2">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-02-at-11.05.28.jpeg</Item>
+        <Item medium="image" caption="img3">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-02-at-11.05.28-1-1.jpeg</Item>
+        <Item medium="image" caption="img4">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-02-at-11.05.30.jpeg</Item>
+        <Item medium="image" caption="img5">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-02-at-11.32.45.jpeg</Item>
+        <Item medium="image" caption="img6">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-02-at-11.05.29-3-1.jpeg</Item>
+        <Item medium="image" caption="img7">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-02-at-11.05.29-4-1.jpeg</Item>
+      </Media>
+      <Details>
+        <UsageType>Residential</UsageType>
+        <PropertyType>Residential / Home</PropertyType>
+        <Description><![CDATA[RESIDENCIAL JARDINS DE MANGUINHOS Exclusividade, conforto e sofisticação em Morada de Laranjeiras | Serra/ES Residencial Jardins de Manguinhos, um empreendimento pensado para quem busca qualidade de vida, arquitetura contemporânea e excelente potencial de valorização. Localizado em uma das regiões que mais crescem na Serra/ES, o residencial reúne apenas 09 casas exclusivas, distribuídas em dois pavimentos, com projeto moderno e ambientes amplos, cuidadosamente planejados para proporcionar conforto e funcionalidade no dia a dia. Destaques do empreendimento 135 m² de área construída 03 quartos, sendo 01 suíte Espaço office Sala integrada à cozinha em conceito aberto Área gourmet privativa 03 banheiros Garagem coberta para 02 veículos Fachada moderna e imponente Excelente iluminação natural e ventilação cruzada Infraestrutura para ar-condicionado Split nos quartos e sala Preparação para energia solar, cerca elétrica e videomonitoramento Portões em alumínio branco com visor em vidro Portas e janelas em alumínio preto Acabamento de alto padrão, com materiais de primeira linha Arquitetura pensada para viver bem Cada detalhe do Residencial Jardins de Manguinhos foi desenvolvido para unir estética, conforto e durabilidade. A cozinha integrada à sala e à área gourmet cria um ambiente acolhedor para receber amigos e familiares, enquanto a suíte principal oferece espaço generoso, com possibilidade de implantação de closet integrado ao banheiro. Além disso, a construção segue rigorosamente as normas técnicas e os projetos de engenharia, aplicando boas práticas construtivas que garantem segurança e maior vida útil ao imóvel. Um investimento inteligente Situado em uma região de constante crescimento e valorização, o Residencial Jardins de Manguinhos oferece excelente custo-benefício para quem deseja morar bem ou investir em um patrimônio sólido e promissor. Previsão de entrega: Julho de 2026. As unidades possuem características e valores variáveis conforme localização e disponibilidade. Entre em contato para receber informações atualizadas, condições comerciais e agendar uma apresentação exclusiva. Observação: Imagens meramente ilustrativas. Os acabamentos e especificações técnicas devem ser consultados no Memorial Descritivo do empreendimento. RNT]]></Description>
+        <ListPrice currency="BRL">1200000</ListPrice>
+        <LivingArea unit="square metres">135</LivingArea>
+        <Bedrooms>3</Bedrooms>
+        <Bathrooms>3</Bathrooms>
+        <Garage type="Parking Space">2</Garage>
+      </Details>
+      <Location displayAddress="Neighborhood">
+        <Country abbreviation="BR">Brasil</Country>
+        <State abbreviation="ES"><![CDATA[Espirito Santo]]></State>
+        <City><![CDATA[Serra]]></City>
+        <Neighborhood><![CDATA[Manguinhos]]></Neighborhood>
+        <PostalCode>29160-000</PostalCode>
+      </Location>
+      <ContactInfo>
+        <Name>Casa Imobiliaria ES</Name>
+        <Email>contato@casaimobiliariaes.com.br</Email>
+        <Website>https://casaimobiliariaes.com.br</Website>
+        <Telephone>(27) 3070-4717</Telephone>
+      </ContactInfo>
+    </Listing>
+    <Listing>
+      <ListingID>LE-30978</ListingID>
+      <Title><![CDATA[Excelente Casa com 3 quartos no Yahoo Residence - LE]]></Title>
+      <TransactionType>For Sale</TransactionType>
+      <PublicationType>STANDARD</PublicationType>
+      <DetailViewUrl>https://casaimobiliariaes.com.br/ad/excelente-casa-com-3-suites-no-yahoo-residence/</DetailViewUrl>
+      <Media>
+        <Item medium="image" caption="img1" primary="true">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/imgi_6_WhatsApp-Image-2026-06-16-at-18.21.03-2.jpg</Item>
+        <Item medium="image" caption="img2">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/imgi_8_WhatsApp-Image-2026-06-16-at-18.21.03-1.jpg</Item>
+        <Item medium="image" caption="img3">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/imgi_68_WhatsApp-Image-2026-06-16-at-18.21.03-3.jpg</Item>
+        <Item medium="image" caption="img4">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/imgi_69_WhatsApp-Image-2026-06-16-at-18.21.03.jpg</Item>
+        <Item medium="image" caption="img5">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-02-at-11.06.22-1.jpeg</Item>
+        <Item medium="image" caption="img6">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-02-at-11.06.22.jpeg</Item>
+        <Item medium="image" caption="img7">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-02-at-11.06.21-1.jpeg</Item>
+      </Media>
+      <Details>
+        <UsageType>Residential</UsageType>
+        <PropertyType>Residential / Home</PropertyType>
+        <Description><![CDATA[Excelente Casa de Alto Padrão com 3 Suítes no Yahoo Residence. Casa de alto padrão de acabamento com 3 (três) quartos suítes, Sol da Manhã, 144 m² de área construída, porcelanato tipo A, sala de estar e jantar integrada à cozinha. Destaques do imóvel: Fachada moderna e imponente Sala ampla integrada à cozinha (conceito aberto) Iluminação moderna Piso em porcelanato tipo A Espaço home office 03 suítes, sendo 01 suíte master com closet e varanda 01 Lavabo e 03 banheiros Área de serviço coberta Espaço para área gourmet, churrasqueira e piscina Garagem para 02 veículos Infraestrutura preparada para: Ar-condicionado split, água quente, alexia, energia solar, lava louças e outros. O Yahoo Residence oferece um ambiente residencial tranquilo, organizado e seguro. Ideal para quem busca conforto, praticidade e qualidade de vida para a sua família. Possui excelente infraestrutura e fácil acesso a serviços, comércios, principais via e localização estratégica perto de comércios, escolas, faculdades, hospitais e fácil acesso às principais vias. A apenas 5 minutos da Praia de Manguinhos, próximo a Laranjeiras, a Morada, a rodovia ES010 e a Av. Norte Sul. Disponibilidade: 01 unidade Investimento: R$ 1.000.000,00 Entrega: Maio de 2027 Agende sua visita e aproveite essa oportunidade RNT]]></Description>
+        <ListPrice currency="BRL">1000000</ListPrice>
+        <LivingArea unit="square metres">144</LivingArea>
+        <Bedrooms>3</Bedrooms>
+        <Bathrooms>3</Bathrooms>
+        <Garage type="Parking Space">2</Garage>
+      </Details>
+      <Location displayAddress="Neighborhood">
+        <Country abbreviation="BR">Brasil</Country>
+        <State abbreviation="ES"><![CDATA[Espirito Santo]]></State>
+        <City><![CDATA[Serra]]></City>
+        <Neighborhood><![CDATA[Morada de Laranjeiras]]></Neighborhood>
+        <PostalCode>29160-000</PostalCode>
+      </Location>
+      <ContactInfo>
+        <Name>Casa Imobiliaria ES</Name>
+        <Email>contato@casaimobiliariaes.com.br</Email>
+        <Website>https://casaimobiliariaes.com.br</Website>
+        <Telephone>(27) 3070-4717</Telephone>
+      </ContactInfo>
+    </Listing>
+    <Listing>
+      <ListingID>LE-30948</ListingID>
+      <Title><![CDATA[Casa a poucos metros do mar em Manguinhos - LE]]></Title>
+      <TransactionType>For Sale</TransactionType>
+      <PublicationType>STANDARD</PublicationType>
+      <DetailViewUrl>https://casaimobiliariaes.com.br/ad/casa-a-poucos-metros-do-mar-em-manguinhos/</DetailViewUrl>
+      <Media>
+        <Item medium="image" caption="img1" primary="true">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/dji_fly_20261102_203908_173_1794071727002_photo_optimized-scaled.jpg</Item>
+        <Item medium="image" caption="img2">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/b16cf850-51cb-4cdd-b1cf-9eca259a5231.jpeg</Item>
+        <Item medium="image" caption="img3">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/IMG_5212-1.png</Item>
+        <Item medium="image" caption="img4">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/F1D0459C-FD10-4D8A-99F5-6CB52362DECD.png</Item>
+        <Item medium="image" caption="img5">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/d147aaf1-1cf9-4a4a-82b9-6cb6d7d5db10.jpeg</Item>
+        <Item medium="image" caption="img6">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/d4b58659-6523-41a2-861a-4acdb6f6bfb3.jpeg</Item>
+        <Item medium="image" caption="img7">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/d4b58659-6523-41a2-861a-4acdb6f6bfb3-1.jpeg</Item>
+        <Item medium="image" caption="img8">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/205d41e5-adae-436a-b873-5ca871eb2e75.jpeg</Item>
+        <Item medium="image" caption="img9">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/991D3EA0-73D3-40A9-93B9-8CECD8C7123A.png</Item>
+        <Item medium="image" caption="img10">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/991D3EA0-73D3-40A9-93B9-8CECD8C7123A-1.png</Item>
+      </Media>
+      <Details>
+        <UsageType>Residential</UsageType>
+        <PropertyType>Residential / Home</PropertyType>
+        <Description><![CDATA[EXCLUSIVIDADE EM MANGUINHOS! VIVA A POUCOS PASSOS DO MAR! Imagine morar em uma casa de arquitetura moderna, construção nova, alto padrão de acabamento e a poucos passos de uma das praias mais charmosas da Serra! Esta residência reúne sofisticação, tecnologia, conforto e lazer em cada detalhe. ARQUITETURA E CONFORTO * 3 quartos, sendo 1 suíte master; * Suíte com hidromassagem, chuveiros duplos e cubas duplas; * 1 quarto de hóspedes com acessibilidade; * 1 quarto reversível, ideal para escritório; * Banheiro social acessível; * Sala com pé-direito duplo; * Casa mobiliada – venda no sistema porteira fechada. ACABAMENTO E TECNOLOGIA * Revestimento em Quartzito Taj Mahal; * Porcelanato 120&#215;120; * Fachada com vidraçaria estilo pele de vidro; * Porta em ACM; * Ar-condicionado em todos os quartos; * Climatização central na sala e cozinha; * Energia trifásica; * Painéis solares; * Boiler de última geração para água quente; * Água quente nas pias e chuveiros; * Reservatório Fortlev de 3.000 litros; * Poço artesiano. ÁREA DE LAZER * Piscina; * Churrasqueira; * Forno de pizza. LOCALIZAÇÃO PRIVILEGIADA Manguinhos – Serra/ES. Na quadra do mar, a poucos passos da praia! INVESTIMENTO: R$ 2.330.000,00 Uma oportunidade para quem não abre mão de viver bem, com sofisticação, privacidade e o privilégio de ter o mar como vizinho. Entre em contato e agende sua visita. Venha conhecer pessoalmente cada detalhe dessa residência! Não é apenas uma casa. É um estilo de vida! “SEU NOVO ENDEREÇO EM MANGUINHOS: ALTO PADRÃO A POUCOS PASSOS DO MAR!” JHU-RNT-JH]]></Description>
+        <ListPrice currency="BRL">2330000</ListPrice>
+        <LivingArea unit="square metres">300</LivingArea>
+        <Bedrooms>3</Bedrooms>
+        <Bathrooms>2</Bathrooms>
+        <Garage type="Parking Space">3</Garage>
+      </Details>
+      <Location displayAddress="Neighborhood">
+        <Country abbreviation="BR">Brasil</Country>
+        <State abbreviation="ES"><![CDATA[Espirito Santo]]></State>
+        <City><![CDATA[Serra]]></City>
+        <Neighborhood><![CDATA[Manguinhos]]></Neighborhood>
+        <PostalCode>29160-000</PostalCode>
+      </Location>
+      <ContactInfo>
+        <Name>Casa Imobiliaria ES</Name>
+        <Email>contato@casaimobiliariaes.com.br</Email>
+        <Website>https://casaimobiliariaes.com.br</Website>
+        <Telephone>(27) 3070-4717</Telephone>
+      </ContactInfo>
+    </Listing>
     <Listing>
       <ListingID>LE-30925</ListingID>
       <Title><![CDATA[Locação: Linda cobertura triplex com vista mar em Itapuã- Vila Velha - LE]]></Title>
@@ -2159,42 +2496,6 @@
         <State abbreviation="ES"><![CDATA[Espirito Santo]]></State>
         <City><![CDATA[Serra]]></City>
         <Neighborhood><![CDATA[Praia de Capuba]]></Neighborhood>
-        <PostalCode>29160-000</PostalCode>
-      </Location>
-      <ContactInfo>
-        <Name>Casa Imobiliaria ES</Name>
-        <Email>contato@casaimobiliariaes.com.br</Email>
-        <Website>https://casaimobiliariaes.com.br</Website>
-        <Telephone>(27) 3070-4717</Telephone>
-      </ContactInfo>
-    </Listing>
-    <Listing>
-      <ListingID>LE-29679</ListingID>
-      <Title><![CDATA[Galpão duplo para locação em Chácara Parreiral - LE]]></Title>
-      <TransactionType>For Sale</TransactionType>
-      <PublicationType>STANDARD</PublicationType>
-      <DetailViewUrl>https://casaimobiliariaes.com.br/ad/galpao-duplo-para-locacao-em-chacara-parreiral/</DetailViewUrl>
-      <Media>
-        <Item medium="image" caption="img1" primary="true">https://casaimobiliariaes.com.br/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-13-at-10.52.17-2.jpeg</Item>
-        <Item medium="image" caption="img2">https://casaimobiliariaes.com.br/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-13-at-10.52.17-1.jpeg</Item>
-        <Item medium="image" caption="img3">https://casaimobiliariaes.com.br/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-13-at-10.52.18.jpeg</Item>
-        <Item medium="image" caption="img4">https://casaimobiliariaes.com.br/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-13-at-10.52.17.jpeg</Item>
-        <Item medium="image" caption="img5">https://casaimobiliariaes.com.br/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-13-at-10.59.03.jpeg</Item>
-      </Media>
-      <Details>
-        <UsageType>Residential</UsageType>
-        <PropertyType>Residential / Apartment</PropertyType>
-        <Description><![CDATA[Galpões disponível para locação em Chácara Parreiral, Serra/ES. O conjunto reúne dois galpões lado a lado, com 462 m² cada, totalizando 924 m² de área. A configuração permite organizar o estoque e a expedição em áreas distintas, dentro do mesmo endereço — ideal para operações que demandam setorização logística eficiente. Características dos galpões: • Pé-direito alto • Piso de concreto • Portões de enrolar • Iluminação natural pela cobertura Condições de locação: • Aluguel mensal: R$ 20.000 (conjunto completo) • Garantias aceitas: seguro-fiança, fiador ou caução Endereço: Chácara Parreiral, Serra/ES Agende uma visita e avalie se o espaço atende à sua operação. TR]]></Description>
-        <ListPrice currency="BRL">20000</ListPrice>
-        <LivingArea unit="square metres">924</LivingArea>
-        <Bedrooms>1</Bedrooms>
-        <Bathrooms>1</Bathrooms>
-      </Details>
-      <Location displayAddress="Neighborhood">
-        <Country abbreviation="BR">Brasil</Country>
-        <State abbreviation="ES"><![CDATA[Espirito Santo]]></State>
-        <City><![CDATA[Serra]]></City>
-        <Neighborhood><![CDATA[Chácara Parreiral]]></Neighborhood>
         <PostalCode>29160-000</PostalCode>
       </Location>
       <ContactInfo>
@@ -5822,17 +6123,17 @@
       <PublicationType>STANDARD</PublicationType>
       <DetailViewUrl>https://casaimobiliariaes.com.br/ad/apartamento-novo-3-quartos-mobiliado-e-lazer-completo-porto-canoa/</DetailViewUrl>
       <Media>
-        <Item medium="image" caption="img1" primary="true">https://casaimobiliariaes.com.br/wp-content/uploads/2026/10/WhatsApp-Image-2026-10-09-at-07.38.52-5.jpeg</Item>
-        <Item medium="image" caption="img2">https://casaimobiliariaes.com.br/wp-content/uploads/2026/10/WhatsApp-Image-2026-10-09-at-07.38.53-4.jpeg</Item>
-        <Item medium="image" caption="img3">https://casaimobiliariaes.com.br/wp-content/uploads/2026/10/WhatsApp-Image-2026-10-09-at-07.38.52-4.jpeg</Item>
-        <Item medium="image" caption="img4">https://casaimobiliariaes.com.br/wp-content/uploads/2026/10/WhatsApp-Image-2026-10-09-at-07.38.52.jpeg</Item>
-        <Item medium="image" caption="img5">https://casaimobiliariaes.com.br/wp-content/uploads/2026/10/WhatsApp-Image-2026-10-09-at-07.38.53-5.jpeg</Item>
-        <Item medium="image" caption="img6">https://casaimobiliariaes.com.br/wp-content/uploads/2026/10/WhatsApp-Image-2026-10-09-at-07.38.52-2.jpeg</Item>
-        <Item medium="image" caption="img7">https://casaimobiliariaes.com.br/wp-content/uploads/2026/10/WhatsApp-Image-2026-10-09-at-07.38.52-1.jpeg</Item>
-        <Item medium="image" caption="img8">https://casaimobiliariaes.com.br/wp-content/uploads/2026/10/WhatsApp-Image-2026-10-09-at-07.38.53-1.jpeg</Item>
-        <Item medium="image" caption="img9">https://casaimobiliariaes.com.br/wp-content/uploads/2026/10/WhatsApp-Image-2026-10-09-at-07.38.52-3.jpeg</Item>
-        <Item medium="image" caption="img10">https://casaimobiliariaes.com.br/wp-content/uploads/2026/10/WhatsApp-Image-2026-10-09-at-07.38.53-7.jpeg</Item>
-        <Item medium="image" caption="img11">https://casaimobiliariaes.com.br/wp-content/uploads/2026/10/WhatsApp-Image-2026-10-09-at-07.38.53.jpeg</Item>
+        <Item medium="image" caption="img1" primary="true">https://casaimobiliariaes.com.br/wp-content/uploads/2026/10/WhatsApp-Image-2026-10-09-at-07.38.53.jpeg</Item>
+        <Item medium="image" caption="img2">https://casaimobiliariaes.com.br/wp-content/uploads/2026/10/WhatsApp-Image-2026-10-09-at-07.38.52-5.jpeg</Item>
+        <Item medium="image" caption="img3">https://casaimobiliariaes.com.br/wp-content/uploads/2026/10/WhatsApp-Image-2026-10-09-at-07.38.53-4.jpeg</Item>
+        <Item medium="image" caption="img4">https://casaimobiliariaes.com.br/wp-content/uploads/2026/10/WhatsApp-Image-2026-10-09-at-07.38.52-4.jpeg</Item>
+        <Item medium="image" caption="img5">https://casaimobiliariaes.com.br/wp-content/uploads/2026/10/WhatsApp-Image-2026-10-09-at-07.38.52.jpeg</Item>
+        <Item medium="image" caption="img6">https://casaimobiliariaes.com.br/wp-content/uploads/2026/10/WhatsApp-Image-2026-10-09-at-07.38.53-5.jpeg</Item>
+        <Item medium="image" caption="img7">https://casaimobiliariaes.com.br/wp-content/uploads/2026/10/WhatsApp-Image-2026-10-09-at-07.38.52-2.jpeg</Item>
+        <Item medium="image" caption="img8">https://casaimobiliariaes.com.br/wp-content/uploads/2026/10/WhatsApp-Image-2026-10-09-at-07.38.52-1.jpeg</Item>
+        <Item medium="image" caption="img9">https://casaimobiliariaes.com.br/wp-content/uploads/2026/10/WhatsApp-Image-2026-10-09-at-07.38.53-1.jpeg</Item>
+        <Item medium="image" caption="img10">https://casaimobiliariaes.com.br/wp-content/uploads/2026/10/WhatsApp-Image-2026-10-09-at-07.38.52-3.jpeg</Item>
+        <Item medium="image" caption="img11">https://casaimobiliariaes.com.br/wp-content/uploads/2026/10/WhatsApp-Image-2026-10-09-at-07.38.53-7.jpeg</Item>
         <Item medium="image" caption="img12">https://casaimobiliariaes.com.br/wp-content/uploads/2026/10/WhatsApp-Image-2026-10-09-at-07.38.53-2.jpeg</Item>
         <Item medium="image" caption="img13">https://casaimobiliariaes.com.br/wp-content/uploads/2026/10/WhatsApp-Image-2026-10-09-at-07.38.53-11.jpeg</Item>
         <Item medium="image" caption="img14">https://casaimobiliariaes.com.br/wp-content/uploads/2026/10/WhatsApp-Image-2026-10-09-at-07.38.53-9.jpeg</Item>
@@ -7759,7 +8060,7 @@
       <Details>
         <UsageType>Residential</UsageType>
         <PropertyType>Residential / Apartment</PropertyType>
-        <Description><![CDATA[APARTAMENTO EXCLUSIVO COM VISTA PARA O MAR – PRAIA DE ITAPARICA Imagine morar a poucos passos da praia, com vista para o mar, sol da manhã e todo o conforto de um apartamento montado e decorado . Este excelente apartamento na Praia de Itaparica reúne espaço, praticidade e uma localização privilegiada: 121 m² de área 3 quartos , sendo 2 suítes 2 vagas de garagem cobertas Vista para o mar Sol da manhã Varanda com fechamento Montado e decorado A poucos passos da praia Um imóvel pensado para quem busca conforto, espaço e qualidade de vida , seja para morar ou investir. Valor de venda: R$ 1.150.000,00 Condomínio: R$ 770,00 Praia de Itaparica – Vila Velha/ES Entre em contato e agende sua visita. Seu novo apartamento com vista para o mar pode estar aqui! LC Moizés]]></Description>
+        <Description><![CDATA[APARTAMENTO EXCLUSIVO COM VISTA PARA O MAR – PRAIA DE ITAPARICA Imagine morar a poucos passos da praia, com vista para o mar, sol da manhã e todo o conforto de um apartamento montado e decorado . Este excelente apartamento na Praia de Itaparica reúne espaço, praticidade e uma localização privilegiada: 121 m² de área 3 quartos , sendo 2 suítes 2 vagas de garagem cobertas Vista para o mar Sol da manhã Varanda com fechamento Montado e decorado A poucos passos da praia Um imóvel pensado para quem busca conforto, espaço e qualidade de vida , seja para morar ou investir. Valor de venda: R$ 1.150.000,00 Condomínio: R$ 770,00 Praia de Itaparica – Vila Velha/ES Entre em contato e agende sua visita. Seu novo apartamento com vista para o mar pode estar aqui! OBS: Prédio de escada. Estuda permuta. Não aceita financiamento bancário. LC Moizés]]></Description>
         <ListPrice currency="BRL">1150000</ListPrice>
         <LivingArea unit="square metres">121</LivingArea>
         <Bedrooms>3</Bedrooms>
@@ -9210,53 +9511,6 @@
         <State abbreviation="ES"><![CDATA[Espirito Santo]]></State>
         <City><![CDATA[Serra]]></City>
         <Neighborhood><![CDATA[Balneário de Carapebus]]></Neighborhood>
-        <PostalCode>29160-000</PostalCode>
-      </Location>
-      <ContactInfo>
-        <Name>Casa Imobiliaria ES</Name>
-        <Email>contato@casaimobiliariaes.com.br</Email>
-        <Website>https://casaimobiliariaes.com.br</Website>
-        <Telephone>(27) 3070-4717</Telephone>
-      </ContactInfo>
-    </Listing>
-    <Listing>
-      <ListingID>LE-23484</ListingID>
-      <Title><![CDATA[Apartamento 2 Quartos no Condomínio Enseada de Manguinhos. - LE]]></Title>
-      <TransactionType>For Sale</TransactionType>
-      <PublicationType>STANDARD</PublicationType>
-      <DetailViewUrl>https://casaimobiliariaes.com.br/ad/apartamento-2-quartos-no-condominio-enseada-de-manguinhos/</DetailViewUrl>
-      <Media>
-        <Item medium="image" caption="img1" primary="true">https://casaimobiliariaes.com.br/wp-content/uploads/2026/09/20260903_150151-scaled.jpg</Item>
-        <Item medium="image" caption="img2">https://casaimobiliariaes.com.br/wp-content/uploads/2026/09/20260903_150130-scaled.jpg</Item>
-        <Item medium="image" caption="img3">https://casaimobiliariaes.com.br/wp-content/uploads/2026/09/20260903_150111-scaled.jpg</Item>
-        <Item medium="image" caption="img4">https://casaimobiliariaes.com.br/wp-content/uploads/2026/09/20260903_150317-scaled.jpg</Item>
-        <Item medium="image" caption="img5">https://casaimobiliariaes.com.br/wp-content/uploads/2026/09/20260903_150329-scaled.jpg</Item>
-        <Item medium="image" caption="img6">https://casaimobiliariaes.com.br/wp-content/uploads/2026/09/20260903_150049-scaled.jpg</Item>
-        <Item medium="image" caption="img7">https://casaimobiliariaes.com.br/wp-content/uploads/2026/09/20260903_145829-scaled.jpg</Item>
-        <Item medium="image" caption="img8">https://casaimobiliariaes.com.br/wp-content/uploads/2026/09/20260903_145842-scaled.jpg</Item>
-        <Item medium="image" caption="img9">https://casaimobiliariaes.com.br/wp-content/uploads/2026/09/20260903_145856-scaled.jpg</Item>
-        <Item medium="image" caption="img10">https://casaimobiliariaes.com.br/wp-content/uploads/2026/09/20260903_145921-scaled.jpg</Item>
-        <Item medium="image" caption="img11">https://casaimobiliariaes.com.br/wp-content/uploads/2026/09/20260903_145955-scaled.jpg</Item>
-        <Item medium="image" caption="img12">https://casaimobiliariaes.com.br/wp-content/uploads/2026/09/20260903_150023-scaled.jpg</Item>
-        <Item medium="image" caption="img13">https://casaimobiliariaes.com.br/wp-content/uploads/2026/09/1.jpeg</Item>
-        <Item medium="image" caption="img14">https://casaimobiliariaes.com.br/wp-content/uploads/2026/09/bad884cc-bdd4-4a9b-b5bb-c22a2f3ac255.jpeg</Item>
-        <Item medium="image" caption="img15">https://casaimobiliariaes.com.br/wp-content/uploads/2026/09/f0129f98-96ea-4ad1-bea5-a17300e326a4.jpeg</Item>
-      </Media>
-      <Details>
-        <UsageType>Residential</UsageType>
-        <PropertyType>Residential / Apartment</PropertyType>
-        <Description><![CDATA[Este apartamento de 48m² no Condomínio Enseada de Manguinhos representa uma excelente oportunidade para quem busca o primeiro imóvel ou deseja morar próximo à praia. Possui 2 quartos bem distribuídos e uma varanda que proporciona ventilação natural aos ambientes. A unidade já conta com armários planejados na cozinha, otimizando o espaço e facilitando a mudança imediata. O diferencial deste condomínio é a sua infraestrutura de lazer e conveniência, comparável a um verdadeiro clube. Os moradores têm à disposição piscinas adulto e infantil, sauna, salão de festas, churrasqueiras, quadra poliesportiva e quadra coberta. Para as crianças, o espaço oferece brinquedoteca e playground, enquanto o bicicletário e o guarda-compras trazem praticidade extra ao cotidiano, tudo sob a segurança de uma portaria 24 horas. Com valor de venda de R$ 320.000, o imóvel aceita financiamento bancário e a utilização do FGTS. É a escolha ideal para quem busca segurança, lazer e custo-benefício na Serra. AV/FM]]></Description>
-        <ListPrice currency="BRL">320000</ListPrice>
-        <LivingArea unit="square metres">48</LivingArea>
-        <Bedrooms>2</Bedrooms>
-        <Bathrooms>1</Bathrooms>
-        <Garage type="Parking Space">1</Garage>
-      </Details>
-      <Location displayAddress="Neighborhood">
-        <Country abbreviation="BR">Brasil</Country>
-        <State abbreviation="ES"><![CDATA[Espirito Santo]]></State>
-        <City><![CDATA[Serra]]></City>
-        <Neighborhood><![CDATA[Manguinhos]]></Neighborhood>
         <PostalCode>29160-000</PostalCode>
       </Location>
       <ContactInfo>
@@ -12243,43 +12497,6 @@
       </ContactInfo>
     </Listing>
     <Listing>
-      <ListingID>LE-18614</ListingID>
-      <Title><![CDATA[Excelente Casa de Alto Padrão com 3 Suítes no Yahoo Residence - LE]]></Title>
-      <TransactionType>For Sale</TransactionType>
-      <PublicationType>STANDARD</PublicationType>
-      <DetailViewUrl>https://casaimobiliariaes.com.br/ad/excelente-casa-de-alto-padrao-yahoo-residence/</DetailViewUrl>
-      <Media>
-        <Item medium="image" caption="img1" primary="true">https://casaimobiliariaes.com.br/wp-content/uploads/2026/06/WhatsApp-Image-2026-06-16-at-18.21.03-1.jpeg</Item>
-        <Item medium="image" caption="img2">https://casaimobiliariaes.com.br/wp-content/uploads/2026/06/WhatsApp-Image-2026-06-16-at-18.21.03-2.jpeg</Item>
-        <Item medium="image" caption="img3">https://casaimobiliariaes.com.br/wp-content/uploads/2026/06/WhatsApp-Image-2026-06-16-at-18.21.03-3.jpeg</Item>
-        <Item medium="image" caption="img4">https://casaimobiliariaes.com.br/wp-content/uploads/2026/06/WhatsApp-Image-2026-06-16-at-18.21.03.jpeg</Item>
-        <Item medium="image" caption="img5">https://casaimobiliariaes.com.br/wp-content/uploads/2026/06/WhatsApp-Image-2026-06-16-at-18.21.04.jpeg</Item>
-      </Media>
-      <Details>
-        <UsageType>Residential</UsageType>
-        <PropertyType>Residential / Home</PropertyType>
-        <Description><![CDATA[Excelente Casa de Alto Padrão com 3 Suítes no Yahoo Residence Casa nova de 3 quartos suítes, Sol da Manhã, 144 m² de área construída, alto padrão de acabamento, piso em porcelanato tipo A 1,2 m x 1,2 m, sala de estar e jantar integrada à cozinha. Destaques do imóvel: 03 suítes, sendo 01 suíte master com closet e varanda • Fachada moderna e imponente Sala ampla integrada à cozinha (conceito aberto) Iluminação moderna e piso em porcelanato tipo A • Espaço home office Lavabo e área de serviço coberta • Espaço para área gourmet, churrasqueira e piscina Garagem para 02 veículos Infraestrutura preparada para: Ar-condicionado split, água quente, energia solar, lava louças, carregador de automóvel e outros. O Yahoo Residence oferece um ambiente residencial tranquilo e organizado. Ideal para quem busca conforto, segurança e qualidade de vida para a família. Possui boa infraestrutura e fácil acesso a serviços, comércios e principais via, tornando o condomínio uma excelente opção para morar com praticidade, bem estar, segurança, localização estratégica perto de comércios, escolas, faculdades, hospitais e fácil acesso às principais vias. A apenas 5 minutos da Praia de Manguinhos, próximo a Laranjeiras, a Morada de Laranjeiras, a Av. Norte Sul e a ES010. Disponibilidade: 01 unidades Investimento: R$ 980.000,00* RNT]]></Description>
-        <ListPrice currency="BRL">980000</ListPrice>
-        <LivingArea unit="square metres">144</LivingArea>
-        <Bedrooms>3</Bedrooms>
-        <Bathrooms>1</Bathrooms>
-        <Garage type="Parking Space">2</Garage>
-      </Details>
-      <Location displayAddress="Neighborhood">
-        <Country abbreviation="BR">Brasil</Country>
-        <State abbreviation="ES"><![CDATA[Espirito Santo]]></State>
-        <City><![CDATA[Serra]]></City>
-        <Neighborhood><![CDATA[Morada de Laranjeiras]]></Neighborhood>
-        <PostalCode>29160-000</PostalCode>
-      </Location>
-      <ContactInfo>
-        <Name>Casa Imobiliaria ES</Name>
-        <Email>contato@casaimobiliariaes.com.br</Email>
-        <Website>https://casaimobiliariaes.com.br</Website>
-        <Telephone>(27) 3070-4717</Telephone>
-      </ContactInfo>
-    </Listing>
-    <Listing>
       <ListingID>LE-18639</ListingID>
       <Title><![CDATA[Apartamento à venda em Jardim da Penha – Vitória/ES - LE]]></Title>
       <TransactionType>For Sale</TransactionType>
@@ -12315,58 +12532,6 @@
         <State abbreviation="ES"><![CDATA[Espirito Santo]]></State>
         <City><![CDATA[Vitória]]></City>
         <Neighborhood><![CDATA[Jardim da Penha]]></Neighborhood>
-        <PostalCode>29160-000</PostalCode>
-      </Location>
-      <ContactInfo>
-        <Name>Casa Imobiliaria ES</Name>
-        <Email>contato@casaimobiliariaes.com.br</Email>
-        <Website>https://casaimobiliariaes.com.br</Website>
-        <Telephone>(27) 3070-4717</Telephone>
-      </ContactInfo>
-    </Listing>
-    <Listing>
-      <ListingID>LE-18590</ListingID>
-      <Title><![CDATA[RESIDENCIAL JARDINS DE MANGUINHOS – YAHOO - LE]]></Title>
-      <TransactionType>For Sale</TransactionType>
-      <PublicationType>STANDARD</PublicationType>
-      <DetailViewUrl>https://casaimobiliariaes.com.br/ad/residencial-jardins-de-manguinhos-yahoo/</DetailViewUrl>
-      <Media>
-        <Item medium="image" caption="img1" primary="true">https://casaimobiliariaes.com.br/wp-content/uploads/2026/06/WhatsApp-Image-2026-06-16-at-18.33.24-4.jpeg</Item>
-        <Item medium="image" caption="img2">https://casaimobiliariaes.com.br/wp-content/uploads/2026/06/WhatsApp-Image-2026-06-16-at-18.33.23-3.jpeg</Item>
-        <Item medium="image" caption="img3">https://casaimobiliariaes.com.br/wp-content/uploads/2026/06/WhatsApp-Image-2026-06-16-at-18.33.23-4.jpeg</Item>
-        <Item medium="image" caption="img4">https://casaimobiliariaes.com.br/wp-content/uploads/2026/06/WhatsApp-Image-2026-06-16-at-18.33.23.jpeg</Item>
-        <Item medium="image" caption="img5">https://casaimobiliariaes.com.br/wp-content/uploads/2026/06/WhatsApp-Image-2026-06-16-at-18.33.24-3.jpeg</Item>
-        <Item medium="image" caption="img6">https://casaimobiliariaes.com.br/wp-content/uploads/2026/06/WhatsApp-Image-2026-06-16-at-18.33.25-4.jpeg</Item>
-        <Item medium="image" caption="img7">https://casaimobiliariaes.com.br/wp-content/uploads/2026/06/WhatsApp-Image-2026-06-16-at-18.33.25-3.jpeg</Item>
-        <Item medium="image" caption="img8">https://casaimobiliariaes.com.br/wp-content/uploads/2026/06/WhatsApp-Image-2026-06-16-at-18.33.25-2.jpeg</Item>
-        <Item medium="image" caption="img9">https://casaimobiliariaes.com.br/wp-content/uploads/2026/06/WhatsApp-Image-2026-06-16-at-18.33.25-1.jpeg</Item>
-        <Item medium="image" caption="img10">https://casaimobiliariaes.com.br/wp-content/uploads/2026/06/WhatsApp-Image-2026-06-16-at-18.33.23-1.jpeg</Item>
-        <Item medium="image" caption="img11">https://casaimobiliariaes.com.br/wp-content/uploads/2026/06/WhatsApp-Image-2026-06-16-at-18.33.23-2.jpeg</Item>
-        <Item medium="image" caption="img12">https://casaimobiliariaes.com.br/wp-content/uploads/2026/06/WhatsApp-Image-2026-06-16-at-18.33.24-1.jpeg</Item>
-        <Item medium="image" caption="img13">https://casaimobiliariaes.com.br/wp-content/uploads/2026/06/WhatsApp-Image-2026-06-16-at-18.33.24-2.jpeg</Item>
-        <Item medium="image" caption="img14">https://casaimobiliariaes.com.br/wp-content/uploads/2026/06/WhatsApp-Image-2026-06-16-at-18.33.24.jpeg</Item>
-        <Item medium="image" caption="img15">https://casaimobiliariaes.com.br/wp-content/uploads/2026/06/WhatsApp-Image-2026-06-16-at-18.33.25-5.jpeg</Item>
-        <Item medium="image" caption="img16">https://casaimobiliariaes.com.br/wp-content/uploads/2026/06/WhatsApp-Image-2026-06-16-at-18.33.25.jpeg</Item>
-        <Item medium="image" caption="img17">https://casaimobiliariaes.com.br/wp-content/uploads/2026/06/WhatsApp-Image-2026-06-16-at-18.33.26-1.jpeg</Item>
-        <Item medium="image" caption="img18">https://casaimobiliariaes.com.br/wp-content/uploads/2026/06/WhatsApp-Image-2026-06-16-at-18.33.26-2.jpeg</Item>
-        <Item medium="image" caption="img19">https://casaimobiliariaes.com.br/wp-content/uploads/2026/06/WhatsApp-Image-2026-06-16-at-18.33.26-3.jpeg</Item>
-        <Item medium="image" caption="img20">https://casaimobiliariaes.com.br/wp-content/uploads/2026/06/WhatsApp-Image-2026-06-16-at-18.33.26-4.jpeg</Item>
-      </Media>
-      <Details>
-        <UsageType>Residential</UsageType>
-        <PropertyType>Residential / Home</PropertyType>
-        <Description><![CDATA[RESIDENCIAL JARDINS DE MANGUINHOS Exclusividade, conforto e sofisticação em Morada de Laranjeiras | Serra/ES Residencial Jardins de Manguinhos, um empreendimento pensado para quem busca qualidade de vida, arquitetura contemporânea e excelente potencial de valorização. Localizado em uma das regiões que mais crescem na Serra/ES, o residencial reúne apenas 09 casas exclusivas, distribuídas em dois pavimentos, com projeto moderno e ambientes amplos, cuidadosamente planejados para proporcionar conforto e funcionalidade no dia a dia. Destaques do empreendimento ✔️ 135 m² de área construída ✔️ 03 quartos, sendo 01 suíte ✔️ Espaço office ✔️ Sala integrada à cozinha em conceito aberto ✔️ Área gourmet privativa ✔️ 03 banheiros ✔️ Garagem coberta para 02 veículos ✔️ Fachada moderna e imponente ✔️ Excelente iluminação natural e ventilação cruzada ✔️ Infraestrutura para ar-condicionado Split nos quartos e sala ✔️ Preparação para energia solar, cerca elétrica e videomonitoramento ✔️ Portões em alumínio branco com visor em vidro ✔️ Portas e janelas em alumínio preto ✔️ Acabamento de alto padrão, com materiais de primeira linha Arquitetura pensada para viver bem Cada detalhe do Residencial Jardins de Manguinhos foi desenvolvido para unir estética, conforto e durabilidade. A cozinha integrada à sala e à área gourmet cria um ambiente acolhedor para receber amigos e familiares, enquanto a suíte principal oferece espaço generoso, com possibilidade de implantação de closet integrado ao banheiro. Além disso, a construção segue rigorosamente as normas técnicas e os projetos de engenharia, aplicando boas práticas construtivas que garantem segurança e maior vida útil ao imóvel. Um investimento inteligente Situado em uma região de constante crescimento e valorização, o Residencial Jardins de Manguinhos oferece excelente custo-benefício para quem deseja morar bem ou investir em um patrimônio sólido e promissor. Previsão de entrega: Julho de 2026. As unidades possuem características e valores variáveis conforme localização e disponibilidade. Entre em contato para receber informações atualizadas, condições comerciais e agendar uma apresentação exclusiva. Observação: Imagens meramente ilustrativas. Os acabamentos e especificações técnicas devem ser consultados no Memorial Descritivo do empreendimento. RNT]]></Description>
-        <ListPrice currency="BRL">1100000</ListPrice>
-        <LivingArea unit="square metres">135</LivingArea>
-        <Bedrooms>3</Bedrooms>
-        <Bathrooms>3</Bathrooms>
-        <Garage type="Parking Space">2</Garage>
-      </Details>
-      <Location displayAddress="Neighborhood">
-        <Country abbreviation="BR">Brasil</Country>
-        <State abbreviation="ES"><![CDATA[Espirito Santo]]></State>
-        <City><![CDATA[Serra]]></City>
-        <Neighborhood><![CDATA[Morada de Laranjeiras]]></Neighborhood>
         <PostalCode>29160-000</PostalCode>
       </Location>
       <ContactInfo>
