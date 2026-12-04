@@ -6,10 +6,387 @@
     <Provider>Casa Imobiliaria ES</Provider>
     <Email>contato@casaimobiliariaes.com.br</Email>
     <ContactName>Casa Imobiliaria ES</ContactName>
-    <PublishDate>2026-12-03T06:20:36</PublishDate>
+    <PublishDate>2026-12-04T14:22:58</PublishDate>
     <Telephone>(27) 3070-4717</Telephone>
   </Header>
   <Listings>
+    <Listing>
+      <ListingID>LE-30416</ListingID>
+      <Title><![CDATA[Aluguel no Condomínio Veredas Buritis, Andar Alto com Vista Livre!! - LE]]></Title>
+      <TransactionType>For Sale</TransactionType>
+      <PublicationType>STANDARD</PublicationType>
+      <DetailViewUrl>https://casaimobiliariaes.com.br/ad/aluguel-no-condominio-veredas-buritis-altar-alto-com-vista-livre/</DetailViewUrl>
+      <Media>
+        <Item medium="image" caption="img1" primary="true">https://casaimobiliariaes.com.br/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-23-at-16.18.11-1.jpeg</Item>
+        <Item medium="image" caption="img2">https://casaimobiliariaes.com.br/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-23-at-16.18.11-3.jpeg</Item>
+        <Item medium="image" caption="img3">https://casaimobiliariaes.com.br/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-23-at-16.18.11-2.jpeg</Item>
+        <Item medium="image" caption="img4">https://casaimobiliariaes.com.br/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-23-at-16.18.10.jpeg</Item>
+        <Item medium="image" caption="img5">https://casaimobiliariaes.com.br/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-23-at-16.18.11.jpeg</Item>
+        <Item medium="image" caption="img6">https://casaimobiliariaes.com.br/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-23-at-16.18.12-1.jpeg</Item>
+        <Item medium="image" caption="img7">https://casaimobiliariaes.com.br/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-23-at-16.18.12-2.jpeg</Item>
+        <Item medium="image" caption="img8">https://casaimobiliariaes.com.br/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-23-at-16.18.12.jpeg</Item>
+        <Item medium="image" caption="img9">https://casaimobiliariaes.com.br/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-23-at-16.18.13.jpeg</Item>
+        <Item medium="image" caption="img10">https://casaimobiliariaes.com.br/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-23-at-16.18.13-1.jpeg</Item>
+        <Item medium="image" caption="img11">https://casaimobiliariaes.com.br/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-23-at-16.18.13-2.jpeg</Item>
+        <Item medium="image" caption="img12">https://casaimobiliariaes.com.br/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-23-at-16.18.13-3.jpeg</Item>
+        <Item medium="image" caption="img13">https://casaimobiliariaes.com.br/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-09-at-13.08.08-3-1.jpeg</Item>
+        <Item medium="image" caption="img14">https://casaimobiliariaes.com.br/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-09-at-13.08.08-2-2.jpeg</Item>
+        <Item medium="image" caption="img15">https://casaimobiliariaes.com.br/wp-content/uploads/2026/11/Playground-de-Madeira-ao-Sol-1.png</Item>
+        <Item medium="image" caption="img16">https://casaimobiliariaes.com.br/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-09-at-13.08.12-2-1.jpeg</Item>
+        <Item medium="image" caption="img17">https://casaimobiliariaes.com.br/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-09-at-13.08.12-1-1-1.jpeg</Item>
+        <Item medium="image" caption="img18">https://casaimobiliariaes.com.br/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-09-at-13.08.13-1-1.jpeg</Item>
+        <Item medium="image" caption="img19">https://casaimobiliariaes.com.br/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-09-at-13.08.08-4.jpeg</Item>
+      </Media>
+      <Details>
+        <UsageType>Residential</UsageType>
+        <PropertyType>Residential / Apartment</PropertyType>
+        <Description><![CDATA[✨ More com conforto, sofisticação e em uma das melhores localizações de Laranjeiras! ✨ Se você procura um apartamento amplo, moderno e em uma localização privilegiada, esta é a oportunidade perfeita! 📍 Condomínio Veredas Buritis Localizado em Colina de Laranjeiras , o imóvel oferece fácil acesso aos principais comércios e serviços da região, como supermercados, shopping, escolas, farmácias, bancos, restaurantes, academias e tudo o que você precisa para viver com praticidade. O apartamento dispõe de: ✅ 2 quartos, sendo 1 suíte; ✅ Sala ampla; ✅ Varanda gourmet; ✅ Cozinha espaçosa; ✅ 2 banheiros; Aluguel: R$ 2.900,0 (Com condomínio incluso). IPTU: R$ 250,00 (Média) Disposto a negociações. Garantias aceitas para locação pela imobiliária: caução no valor equivalente a 3 (três) meses de aluguel ou seguro fiança . Se você busca um imóvel que reúne espaço, elegância e praticidade em um dos bairros mais valorizados da Serra, esta é a escolha certa! 📞 Agende sua visita e venha conhecer este excelente apartamento! CasaImobies]]></Description>
+        <ListPrice currency="BRL">2900</ListPrice>
+        <LivingArea unit="square metres">70</LivingArea>
+        <Bedrooms>2</Bedrooms>
+        <Bathrooms>2</Bathrooms>
+      </Details>
+      <Location displayAddress="Neighborhood">
+        <Country abbreviation="BR">Brasil</Country>
+        <State abbreviation="ES"><![CDATA[Espirito Santo]]></State>
+        <City><![CDATA[Serra]]></City>
+        <Neighborhood><![CDATA[Colina de Laranjeiras]]></Neighborhood>
+        <PostalCode>29160-000</PostalCode>
+      </Location>
+      <ContactInfo>
+        <Name>Casa Imobiliaria ES</Name>
+        <Email>contato@casaimobiliariaes.com.br</Email>
+        <Website>https://casaimobiliariaes.com.br</Website>
+        <Telephone>(27) 3070-4717</Telephone>
+      </ContactInfo>
+    </Listing>
+    <Listing>
+      <ListingID>LE-31274</ListingID>
+      <Title><![CDATA[Apartamento kitnet em Jardim Camburi! - LE]]></Title>
+      <TransactionType>For Sale</TransactionType>
+      <PublicationType>STANDARD</PublicationType>
+      <DetailViewUrl>https://casaimobiliariaes.com.br/ad/apartamento-kitnet-em-jardim-camburi/</DetailViewUrl>
+      <Media>
+        <Item medium="image" caption="img1" primary="true">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-04-at-07.03.09-2.jpeg</Item>
+        <Item medium="image" caption="img2">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-04-at-07.03.09.jpeg</Item>
+        <Item medium="image" caption="img3">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-04-at-07.03.10-1.jpeg</Item>
+        <Item medium="image" caption="img4">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-04-at-07.03.09-1.jpeg</Item>
+        <Item medium="image" caption="img5">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-04-at-07.03.09-3.jpeg</Item>
+        <Item medium="image" caption="img6">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-04-at-07.03.09-4.jpeg</Item>
+        <Item medium="image" caption="img7">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-04-at-07.03.08.jpeg</Item>
+        <Item medium="image" caption="img8">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-04-at-07.03.08-1.jpeg</Item>
+        <Item medium="image" caption="img9">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-04-at-07.03.08-2.jpeg</Item>
+        <Item medium="image" caption="img10">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-04-at-07.03.08-3.jpeg</Item>
+        <Item medium="image" caption="img11">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-04-at-07.03.10.jpeg</Item>
+      </Media>
+      <Details>
+        <UsageType>Residential</UsageType>
+        <PropertyType>Residential / Apartment</PropertyType>
+        <Description><![CDATA[KITNET À VENDA EM JARDIM CAMBURI – EXCELENTE OPORTUNIDADE! Ótima oportunidade para morar ou investir em Jardim Camburi! Imóvel localizado em rua super tranquila, em condomínio residencial, familiar e muito agradável. Características do imóvel: &#8211; 1 quarto &#8211; 1 sala &#8211; 1 cozinha &#8211; 1 banheiro &#8211; Varanda de frente para a rua &#8211; Sol da manhã &#8211; Super bem ventilado &#8211; 1 vaga de garagem coberta Localização privilegiada: Próximo ao Cartório de Jardim Camburi e ao Shopping Plaza, com fácil acesso a comércios e serviços. Valores: R$ 232.000,00 para pagamento à vista. R$ 250.000,00 caso envolva carro ou moto como parte do pagamento. Condomínio: R$ 150,00. ⚠️ Atenção: imóvel não aceita financiamento. Venda somente à vista. Entre em contato para mais informações e agende uma visita! RM.]]></Description>
+        <ListPrice currency="BRL">232000</ListPrice>
+        <LivingArea unit="square metres">39</LivingArea>
+        <Bedrooms>1</Bedrooms>
+        <Bathrooms>1</Bathrooms>
+        <Garage type="Parking Space">1</Garage>
+      </Details>
+      <Location displayAddress="Neighborhood">
+        <Country abbreviation="BR">Brasil</Country>
+        <State abbreviation="ES"><![CDATA[Espirito Santo]]></State>
+        <City><![CDATA[Vitória]]></City>
+        <Neighborhood><![CDATA[Jardim Camburi]]></Neighborhood>
+        <PostalCode>29160-000</PostalCode>
+      </Location>
+      <ContactInfo>
+        <Name>Casa Imobiliaria ES</Name>
+        <Email>contato@casaimobiliariaes.com.br</Email>
+        <Website>https://casaimobiliariaes.com.br</Website>
+        <Telephone>(27) 3070-4717</Telephone>
+      </ContactInfo>
+    </Listing>
+    <Listing>
+      <ListingID>LE-31243</ListingID>
+      <Title><![CDATA[OPORTUNIDADE 2 CASAS + PONTO COMERCIAL – PARQUE RES. LARANJEIRAS - LE]]></Title>
+      <TransactionType>For Sale</TransactionType>
+      <PublicationType>STANDARD</PublicationType>
+      <DetailViewUrl>https://casaimobiliariaes.com.br/ad/oportunidade-2-casas-ponto-comercial-parque-res-laranjeiras/</DetailViewUrl>
+      <Media>
+        <Item medium="image" caption="img1" primary="true">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-03-at-17.22.14-1.jpeg</Item>
+        <Item medium="image" caption="img2">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-03-at-15.58.44.jpeg</Item>
+        <Item medium="image" caption="img3">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-03-at-15.58.34-3.jpeg</Item>
+        <Item medium="image" caption="img4">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-03-at-15.58.31-1.jpeg</Item>
+        <Item medium="image" caption="img5">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-03-at-15.58.33.jpeg</Item>
+        <Item medium="image" caption="img6">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-03-at-15.58.31.jpeg</Item>
+        <Item medium="image" caption="img7">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/Sala-Moderna-e-Impecavel.png</Item>
+        <Item medium="image" caption="img8">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/Quarto-Minimalista-com-Janela-Arqueada.png</Item>
+        <Item medium="image" caption="img9">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-03-at-16.35.08.jpeg</Item>
+        <Item medium="image" caption="img10">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-03-at-15.58.29.jpeg</Item>
+        <Item medium="image" caption="img11">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-03-at-15.58.27.jpeg</Item>
+        <Item medium="image" caption="img12">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-03-at-17.03.35-4.jpeg</Item>
+        <Item medium="image" caption="img13">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-03-at-17.03.35-2.jpeg</Item>
+        <Item medium="image" caption="img14">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-03-at-17.03.35.jpeg</Item>
+        <Item medium="image" caption="img15">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-03-at-15.58.20-1.jpeg</Item>
+        <Item medium="image" caption="img16">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-03-at-15.58.19-1.jpeg</Item>
+        <Item medium="image" caption="img17">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-03-at-17.03.35-3.jpeg</Item>
+        <Item medium="image" caption="img18">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-03-at-15.58.54.jpeg</Item>
+        <Item medium="image" caption="img19">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-03-at-15.58.49.jpeg</Item>
+        <Item medium="image" caption="img20">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-03-at-17.16.20.jpeg</Item>
+      </Media>
+      <Details>
+        <UsageType>Residential</UsageType>
+        <PropertyType>Residential / Home</PropertyType>
+        <Description><![CDATA[OPORTUNIDADE ÚNICA &#8211; 2 CASAS + PONTO COMERCIAL &#8211; PARQUE RESIDENCIAL LARANJEIRAS R$ 1.500.000,00 Você não está comprando só uma casa. Está comprando um patrimônio completo em uma das avenidas principais de Laranjeiras! SÃO DUAS CASAS INDEPENDENTES NO MESMO TERRENO: CASA 1 &#8211; 1º PISO 3 Quartos, sendo 1 Suíte e 2 Banheiros Cozinha ampla e funcional com despensa Área Gourmet completa com Churrasqueira Jardim Lavabo CASA 2 &#8211; 2º PISO 2 Quartos, sendo 1 Suíte e 2 Banheiros Cozinha ampla e funcional com despensa Área Gourmet completa com Churrasqueira Lavabo Garagem para 3 carros PONTO COMERCIAL AO LADO-LOJA Faz parte do imóvel! Perfeito para quem quer morar e empreender no mesmo lugar, ou garantir uma renda extra com aluguel. POR QUE ESSE IMÓVEL É DIFERENTE? 2 casas = more em uma e alugue a outra, ou more com a família toda Ponto comercial em avenida principal, com alto fluxo e visibilidade Localização privilegiada em Parque Residencial Laranjeiras Ideal para quem busca morar bem + investir com inteligência 2 áreas gourmet com churrasco, perfeito para reunir a família Parque Residencial Laranjeiras &#8211; Serra / ES Em plena Avenida Principal &#8211; muito bem localizada Uma oportunidade como essa não aparece duas vezes! Agende sua visita agora! RNT &#8211; AV]]></Description>
+        <ListPrice currency="BRL">1500000</ListPrice>
+        <LivingArea unit="square metres">260</LivingArea>
+        <Bedrooms>3</Bedrooms>
+        <Bathrooms>3</Bathrooms>
+        <Garage type="Parking Space">3</Garage>
+      </Details>
+      <Location displayAddress="Neighborhood">
+        <Country abbreviation="BR">Brasil</Country>
+        <State abbreviation="ES"><![CDATA[Espirito Santo]]></State>
+        <City><![CDATA[Serra]]></City>
+        <Neighborhood><![CDATA[Parque Residencial Laranjeiras]]></Neighborhood>
+        <PostalCode>29160-000</PostalCode>
+      </Location>
+      <ContactInfo>
+        <Name>Casa Imobiliaria ES</Name>
+        <Email>contato@casaimobiliariaes.com.br</Email>
+        <Website>https://casaimobiliariaes.com.br</Website>
+        <Telephone>(27) 3070-4717</Telephone>
+      </ContactInfo>
+    </Listing>
+    <Listing>
+      <ListingID>LE-31238</ListingID>
+      <Title><![CDATA[Casa Duplex 3 Quartos com Suíte e Área Gourmet - LE]]></Title>
+      <TransactionType>For Sale</TransactionType>
+      <PublicationType>STANDARD</PublicationType>
+      <DetailViewUrl>https://casaimobiliariaes.com.br/ad/casa-duplex-3-quartos-com-suite-e-area-gourmet/</DetailViewUrl>
+      <Media>
+        <Item medium="image" caption="img1" primary="true">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-11-12-at-12.09.5119.jpeg</Item>
+        <Item medium="image" caption="img2">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-11-12-at-12.09.5121.jpeg</Item>
+        <Item medium="image" caption="img3">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-11-12-at-12.09.5018.jpeg</Item>
+        <Item medium="image" caption="img4">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-11-12-at-12.09.435.jpeg</Item>
+        <Item medium="image" caption="img5">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-11-12-at-12.09.5017.jpeg</Item>
+        <Item medium="image" caption="img6">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-11-12-at-12.09.4814.jpeg</Item>
+        <Item medium="image" caption="img7">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-11-12-at-12.09.4711.jpeg</Item>
+        <Item medium="image" caption="img8">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-11-12-at-12.09.4713.jpeg</Item>
+        <Item medium="image" caption="img9">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-11-12-at-12.09.436.jpeg</Item>
+        <Item medium="image" caption="img10">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-11-12-at-12.09.459.jpeg</Item>
+        <Item medium="image" caption="img11">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-11-12-at-12.09.5225.jpeg</Item>
+        <Item medium="image" caption="img12">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-11-12-at-12.09.423.jpeg</Item>
+        <Item medium="image" caption="img13">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-11-12-at-12.09.4712.jpeg</Item>
+        <Item medium="image" caption="img14">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-11-12-at-12.09.447.jpeg</Item>
+        <Item medium="image" caption="img15">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-11-12-at-12.09.448.jpeg</Item>
+        <Item medium="image" caption="img16">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-11-12-at-12.09.4610.jpeg</Item>
+        <Item medium="image" caption="img17">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-11-12-at-12.09.5120.jpeg</Item>
+        <Item medium="image" caption="img18">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-11-12-at-12.09.4815.jpeg</Item>
+        <Item medium="image" caption="img19">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-11-12-at-12.09.4916.jpeg</Item>
+      </Media>
+      <Details>
+        <UsageType>Residential</UsageType>
+        <PropertyType>Residential / Home</PropertyType>
+        <Description><![CDATA[Casa com 3 Quartos e Área Gourmet Excelente oportunidade para quem busca conforto, espaço e praticidade para toda a família! O imóvel conta com 108 m² de área privativa e 180 m² de terreno , com ambientes bem distribuídos e pensados para proporcionar conforto no dia a dia. São 3 quartos, sendo 1 suíte, sala confortável, cozinha com móveis planejados, banheiro social, lavabo e área de serviço. O imóvel também possui móveis planejados nos ambientes, área gourmet com churrasqueira, sistema de energia solar com placas fotovoltaicas e 1 vaga de garagem. A casa está localizada a 3 quadras do mar em Estância Monazítica em Jacaraípe, oferece um ambiente tranquilo, familiar e seguro. Possui fácil acesso a supermercados, padarias e comércios. Venha conhecer de perto esse imóvel e descubra tudo o que ele pode oferecer para você e sua família! Entre em contato e agende sua visita! LU]]></Description>
+        <ListPrice currency="BRL">850000</ListPrice>
+        <LivingArea unit="square metres">180</LivingArea>
+        <Bedrooms>3</Bedrooms>
+        <Bathrooms>1</Bathrooms>
+        <Garage type="Parking Space">1</Garage>
+      </Details>
+      <Location displayAddress="Neighborhood">
+        <Country abbreviation="BR">Brasil</Country>
+        <State abbreviation="ES"><![CDATA[Espirito Santo]]></State>
+        <City><![CDATA[Serra]]></City>
+        <Neighborhood><![CDATA[Estância Monazítica]]></Neighborhood>
+        <PostalCode>29160-000</PostalCode>
+      </Location>
+      <ContactInfo>
+        <Name>Casa Imobiliaria ES</Name>
+        <Email>contato@casaimobiliariaes.com.br</Email>
+        <Website>https://casaimobiliariaes.com.br</Website>
+        <Telephone>(27) 3070-4717</Telephone>
+      </ContactInfo>
+    </Listing>
+    <Listing>
+      <ListingID>LE-31189</ListingID>
+      <Title><![CDATA[Aparamento 3 quartos com suíte em Castelândia - LE]]></Title>
+      <TransactionType>For Sale</TransactionType>
+      <PublicationType>STANDARD</PublicationType>
+      <DetailViewUrl>https://casaimobiliariaes.com.br/ad/aparamento-3-quartos-com-suite-em-castelandia/</DetailViewUrl>
+      <Media>
+        <Item medium="image" caption="img1" primary="true">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-03-at-11.04.05-3-Copia.jpeg</Item>
+        <Item medium="image" caption="img2">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-03-at-11.04.05-4-Copia.jpeg</Item>
+        <Item medium="image" caption="img3">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-03-at-11.04.05-2-Copia.jpeg</Item>
+        <Item medium="image" caption="img4">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-03-at-11.04.05-1-Copia.jpeg</Item>
+        <Item medium="image" caption="img5">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-03-at-11.04.06-3-Copia.jpeg</Item>
+        <Item medium="image" caption="img6">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-03-at-11.04.04.jpeg</Item>
+        <Item medium="image" caption="img7">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-03-at-11.04.06-Copia.jpeg</Item>
+        <Item medium="image" caption="img8">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-03-at-11.04.06-1-Copia.jpeg</Item>
+        <Item medium="image" caption="img9">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-03-at-11.04.07-Copia.jpeg</Item>
+        <Item medium="image" caption="img10">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-03-at-11.04.07-4-Copia.jpeg</Item>
+        <Item medium="image" caption="img11">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-03-at-11.04.07-2-Copia.jpeg</Item>
+        <Item medium="image" caption="img12">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-03-at-11.04.04-3-Copia.jpeg</Item>
+        <Item medium="image" caption="img13">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-03-at-11.04.05-Copia.jpeg</Item>
+        <Item medium="image" caption="img14">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-03-at-11.04.04-1.jpeg</Item>
+        <Item medium="image" caption="img15">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-03-at-11.04.04-2.jpeg</Item>
+      </Media>
+      <Details>
+        <UsageType>Residential</UsageType>
+        <PropertyType>Residential / Apartment</PropertyType>
+        <Description><![CDATA[APARTAMENTO DE 3 QUARTOS COM SUÍTE EM CASTELÂNDIA – JACARAÍPE! Apartamento com 77 m², bem distribuídos em 3 quartos, sendo um suíte, sala de estar e jantar integrada, cozinha funcional, área de serviço e banheiro social. O imóvel conta ainda com 1 vaga de garagem. Ideal para quem busca praticidade, acessibilidade e conforto para toda a família. O Condomínio Castelândia 1ª Etapa oferece um ambiente tranquilo, familiar e seguro, com portaria e segurança 24 horas. Conta com churrasqueira, playground, mercadinho self service 24h além de um ambiente silencioso e agradável. Localização estratégica em Castelândia, próximo a farmácias, supermercados, padaria etc. proporcionando praticidade para o dia a dia e comodidade para toda a família. Venha conhecer de perto este apartamento e descobrir tudo o que ele pode oferecer para você e sua família! LU]]></Description>
+        <ListPrice currency="BRL">320000</ListPrice>
+        <LivingArea unit="square metres">77</LivingArea>
+        <Bedrooms>3</Bedrooms>
+        <Bathrooms>1</Bathrooms>
+        <Garage type="Parking Space">1</Garage>
+      </Details>
+      <Location displayAddress="Neighborhood">
+        <Country abbreviation="BR">Brasil</Country>
+        <State abbreviation="ES"><![CDATA[Espirito Santo]]></State>
+        <City><![CDATA[Serra]]></City>
+        <Neighborhood><![CDATA[Castelândia]]></Neighborhood>
+        <PostalCode>29160-000</PostalCode>
+      </Location>
+      <ContactInfo>
+        <Name>Casa Imobiliaria ES</Name>
+        <Email>contato@casaimobiliariaes.com.br</Email>
+        <Website>https://casaimobiliariaes.com.br</Website>
+        <Telephone>(27) 3070-4717</Telephone>
+      </ContactInfo>
+    </Listing>
+    <Listing>
+      <ListingID>LE-31165</ListingID>
+      <Title><![CDATA[CASA MODERNA DUPLEX 03 QUARTOS – COLINA DE LARANJEIRAS - LE]]></Title>
+      <TransactionType>For Sale</TransactionType>
+      <PublicationType>STANDARD</PublicationType>
+      <DetailViewUrl>https://casaimobiliariaes.com.br/ad/casa-moderna-duplex-03-quartos-colina-de-laranjeiras/</DetailViewUrl>
+      <Media>
+        <Item medium="image" caption="img1" primary="true">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-03-at-10.12.10-1.jpeg</Item>
+        <Item medium="image" caption="img2">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-03-at-10.12.10-2.jpeg</Item>
+        <Item medium="image" caption="img3">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-03-at-10.12.13-1.jpeg</Item>
+        <Item medium="image" caption="img4">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-03-at-10.12.11.jpeg</Item>
+        <Item medium="image" caption="img5">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-03-at-10.12.13.jpeg</Item>
+        <Item medium="image" caption="img6">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-03-at-10.12.10-5.jpeg</Item>
+        <Item medium="image" caption="img7">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-03-at-10.12.12-4.jpeg</Item>
+        <Item medium="image" caption="img8">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-03-at-10.12.12-2.jpeg</Item>
+        <Item medium="image" caption="img9">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-03-at-10.12.12-1.jpeg</Item>
+        <Item medium="image" caption="img10">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-03-at-10.12.12.jpeg</Item>
+        <Item medium="image" caption="img11">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-03-at-10.12.11-3.jpeg</Item>
+        <Item medium="image" caption="img12">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-03-at-10.12.10-4.jpeg</Item>
+        <Item medium="image" caption="img13">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-03-at-10.12.11-2.jpeg</Item>
+        <Item medium="image" caption="img14">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-03-at-10.12.11-1.jpeg</Item>
+        <Item medium="image" caption="img15">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-03-at-10.12.12-3.jpeg</Item>
+        <Item medium="image" caption="img16">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-03-at-10.12.13-2.jpeg</Item>
+        <Item medium="image" caption="img17">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-03-at-10.12.10-6.jpeg</Item>
+        <Item medium="image" caption="img18">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-03-at-10.12.09.jpeg</Item>
+        <Item medium="image" caption="img19">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-03-at-10.12.10.jpeg</Item>
+      </Media>
+      <Details>
+        <UsageType>Residential</UsageType>
+        <PropertyType>Residential / Home</PropertyType>
+        <Description><![CDATA[CASA MODERNA DUPLEX &#8211; COLINA DE LARANJEIRAS No bairro mais procurado da Serra, existe uma casa esperando por você. Não é só uma casa nova. É o lugar onde sua família vai criar as melhores memórias. Moderna, sofisticada e pronta para morar. Você entra e já se imagina vivendo aqui. O QUE VOCÊ VAI ENCONTRAR: 3 Suítes &#8211; 1 Suíte Master + 2 Quartos com Suíte Canadense Sala ampla integrada com Cozinha Americana &#8211; espaço perfeito para reunir a família Lavabo social Garagem coberta para 2 carros 147m² de puro conforto e bom gosto DIFERENCIAIS QUE FAZEM A DIFERENÇA: Casa NOVA, acabamento moderno de alto padrão Arquitetura duplex que valoriza cada metro Iluminação natural e ambientes arejados Bairro mais procurado da Serra, valorização garantida Perto de escolas, comércios, avenidas e tudo que você precisa Colina de Laranjeiras &#8211; Serra / ES Quem conhece Colina de Laranjeiras sabe: quem chega, não quer mais sair. E essa oportunidade não vai ficar disponível por muito tempo. Agende sua visita HOJE! JH]]></Description>
+        <ListPrice currency="BRL">920000</ListPrice>
+        <LivingArea unit="square metres">147</LivingArea>
+        <Bedrooms>3</Bedrooms>
+        <Bathrooms>3</Bathrooms>
+        <Garage type="Parking Space">2</Garage>
+      </Details>
+      <Location displayAddress="Neighborhood">
+        <Country abbreviation="BR">Brasil</Country>
+        <State abbreviation="ES"><![CDATA[Espirito Santo]]></State>
+        <City><![CDATA[Serra]]></City>
+        <Neighborhood><![CDATA[Colina de Laranjeiras]]></Neighborhood>
+        <PostalCode>29160-000</PostalCode>
+      </Location>
+      <ContactInfo>
+        <Name>Casa Imobiliaria ES</Name>
+        <Email>contato@casaimobiliariaes.com.br</Email>
+        <Website>https://casaimobiliariaes.com.br</Website>
+        <Telephone>(27) 3070-4717</Telephone>
+      </ContactInfo>
+    </Listing>
+    <Listing>
+      <ListingID>LE-31137</ListingID>
+      <Title><![CDATA[Apartamento 2 quartos no cond. Vila verde – Solar do porto - LE]]></Title>
+      <TransactionType>For Sale</TransactionType>
+      <PublicationType>STANDARD</PublicationType>
+      <DetailViewUrl>https://casaimobiliariaes.com.br/ad/apartamento-2-quartos-no-cond-vila-verde-solar-do-porto/</DetailViewUrl>
+      <Media>
+        <Item medium="image" caption="img1" primary="true">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-02-at-11.08.17-5.jpeg</Item>
+        <Item medium="image" caption="img2">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-02-at-11.08.17-7.jpeg</Item>
+        <Item medium="image" caption="img3">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-02-at-11.08.17-8.jpeg</Item>
+        <Item medium="image" caption="img4">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-02-at-11.08.17-3.jpeg</Item>
+        <Item medium="image" caption="img5">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-02-at-11.08.17-4.jpeg</Item>
+        <Item medium="image" caption="img6">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-02-at-11.08.17.jpeg</Item>
+        <Item medium="image" caption="img7">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-02-at-11.08.17-1.jpeg</Item>
+        <Item medium="image" caption="img8">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-02-at-11.08.17-2.jpeg</Item>
+        <Item medium="image" caption="img9">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-02-at-11.08.17-11.jpeg</Item>
+        <Item medium="image" caption="img10">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-02-at-11.08.17-12.jpeg</Item>
+        <Item medium="image" caption="img11">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-02-at-11.08.17-13.jpeg</Item>
+      </Media>
+      <Details>
+        <UsageType>Residential</UsageType>
+        <PropertyType>Residential / Apartment</PropertyType>
+        <Description><![CDATA[Excelente oportunidade! Unidade 2 quartos, 3 lances de escada, 2 quartos, sala, cozinha com modulados novos,banheiro social e conta com uma vaga de garagem. Condomínio conta com churrasqueira, playground, quadra poliesportiva e portaria 24 horas. Bairro super bem localizado em loteamento residencial, próximo de padarias, escolas, farmácias e a Av. de Porto Canoa. JL/IRC]]></Description>
+        <ListPrice currency="BRL">240000</ListPrice>
+        <LivingArea unit="square metres">47</LivingArea>
+        <Bedrooms>2</Bedrooms>
+        <Bathrooms>1</Bathrooms>
+      </Details>
+      <Location displayAddress="Neighborhood">
+        <Country abbreviation="BR">Brasil</Country>
+        <State abbreviation="ES"><![CDATA[Espirito Santo]]></State>
+        <City><![CDATA[Serra]]></City>
+        <Neighborhood><![CDATA[Planície da Serra]]></Neighborhood>
+        <PostalCode>29160-000</PostalCode>
+      </Location>
+      <ContactInfo>
+        <Name>Casa Imobiliaria ES</Name>
+        <Email>contato@casaimobiliariaes.com.br</Email>
+        <Website>https://casaimobiliariaes.com.br</Website>
+        <Telephone>(27) 3070-4717</Telephone>
+      </ContactInfo>
+    </Listing>
+    <Listing>
+      <ListingID>LE-31092</ListingID>
+      <Title><![CDATA[Apartamento amplo à venda em Jardim da Penha ! - LE]]></Title>
+      <TransactionType>For Sale</TransactionType>
+      <PublicationType>STANDARD</PublicationType>
+      <DetailViewUrl>https://casaimobiliariaes.com.br/ad/apartamento-amplo-a-venda-em-jardim-da-penha/</DetailViewUrl>
+      <Media>
+        <Item medium="image" caption="img1" primary="true">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-03-at-09.53.44.jpeg</Item>
+        <Item medium="image" caption="img2">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-03-at-10.02.55-1.jpeg</Item>
+        <Item medium="image" caption="img3">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-03-at-10.02.55.jpeg</Item>
+        <Item medium="image" caption="img4">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-03-at-09.56.29.jpeg</Item>
+        <Item medium="image" caption="img5">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-02-at-18.18.36-1.jpeg</Item>
+        <Item medium="image" caption="img6">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-03-at-10.02.54.jpeg</Item>
+        <Item medium="image" caption="img7">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-02-at-18.18.36-3.jpeg</Item>
+        <Item medium="image" caption="img8">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-02-at-18.18.36-2.jpeg</Item>
+        <Item medium="image" caption="img9">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-03-at-09.53.44-1.jpeg</Item>
+      </Media>
+      <Details>
+        <UsageType>Residential</UsageType>
+        <PropertyType>Residential / Apartment</PropertyType>
+        <Description><![CDATA[APARTAMENTO AMPLO À VENDA EM JARDIM DA PENHA !! Excelente oportunidade em uma das melhores localizações de Jardim da Penha! Apartamento grande, com 95 m², muito bem distribuído, espaçoso e bem ventilado, ideal para quem busca conforto e praticidade. Características do imóvel: &#8211; 03 quartos &#8211; 1 banheiro &#8211; Cozinha ampla &#8211; Área de serviço totalmente separada &#8211; Ambientes espaçosos e bem ventilados &#8211; 1 vaga de garagem &#8211; Terceiro andar (acesso por escadas 2 lances) &#8211; 95 m² &#8211; Varanda &#8211; Localização privilegiada em Jardim da Penha, próximo a comércios, serviços e facilidades do bairro. Entre em contato e agende sua visita! CEP: 29050-420 RM.]]></Description>
+        <ListPrice currency="BRL">700000</ListPrice>
+        <LivingArea unit="square metres">95</LivingArea>
+        <Bedrooms>3</Bedrooms>
+        <Bathrooms>1</Bathrooms>
+        <Garage type="Parking Space">1</Garage>
+      </Details>
+      <Location displayAddress="Neighborhood">
+        <Country abbreviation="BR">Brasil</Country>
+        <State abbreviation="ES"><![CDATA[Espirito Santo]]></State>
+        <City><![CDATA[Vitória]]></City>
+        <Neighborhood><![CDATA[Jardim da Penha]]></Neighborhood>
+        <PostalCode>29160-000</PostalCode>
+      </Location>
+      <ContactInfo>
+        <Name>Casa Imobiliaria ES</Name>
+        <Email>contato@casaimobiliariaes.com.br</Email>
+        <Website>https://casaimobiliariaes.com.br</Website>
+        <Telephone>(27) 3070-4717</Telephone>
+      </ContactInfo>
+    </Listing>
     <Listing>
       <ListingID>LE-31085</ListingID>
       <Title><![CDATA[AMPLO APARTAMENTO 3 QUARTOS, SUÍTE- BENTO FERREIRA - LE]]></Title>
@@ -81,7 +458,7 @@
       <Details>
         <UsageType>Residential</UsageType>
         <PropertyType>Residential / Apartment</PropertyType>
-        <Description><![CDATA[Sobre More em um dos bairros mais desejados de Vitória, com conforto, segurança e qualidade de vida! Excelente oportunidade para morar ou investir, um dos bairros mais valorizados e completos de Vitória/ES, ideal para quem busca praticidade no dia a dia sem abrir mão do conforto e do lazer. Este apartamento de frente, localizado em andar alto e com privilegiado sol da manhã, reúne características muito desejadas por quem procura um imóvel diferenciado com área de 117m². Características do imóvel 3 quartos, sendo 1 suíte; Elevadores. Apartamento de frente; Sol da manhã. Varanda. 2 vagas de garagem soltas e cobertas. Lazer completo na cobertura Uma estrutura perfeita para aproveitar momentos especiais com a família e os amigos, sem precisar sair de casa: Piscina; Sauna; Academia; Salão de festas. Churrasqueira; Brinquedoteca. Segurança e comodidade Condomínio com excelente estrutura de lazer; Duas vagas de garagem independentes e cobertas. Localização: BENTO FERREIRA– Vitória/ES. Uma excelente oportunidade para quem deseja viver com conforto em uma das regiões mais procuradas da capital capixaba, com lazer completo, segurança e praticidade. Entre em contato e agende sua visita! Venha conhecer de perto essa oportunidade e descubra seu próximo endereço. ED. MONTE CARLO. CEP. 29050-680 Tel (27) 99812.7017 Creci 7594 MG/JH]]></Description>
+        <Description><![CDATA[More em um dos bairros mais desejados de Vitória, com conforto, segurança e qualidade de vida! Excelente oportunidade para morar ou investir, um dos bairros mais valorizados e completos de Vitória/ES, ideal para quem busca praticidade no dia a dia sem abrir mão do conforto e do lazer. Este apartamento de frente, localizado em andar alto e com privilegiado sol da manhã, reúne características muito desejadas por quem procura um imóvel diferenciado com área de 117m². Características do imóvel 3 quartos, sendo 1 suíte; Elevadores. Apartamento de frente; Sol da manhã. Varanda. 2 vagas de garagem soltas e cobertas. Lazer completo na cobertura Uma estrutura perfeita para aproveitar momentos especiais com a família e os amigos, sem precisar sair de casa: Piscina; Sauna; Academia; Salão de festas. Churrasqueira; Brinquedoteca. Segurança e comodidade Condomínio com excelente estrutura de lazer; Duas vagas de garagem independentes e cobertas. Localização: BENTO FERREIRA– Vitória/ES. Uma excelente oportunidade para quem deseja viver com conforto em uma das regiões mais procuradas da capital capixaba, com lazer completo, segurança e praticidade. Entre em contato e agende sua visita! Venha conhecer de perto essa oportunidade e descubra seu próximo endereço. ED. MONTE CARLO. CEP. 29050-680 Tel (27) 99812.7017 Creci 7594 MG/JH]]></Description>
         <ListPrice currency="BRL">1644456</ListPrice>
         <LivingArea unit="square metres">117</LivingArea>
         <Bedrooms>3</Bedrooms>
@@ -4302,7 +4679,7 @@
       <Details>
         <UsageType>Residential</UsageType>
         <PropertyType>Residential / Apartment</PropertyType>
-        <Description><![CDATA[APARTAMENTO AMPLO E SOFISTICADO NO CENTRO DE VILA VELHA Excelente oportunidade para quem busca conforto, espaço e praticidade em uma das regiões mais tradicionais de Vila Velha. Com 140 m² de área privativa, este amplo apartamento oferece ambientes espaçosos, aconchegantes e muito bem distribuídos, proporcionando conforto e qualidade de vida para toda a família. São 3 quartos, sendo 1 suíte, todos com armários planejados, além de 2 vagas de garagem. O imóvel conta com excelente iluminação natural e sol da manhã. A sala possui piso laminado de madeira, assim como dois dos quartos, enquanto a suíte apresenta piso de madeira, conferindo charme e aconchego aos ambientes. A cozinha moderna em conceito aberto é um dos grandes destaques do apartamento, equipada com torre quente e cooktop, integrando funcionalidade e elegância ao espaço social. A área de serviço é independente da cozinha e dispõe de dois tanques, além de quarto de serviço, oferecendo ainda mais praticidade e organização no dia a dia. Lazer e comodidade: Piscina; Salão de festas. Localização privilegiada: situado no Centro de Vila Velha, com fácil acesso a uma ampla variedade de comércios, supermercados, bancos, serviços e demais conveniências da região. Valor de venda: R$ 750.000,00 Condomínio: R$ 660,00 Uma excelente oportunidade para quem valoriza ambientes amplos, conforto, funcionalidade e localização estratégica. Agende sua visita e venha conhecer este excelente apartamento! LC CEP 29.100-301]]></Description>
+        <Description><![CDATA[APARTAMENTO AMPLO E SOFISTICADO NO CENTRO DE VILA VELHA Excelente oportunidade para quem busca conforto, espaço e praticidade em uma das regiões mais tradicionais de Vila Velha. Com 140 m² de área privativa, este amplo apartamento oferece ambientes espaçosos, aconchegantes e muito bem distribuídos, proporcionando conforto e qualidade de vida para toda a família. São 3 quartos, sendo 1 suíte, todos com armários planejados, além de 2 vagas de garagem. O imóvel conta com excelente iluminação natural e sol da manhã. A sala possui piso laminado de madeira, assim como dois dos quartos, enquanto a suíte apresenta piso de madeira, conferindo charme e aconchego aos ambientes. A cozinha moderna em conceito aberto é um dos grandes destaques do apartamento, equipada com torre quente e cooktop, integrando funcionalidade e elegância ao espaço social. A área de serviço é independente da cozinha e dispõe de dois tanques, além de quarto de serviço, oferecendo ainda mais praticidade e organização no dia a dia. Lazer e comodidade: Piscina; Salão de festas. Localização privilegiada: situado no Centro de Vila Velha, com fácil acesso a uma ampla variedade de comércios, supermercados, bancos, serviços e demais conveniências da região. Valor de venda: R$ 730.000,00 Condomínio: R$ 660,00 Uma excelente oportunidade para quem valoriza ambientes amplos, conforto, funcionalidade e localização estratégica. Agende sua visita e venha conhecer este excelente apartamento! LC CEP 29.100-301]]></Description>
         <ListPrice currency="BRL">750000</ListPrice>
         <LivingArea unit="square metres">140</LivingArea>
         <Bedrooms>3</Bedrooms>
@@ -6762,54 +7139,6 @@
       </ContactInfo>
     </Listing>
     <Listing>
-      <ListingID>LE-25957</ListingID>
-      <Title><![CDATA[APARTAMENTO DE 2 QUARTOS PARA LOCAÇÃO - LE]]></Title>
-      <TransactionType>For Sale</TransactionType>
-      <PublicationType>STANDARD</PublicationType>
-      <DetailViewUrl>https://casaimobiliariaes.com.br/ad/apartamento-de-2-quartos-para-locacao-nova-zelandia-serra-es/</DetailViewUrl>
-      <Media>
-        <Item medium="image" caption="img1" primary="true">https://casaimobiliariaes.com.br/wp-content/uploads/2026/10/20251017_093006-scaled.jpg</Item>
-        <Item medium="image" caption="img2">https://casaimobiliariaes.com.br/wp-content/uploads/2026/10/WhatsApp-Image-2026-10-01-at-09.32.15-2.jpeg</Item>
-        <Item medium="image" caption="img3">https://casaimobiliariaes.com.br/wp-content/uploads/2026/10/WhatsApp-Image-2026-10-01-at-09.32.17-2.jpeg</Item>
-        <Item medium="image" caption="img4">https://casaimobiliariaes.com.br/wp-content/uploads/2026/10/WhatsApp-Image-2026-10-01-at-09.32.17-1.jpeg</Item>
-        <Item medium="image" caption="img5">https://casaimobiliariaes.com.br/wp-content/uploads/2026/10/WhatsApp-Image-2026-10-01-at-09.32.13.jpeg</Item>
-        <Item medium="image" caption="img6">https://casaimobiliariaes.com.br/wp-content/uploads/2026/10/WhatsApp-Image-2026-10-01-at-09.32.14.jpeg</Item>
-        <Item medium="image" caption="img7">https://casaimobiliariaes.com.br/wp-content/uploads/2026/10/WhatsApp-Image-2026-10-01-at-09.32.16.jpeg</Item>
-        <Item medium="image" caption="img8">https://casaimobiliariaes.com.br/wp-content/uploads/2026/10/WhatsApp-Image-2026-10-01-at-09.32.15-1.jpeg</Item>
-        <Item medium="image" caption="img9">https://casaimobiliariaes.com.br/wp-content/uploads/2026/10/WhatsApp-Image-2026-10-01-at-09.32.15.jpeg</Item>
-        <Item medium="image" caption="img10">https://casaimobiliariaes.com.br/wp-content/uploads/2026/10/WhatsApp-Image-2026-10-01-at-09.32.17.jpeg</Item>
-        <Item medium="image" caption="img11">https://casaimobiliariaes.com.br/wp-content/uploads/2026/10/20251017_092938-scaled.jpg</Item>
-        <Item medium="image" caption="img12">https://casaimobiliariaes.com.br/wp-content/uploads/2026/10/20251017_092943-scaled.jpg</Item>
-        <Item medium="image" caption="img13">https://casaimobiliariaes.com.br/wp-content/uploads/2026/10/20251017_092953-scaled.jpg</Item>
-        <Item medium="image" caption="img14">https://casaimobiliariaes.com.br/wp-content/uploads/2026/10/20251017_093022-scaled.jpg</Item>
-        <Item medium="image" caption="img15">https://casaimobiliariaes.com.br/wp-content/uploads/2026/10/20251017_093049-scaled.jpg</Item>
-        <Item medium="image" caption="img16">https://casaimobiliariaes.com.br/wp-content/uploads/2026/10/20251017_093110-scaled.jpg</Item>
-      </Media>
-      <Details>
-        <UsageType>Residential</UsageType>
-        <PropertyType>Residential / Apartment</PropertyType>
-        <Description><![CDATA[Excelente oportunidade para quem busca conforto, praticidade e lazer em um condomínio completo! Apartamento com 2 quartos , sala aconchegante, cozinha americana e ambientes bem distribuídos. O imóvel é de frente e recebe o agradável sol da manhã , proporcionando boa iluminação natural e um ambiente mais acolhedor. O condomínio oferece uma estrutura de lazer ideal para toda a família, com: • Piscina adulto e infantil • Salão de festas • 2 churrasqueiras • Playground Localização: Nova Zelândia – Serra/ES Aluguel: R$ 1.600,00 com condomínio incluso Uma excelente opção para quem deseja morar em um condomínio com lazer completo e excelente custo-benefício. Entre em contato e agende sua visita! DNO/ LC]]></Description>
-        <ListPrice currency="BRL">1600</ListPrice>
-        <LivingArea unit="square metres">43</LivingArea>
-        <Bedrooms>2</Bedrooms>
-        <Bathrooms>2</Bathrooms>
-        <Garage type="Parking Space">1</Garage>
-      </Details>
-      <Location displayAddress="Neighborhood">
-        <Country abbreviation="BR">Brasil</Country>
-        <State abbreviation="ES"><![CDATA[Espirito Santo]]></State>
-        <City><![CDATA[Serra]]></City>
-        <Neighborhood><![CDATA[Nova Zelândia]]></Neighborhood>
-        <PostalCode>29160-000</PostalCode>
-      </Location>
-      <ContactInfo>
-        <Name>Casa Imobiliaria ES</Name>
-        <Email>contato@casaimobiliariaes.com.br</Email>
-        <Website>https://casaimobiliariaes.com.br</Website>
-        <Telephone>(27) 3070-4717</Telephone>
-      </ContactInfo>
-    </Listing>
-    <Listing>
       <ListingID>LE-25968</ListingID>
       <Title><![CDATA[TERRENO PLANO À VENDA – NOVA ZELÂNDIA, SERRA/ES - LE]]></Title>
       <TransactionType>For Sale</TransactionType>
@@ -7183,47 +7512,6 @@
         <State abbreviation="ES"><![CDATA[Espirito Santo]]></State>
         <City><![CDATA[Vitória]]></City>
         <Neighborhood><![CDATA[Barro Vermelho]]></Neighborhood>
-        <PostalCode>29160-000</PostalCode>
-      </Location>
-      <ContactInfo>
-        <Name>Casa Imobiliaria ES</Name>
-        <Email>contato@casaimobiliariaes.com.br</Email>
-        <Website>https://casaimobiliariaes.com.br</Website>
-        <Telephone>(27) 3070-4717</Telephone>
-      </ContactInfo>
-    </Listing>
-    <Listing>
-      <ListingID>LE-25808</ListingID>
-      <Title><![CDATA[Apartamento para locação no Condomínio Vista de Manguinhos! - LE]]></Title>
-      <TransactionType>For Sale</TransactionType>
-      <PublicationType>STANDARD</PublicationType>
-      <DetailViewUrl>https://casaimobiliariaes.com.br/ad/apartamento-para-locacao-no-condominio-vista-de-manguinhos/</DetailViewUrl>
-      <Media>
-        <Item medium="image" caption="img1" primary="true">https://casaimobiliariaes.com.br/wp-content/uploads/2026/09/Imagem-do-ChatGPT-30-de-set.-de-2026-16_45_47-9.png</Item>
-        <Item medium="image" caption="img2">https://casaimobiliariaes.com.br/wp-content/uploads/2026/09/Imagem-do-ChatGPT-30-de-set.-de-2026-16_45_41-4.png</Item>
-        <Item medium="image" caption="img3">https://casaimobiliariaes.com.br/wp-content/uploads/2026/09/Imagem-do-ChatGPT-30-de-set.-de-2026-16_45_39-2.png</Item>
-        <Item medium="image" caption="img4">https://casaimobiliariaes.com.br/wp-content/uploads/2026/09/Imagem-do-ChatGPT-30-de-set.-de-2026-16_45_44-7.png</Item>
-        <Item medium="image" caption="img5">https://casaimobiliariaes.com.br/wp-content/uploads/2026/09/Imagem-do-ChatGPT-30-de-set.-de-2026-16_45_42-5.png</Item>
-        <Item medium="image" caption="img6">https://casaimobiliariaes.com.br/wp-content/uploads/2026/09/Imagem-do-ChatGPT-30-de-set.-de-2026-16_45_46-8.png</Item>
-        <Item medium="image" caption="img7">https://casaimobiliariaes.com.br/wp-content/uploads/2026/09/Imagem-do-ChatGPT-30-de-set.-de-2026-16_45_38-1.png</Item>
-        <Item medium="image" caption="img8">https://casaimobiliariaes.com.br/wp-content/uploads/2026/09/Imagem-do-ChatGPT-30-de-set.-de-2026-16_45_40-3.png</Item>
-        <Item medium="image" caption="img9">https://casaimobiliariaes.com.br/wp-content/uploads/2026/09/Imagem-do-ChatGPT-30-de-set.-de-2026-16_45_43-6.png</Item>
-      </Media>
-      <Details>
-        <UsageType>Residential</UsageType>
-        <PropertyType>Residential / Apartment</PropertyType>
-        <Description><![CDATA[Oportunidade para morar a poucos metros da praia de Manguinhos, Apartamento térreo, privativo no Condomínio Vista de Manguinhos. Unidade térreo | Sol da manhã | Área edificada: 60 m² Excelente apartamento, pronto para morar, composto por: • 2 quartos; • Sala; • Cozinha com armário; • Banheiro social; • Varanda privativa; • Lazer completo. Aluguel: R$ 1.900,00 (Com condomínio incluso, exceto consumos). IPTU: R$ 190,00 (Média) Disposto a negociações. Garantias aceitas para locação pela imobiliária: caução no valor equivalente a 3 (três) meses de aluguel ou seguro fiança . Excelente localização, próximo a: • Farmácias; • Supermercados; • Escolas; • Fácil acesso aos principais serviços e comércios da região. Agende sua visita e venha conhecer seu novo lar! DNO]]></Description>
-        <ListPrice currency="BRL">1900</ListPrice>
-        <LivingArea unit="square metres">60</LivingArea>
-        <Bedrooms>2</Bedrooms>
-        <Bathrooms>1</Bathrooms>
-        <Garage type="Parking Space">1</Garage>
-      </Details>
-      <Location displayAddress="Neighborhood">
-        <Country abbreviation="BR">Brasil</Country>
-        <State abbreviation="ES"><![CDATA[Espirito Santo]]></State>
-        <City><![CDATA[Serra]]></City>
-        <Neighborhood><![CDATA[Ourimar]]></Neighborhood>
         <PostalCode>29160-000</PostalCode>
       </Location>
       <ContactInfo>
