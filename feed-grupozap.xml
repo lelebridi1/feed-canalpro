@@ -6,10 +6,54 @@
     <Provider>Casa Imobiliaria ES</Provider>
     <Email>contato@casaimobiliariaes.com.br</Email>
     <ContactName>Casa Imobiliaria ES</ContactName>
-    <PublishDate>2026-12-05T15:15:13</PublishDate>
+    <PublishDate>2026-12-06T15:17:56</PublishDate>
     <Telephone>(27) 3070-4717</Telephone>
   </Header>
   <Listings>
+    <Listing>
+      <ListingID>LE-31368</ListingID>
+      <Title><![CDATA[Apartamento à venda no Ilha de Vitória Lazer Completo! - LE]]></Title>
+      <TransactionType>For Sale</TransactionType>
+      <PublicationType>STANDARD</PublicationType>
+      <DetailViewUrl>https://casaimobiliariaes.com.br/ad/apartamento-a-venda-no-ilha-de-vitoria-lazer-completo/</DetailViewUrl>
+      <Media>
+        <Item medium="image" caption="img1" primary="true">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-05-at-11.41.28-2.jpeg</Item>
+        <Item medium="image" caption="img2">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-05-at-11.41.28-5.jpeg</Item>
+        <Item medium="image" caption="img3">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-05-at-11.41.28-4.jpeg</Item>
+        <Item medium="image" caption="img4">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-05-at-11.41.28-6.jpeg</Item>
+        <Item medium="image" caption="img5">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-05-at-11.41.29.jpeg</Item>
+        <Item medium="image" caption="img6">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-05-at-11.41.29-2.jpeg</Item>
+        <Item medium="image" caption="img7">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-05-at-11.41.29-1.jpeg</Item>
+        <Item medium="image" caption="img8">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-05-at-11.41.29-3.jpeg</Item>
+        <Item medium="image" caption="img9">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-05-at-11.41.30-1.jpeg</Item>
+        <Item medium="image" caption="img10">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-05-at-11.41.30.jpeg</Item>
+        <Item medium="image" caption="img11">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-05-at-11.41.29-4.jpeg</Item>
+        <Item medium="image" caption="img12">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-05-at-11.41.28-3.jpeg</Item>
+      </Media>
+      <Details>
+        <UsageType>Residential</UsageType>
+        <PropertyType>Residential / Apartment</PropertyType>
+        <Description><![CDATA[APARTAMENTO À VENDA – ILHA DE VITÓRIA | COLINA DE LARANJEIRAS Excelente oportunidade para morar ou investir! Apartamento com 2 quartos, 1 banheiro, muito bem distribuído, com armários planejados nos quartos, cozinha e banheiro. Fechamento de varanda, Acabamento em porcelanato e uma linda vista para a piscina! O condomínio oferece lazer completo e segurança para toda a família: &#8211; Piscina adulto e infantil &#8211; Salão de festas &#8211; Área gourmet &#8211; Churrasqueira &#8211; Sala de jogos &#8211; Academia &#8211; Portaria 24 horas &#8211; 1 vaga de garagem Um condomínio completo, com conforto, lazer e praticidade em uma excelente localização! Entre em contato e agende sua visita! RM.]]></Description>
+        <ListPrice currency="BRL">390000</ListPrice>
+        <LivingArea unit="square metres">55</LivingArea>
+        <Bedrooms>2</Bedrooms>
+        <Bathrooms>1</Bathrooms>
+        <Garage type="Parking Space">1</Garage>
+      </Details>
+      <Location displayAddress="Neighborhood">
+        <Country abbreviation="BR">Brasil</Country>
+        <State abbreviation="ES"><![CDATA[Espirito Santo]]></State>
+        <City><![CDATA[Serra]]></City>
+        <Neighborhood><![CDATA[Colina de Laranjeiras]]></Neighborhood>
+        <PostalCode>29160-000</PostalCode>
+      </Location>
+      <ContactInfo>
+        <Name>Casa Imobiliaria ES</Name>
+        <Email>contato@casaimobiliariaes.com.br</Email>
+        <Website>https://casaimobiliariaes.com.br</Website>
+        <Telephone>(27) 3070-4717</Telephone>
+      </ContactInfo>
+    </Listing>
     <Listing>
       <ListingID>LE-31344</ListingID>
       <Title><![CDATA[Apartamento 2 quartos c/suíte para locação no Recreio das Palmeiras - LE]]></Title>
