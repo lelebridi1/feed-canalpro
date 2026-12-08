@@ -6,7 +6,7 @@
     <Provider>Casa Imobiliaria ES</Provider>
     <Email>contato@casaimobiliariaes.com.br</Email>
     <ContactName>Casa Imobiliaria ES</ContactName>
-    <PublishDate>2026-12-07T18:33:42</PublishDate>
+    <PublishDate>2026-12-08T17:43:20</PublishDate>
     <Telephone>(27) 3070-4717</Telephone>
   </Header>
   <Listings>
@@ -121,7 +121,7 @@
         <UsageType>Residential</UsageType>
         <PropertyType>Residential / Apartment</PropertyType>
         <Description><![CDATA[APARTAMENTO À VENDA – ILHA DE VITÓRIA | COLINA DE LARANJEIRAS Excelente oportunidade para morar ou investir! Apartamento com 2 quartos, 1 banheiro, muito bem distribuído, com armários planejados nos quartos, cozinha e banheiro. Fechamento de varanda, Acabamento em porcelanato e uma linda vista para a piscina! O condomínio oferece lazer completo e segurança para toda a família: &#8211; Piscina adulto e infantil &#8211; Salão de festas &#8211; Área gourmet &#8211; Churrasqueira &#8211; Sala de jogos &#8211; Academia &#8211; Portaria 24 horas &#8211; 1 vaga de garagem Um condomínio completo, com conforto, lazer e praticidade em uma excelente localização! Entre em contato e agende sua visita! RM.]]></Description>
-        <ListPrice currency="BRL">390000</ListPrice>
+        <ListPrice currency="BRL">370000</ListPrice>
         <LivingArea unit="square metres">55</LivingArea>
         <Bedrooms>2</Bedrooms>
         <Bathrooms>1</Bathrooms>
@@ -2853,48 +2853,6 @@
       </ContactInfo>
     </Listing>
     <Listing>
-      <ListingID>LE-29883</ListingID>
-      <Title><![CDATA[Oportunidade! Apartamento 2 quartos no Cond. Sauipe – Praia da Baleia - LE]]></Title>
-      <TransactionType>For Sale</TransactionType>
-      <PublicationType>STANDARD</PublicationType>
-      <DetailViewUrl>https://casaimobiliariaes.com.br/ad/oportunidade-apartamento-2-quartos-no-cond-sauipe-praia-da-baleia/</DetailViewUrl>
-      <Media>
-        <Item medium="image" caption="img1" primary="true">https://casaimobiliariaes.com.br/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-14-at-11.22.33-2.jpeg</Item>
-        <Item medium="image" caption="img2">https://casaimobiliariaes.com.br/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-14-at-11.22.32-1.jpeg</Item>
-        <Item medium="image" caption="img3">https://casaimobiliariaes.com.br/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-14-at-11.22.32-2.jpeg</Item>
-        <Item medium="image" caption="img4">https://casaimobiliariaes.com.br/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-14-at-11.22.32-3.jpeg</Item>
-        <Item medium="image" caption="img5">https://casaimobiliariaes.com.br/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-14-at-11.22.32-4.jpeg</Item>
-        <Item medium="image" caption="img6">https://casaimobiliariaes.com.br/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-14-at-11.22.32-5.jpeg</Item>
-        <Item medium="image" caption="img7">https://casaimobiliariaes.com.br/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-14-at-11.22.32-6.jpeg</Item>
-        <Item medium="image" caption="img8">https://casaimobiliariaes.com.br/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-14-at-11.22.32.jpeg</Item>
-        <Item medium="image" caption="img9">https://casaimobiliariaes.com.br/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-14-at-11.22.33.jpeg</Item>
-        <Item medium="image" caption="img10">https://casaimobiliariaes.com.br/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-14-at-11.26.56-1.jpeg</Item>
-      </Media>
-      <Details>
-        <UsageType>Residential</UsageType>
-        <PropertyType>Residential / Apartment</PropertyType>
-        <Description><![CDATA[Oportunidade!!! Excelente apartamento com 52 m², 1° andar, sol da manhã com varanda estendida. O imóvel possui 2 quartos e ambientes bem distribuídos, proporcionando conforto e praticidade no dia a dia. Conta com cozinha com área de serviço integrada, banheiro com box, uma vaga de garagem. Com lazer completo: piscina adulto e infantil, academia, quadra poliesportiva, playground, salão de festas, salão gourmet com churrasqueira, segurança e portaria 24hs Localização estratégica na Praia da Baleia. O imóvel está em uma região que proporciona proximidade com o litoral e facilidade de acesso aos serviços e conveniências do dia a dia. IRC/JL]]></Description>
-        <ListPrice currency="BRL">320000</ListPrice>
-        <LivingArea unit="square metres">52</LivingArea>
-        <Bedrooms>2</Bedrooms>
-        <Bathrooms>1</Bathrooms>
-        <Garage type="Parking Space">1</Garage>
-      </Details>
-      <Location displayAddress="Neighborhood">
-        <Country abbreviation="BR">Brasil</Country>
-        <State abbreviation="ES"><![CDATA[Espirito Santo]]></State>
-        <City><![CDATA[Serra]]></City>
-        <Neighborhood><![CDATA[Praia da Baleia]]></Neighborhood>
-        <PostalCode>29160-000</PostalCode>
-      </Location>
-      <ContactInfo>
-        <Name>Casa Imobiliaria ES</Name>
-        <Email>contato@casaimobiliariaes.com.br</Email>
-        <Website>https://casaimobiliariaes.com.br</Website>
-        <Telephone>(27) 3070-4717</Telephone>
-      </ContactInfo>
-    </Listing>
-    <Listing>
       <ListingID>LE-29869</ListingID>
       <Title><![CDATA[Excelente Casa 3 Quartos Suíte 2 Banheiros &#8211; Bairro Palmeiras &#8211; Serra - LE]]></Title>
       <TransactionType>For Sale</TransactionType>
@@ -4308,6 +4266,7 @@
         <PropertyType>Residential / Land Lot</PropertyType>
         <Description><![CDATA[LOTE À VENDA EM MANGUINHOS – SERRA/ES Excelente oportunidade para investir ou construir em Manguinhos, uma das regiões mais charmosas do litoral capixaba! Terreno com 348 m², contendo uma pequena construção, ideal para quem busca um espaço para desenvolver um projeto personalizado, ampliar uma estrutura existente ou investir em uma localização com potencial de valorização. Com excelente potencial para uso residencial, o imóvel oferece uma ótima oportunidade para quem deseja construir, reformar ou investir em uma das regiões mais procuradas da Serra. Destaques do imóvel: Área total de 348 m² Pequena construção existente Localização em Manguinhos, Serra – ES Ideal para construção, reforma ou investimento Valor de venda: R$ 450.000,00 Aproveite esta oportunidade de adquirir seu imóvel em Manguinhos! Entre em contato para mais informações e agende uma visita. PA]]></Description>
         <ListPrice currency="BRL">450000</ListPrice>
+        <LivingArea unit="square metres">8</LivingArea>
       </Details>
       <Location displayAddress="Neighborhood">
         <Country abbreviation="BR">Brasil</Country>
@@ -6474,58 +6433,6 @@
       </ContactInfo>
     </Listing>
     <Listing>
-      <ListingID>LE-26782</ListingID>
-      <Title><![CDATA[ARTAMENTO EXCLUSIVO A POUCAS QUADRAS DA PRAIA DE ITAPUÃ! - LE]]></Title>
-      <TransactionType>For Sale</TransactionType>
-      <PublicationType>STANDARD</PublicationType>
-      <DetailViewUrl>https://casaimobiliariaes.com.br/ad/exclusividade-e-sofisticacao-a-poucas-quadras-da-praia-de-itapua/</DetailViewUrl>
-      <Media>
-        <Item medium="image" caption="img1" primary="true">https://casaimobiliariaes.com.br/wp-content/uploads/2026/10/20261009_154808-scaled.jpg</Item>
-        <Item medium="image" caption="img2">https://casaimobiliariaes.com.br/wp-content/uploads/2026/10/20261009_154839-scaled.jpg</Item>
-        <Item medium="image" caption="img3">https://casaimobiliariaes.com.br/wp-content/uploads/2026/10/20261009_154925-scaled.jpg</Item>
-        <Item medium="image" caption="img4">https://casaimobiliariaes.com.br/wp-content/uploads/2026/10/20261009_155015-scaled.jpg</Item>
-        <Item medium="image" caption="img5">https://casaimobiliariaes.com.br/wp-content/uploads/2026/10/20261009_155119-scaled.jpg</Item>
-        <Item medium="image" caption="img6">https://casaimobiliariaes.com.br/wp-content/uploads/2026/10/20261009_155132-scaled.jpg</Item>
-        <Item medium="image" caption="img7">https://casaimobiliariaes.com.br/wp-content/uploads/2026/10/20261009_155222-scaled.jpg</Item>
-        <Item medium="image" caption="img8">https://casaimobiliariaes.com.br/wp-content/uploads/2026/10/20261009_155249-scaled.jpg</Item>
-        <Item medium="image" caption="img9">https://casaimobiliariaes.com.br/wp-content/uploads/2026/10/20261009_155257-scaled.jpg</Item>
-        <Item medium="image" caption="img10">https://casaimobiliariaes.com.br/wp-content/uploads/2026/10/20261009_155313-scaled.jpg</Item>
-        <Item medium="image" caption="img11">https://casaimobiliariaes.com.br/wp-content/uploads/2026/10/20261009_155323-scaled.jpg</Item>
-        <Item medium="image" caption="img12">https://casaimobiliariaes.com.br/wp-content/uploads/2026/10/20261009_160506-scaled.jpg</Item>
-        <Item medium="image" caption="img13">https://casaimobiliariaes.com.br/wp-content/uploads/2026/10/20261009_160538-1-scaled.jpg</Item>
-        <Item medium="image" caption="img14">https://casaimobiliariaes.com.br/wp-content/uploads/2026/10/IMG-20240614-WA0041.jpg</Item>
-        <Item medium="image" caption="img15">https://casaimobiliariaes.com.br/wp-content/uploads/2026/10/IMG-20240614-WA0042.jpg</Item>
-        <Item medium="image" caption="img16">https://casaimobiliariaes.com.br/wp-content/uploads/2026/10/IMG-20240614-WA0044.jpg</Item>
-        <Item medium="image" caption="img17">https://casaimobiliariaes.com.br/wp-content/uploads/2026/10/IMG-20240614-WA0040.jpg</Item>
-        <Item medium="image" caption="img18">https://casaimobiliariaes.com.br/wp-content/uploads/2026/10/IMG-20240614-WA0038.jpg</Item>
-        <Item medium="image" caption="img19">https://casaimobiliariaes.com.br/wp-content/uploads/2026/10/IMG-20240614-WA0039.jpg</Item>
-        <Item medium="image" caption="img20">https://casaimobiliariaes.com.br/wp-content/uploads/2026/10/IMG-20240614-WA0043.jpg</Item>
-      </Media>
-      <Details>
-        <UsageType>Residential</UsageType>
-        <PropertyType>Residential / Apartment</PropertyType>
-        <Description><![CDATA[EXCLUSIVIDADE E SOFISTICAÇÃO A POUCAS QUADRAS DA PRAIA DE ITAPUÃ! Apartamento de 150 m² | 4 quartos | 2 suítes | Vila Velha – ES Descubra o privilégio de morar em um apartamento exclusivo, que reúne amplitude, elegância e uma localização privilegiada em Itapuã, um dos bairros mais desejados de Vila Velha. Com 150 m² de área privativa , este imóvel oferece ambientes espaçosos e bem planejados, com 4 quartos, sendo 2 suítes, marcenaria de excelente qualidade e cortina de vidro, que agrega charme e funcionalidade ao ambiente. De frente e com sol da manhã , o apartamento proporciona excelente iluminação natural e uma atmosfera acolhedora, ideal para quem valoriza conforto e bem-estar. A apenas duas quadras da Praia de Itapuã , você desfruta da proximidade com o mar e da conveniência de viver em uma região valorizada, com fácil acesso a comércio, serviços, restaurantes e diversas facilidades. Um condomínio com lazer completo A estrutura de lazer foi projetada para proporcionar momentos especiais para toda a família: Piscinas adulto e infantil; Duas churrasqueiras; Salão de festas; Espaço gourmet; Espaço fitness; Sauna; Playground; E muito mais! 💎 Valor do investimento: R$ 1.895.000,00 Uma oportunidade diferenciada para quem busca um imóvel de alto padrão, com excelente metragem, acabamentos de qualidade, lazer completo e localização privilegiada próximo ao mar. Seu próximo endereço pode estar aqui. Agende uma visita e encante-se com cada detalhe deste apartamento exclusivo! Itapuã – Vila Velha/ES 150 m² de área privativa 4 quartos, sendo 2 suítes Apartamento de frente, sol da manhã Marcenaria de excelente qualidade e cortina de vidro Condomínio com lazer completo A apenas duas quadras da Praia de Itapuã Investimento: R$ 1.895.000,00 Condomínio R$900,00 LC Costa de Mônaco]]></Description>
-        <ListPrice currency="BRL">1895000</ListPrice>
-        <LivingArea unit="square metres">150</LivingArea>
-        <Bedrooms>4</Bedrooms>
-        <Bathrooms>1</Bathrooms>
-        <Garage type="Parking Space">2</Garage>
-      </Details>
-      <Location displayAddress="Neighborhood">
-        <Country abbreviation="BR">Brasil</Country>
-        <State abbreviation="ES"><![CDATA[Espirito Santo]]></State>
-        <City><![CDATA[Vila Velha]]></City>
-        <Neighborhood><![CDATA[Itapoã]]></Neighborhood>
-        <PostalCode>29100-000</PostalCode>
-      </Location>
-      <ContactInfo>
-        <Name>Casa Imobiliaria ES</Name>
-        <Email>contato@casaimobiliariaes.com.br</Email>
-        <Website>https://casaimobiliariaes.com.br</Website>
-        <Telephone>(27) 3070-4717</Telephone>
-      </ContactInfo>
-    </Listing>
-    <Listing>
       <ListingID>LE-26943</ListingID>
       <Title><![CDATA[OPORTUNIDADE DE INVESTIMENTO EM PRAIA GRANDE, FUNDÃO – ES - LE]]></Title>
       <TransactionType>For Sale</TransactionType>
@@ -6595,6 +6502,7 @@
         <Description><![CDATA[POUSADA À VENDA EM MANGUINHOS, SERRA – ES Excelente oportunidade de investimento no litoral capixaba Valor de venda: R$ 5.500.000,00 Imagine investir em um empreendimento com localização privilegiada, a poucos metros da praia, em uma das regiões litorâneas mais charmosas da Serra, no Espírito Santo. Esta pousada em Manguinhos reúne espaço, estrutura de hospedagem e ambientes de convivência em um imóvel com grande potencial para exploração comercial no setor hoteleiro e turístico. Com terreno de 1.000 m² e aproximadamente 900 m² de área construída, o empreendimento conta com diversas suítes, apartamentos independentes, loft, piscina, jardim e áreas de apoio, oferecendo uma estrutura versátil para diferentes possibilidades de operação. ESTRUTURA COMPLETA DO EMPREENDIMENTO Pavimento térreo Recepção Sala de TV Sala de café da manhã 4 suítes Lavabo Cozinha Lavanderia Varandas Banheiro para funcionários Vagas de garagem Piscina Loft nos fundos com 120 m² Primeiro pavimento 8 suítes 1 apartamento com 54 m² Segundo pavimento 2 apartamentos 4 suítes LAZER, CONFORTO E LOCALIZAÇÃO Jardim Piscina Ampla estrutura para hospedagem Localização a poucos metros da praia Manguinhos, Serra – Espírito Santo DIMENSÕES E DOCUMENTAÇÃO Área do terreno: 1.000 m² Área construída: aproximadamente 900 m² Documentação: imóvel escriturado Valor de venda: R$ 5.500.000,00 UMA OPORTUNIDADE PARA INVESTIDORES Um imóvel que reúne localização litorânea, estrutura diversificada e potencial para diferentes modelos de negócio ligados à hospedagem e ao turismo. Ideal para investidores, empresários do setor hoteleiro ou compradores que buscam um empreendimento com estrutura já constituída em uma região de interesse turístico. Invista em localização, estrutura e potencial de valorização no litoral capixaba. Localização: Manguinhos – Serra, Espírito Santo. Valor: R$ 5.500.000,00. Entre em contato para obter mais informações, agendar uma visita e conhecer de perto esta oportunidade de investimento a poucos metros do mar. PA]]></Description>
         <ListPrice currency="BRL">5500000</ListPrice>
         <LivingArea unit="square metres">1000</LivingArea>
+        <Bedrooms>16</Bedrooms>
         <Bathrooms>2</Bathrooms>
         <Garage type="Parking Space">7</Garage>
       </Details>
