@@ -6,10 +6,93 @@
     <Provider>Casa Imobiliaria ES</Provider>
     <Email>contato@casaimobiliariaes.com.br</Email>
     <ContactName>Casa Imobiliaria ES</ContactName>
-    <PublishDate>2026-12-08T17:43:20</PublishDate>
+    <PublishDate>2026-12-09T20:00:42</PublishDate>
     <Telephone>(27) 3070-4717</Telephone>
   </Header>
   <Listings>
+    <Listing>
+      <ListingID>LE-31477</ListingID>
+      <Title><![CDATA[Lote no Boulevard Lagoa Residence Resort – Setor Roxo | 455m² - LE]]></Title>
+      <TransactionType>For Sale</TransactionType>
+      <PublicationType>STANDARD</PublicationType>
+      <DetailViewUrl>https://casaimobiliariaes.com.br/ad/lote-no-boulevard-lagoa-residence-resort-setor-roxo-455m%c2%b2/</DetailViewUrl>
+      <Media>
+        <Item medium="image" caption="img1" primary="true">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-09-at-16.07.25-1.jpeg</Item>
+        <Item medium="image" caption="img2">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-09-at-16.07.25-2.jpeg</Item>
+        <Item medium="image" caption="img3">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-09-at-16.07.25-3.jpeg</Item>
+        <Item medium="image" caption="img4">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-09-at-16.07.25.jpeg</Item>
+        <Item medium="image" caption="img5">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-09-at-16.07.26-1.jpeg</Item>
+        <Item medium="image" caption="img6">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-09-at-16.07.26-2.jpeg</Item>
+        <Item medium="image" caption="img7">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-09-at-16.07.26-3.jpeg</Item>
+        <Item medium="image" caption="img8">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-09-at-16.07.26-4.jpeg</Item>
+        <Item medium="image" caption="img9">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-09-at-16.07.26.jpeg</Item>
+        <Item medium="image" caption="img10">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-09-at-16.07.27-1.jpeg</Item>
+        <Item medium="image" caption="img11">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-09-at-16.07.27.jpeg</Item>
+      </Media>
+      <Details>
+        <UsageType>Residential</UsageType>
+        <PropertyType>Residential / Land Lot</PropertyType>
+        <Description><![CDATA[Excelente oportunidade para construir a casa dos seus sonhos em um dos condomínios fechados mais completos e valorizados da Serra. Localizado no Setor Roxo do Boulevard Lagoa , este terreno plano oferece ótima metragem e posição privilegiada dentro do empreendimento. Características e Medidas do Terreno: Área total: 455,00 m² Frente (Rua Pau Ferro): 13,00 m Fundos (Lote 09): 13,00 m Lateral Esquerda (Lote 17): 34,50 m Lateral Direita (Lote 19): 34,50 m Estrutura e Lazer Completo de Resort: O Boulevard Lagoa foi projetado para oferecer qualidade de vida, contato com a natureza e segurança 24 horas para toda a família, contando com: Complexo Aquático: Piscina coberta e aquecida com raia, piscinas adulto e infantil descobertas, bar molhado e deck. Esportes e Bem-Estar: Academia equipada, quadras de tênis, quadra poliesportiva, campo de futebol society, pista de cooper/caminhada e ciclovia. Social e Gastronomia: Salão de festas, espaço gourmet, churrasqueiras, pub/boate e áreas de convivência integradas ao paisagismo. Família e Natureza: Lagoa natural com deck e área de contemplação, playgrounds, brinquedoteca, salão de jogos e extensas áreas verdes preservadas. Segurança: Portaria com controle de acesso rigoroso, monitoramento 24h e ronda motorizada. Entre em contato para mais informações, consulta de disponibilidade e agendamento de visita ao condomínio! LU]]></Description>
+        <ListPrice currency="BRL">730000</ListPrice>
+        <LivingArea unit="square metres">455</LivingArea>
+      </Details>
+      <Location displayAddress="Neighborhood">
+        <Country abbreviation="BR">Brasil</Country>
+        <State abbreviation="ES"><![CDATA[Espirito Santo]]></State>
+        <City><![CDATA[Serra]]></City>
+        <Neighborhood><![CDATA[Boulevard Lagoa]]></Neighborhood>
+        <PostalCode>29160-000</PostalCode>
+      </Location>
+      <ContactInfo>
+        <Name>Casa Imobiliaria ES</Name>
+        <Email>contato@casaimobiliariaes.com.br</Email>
+        <Website>https://casaimobiliariaes.com.br</Website>
+        <Telephone>(27) 3070-4717</Telephone>
+      </ContactInfo>
+    </Listing>
+    <Listing>
+      <ListingID>LE-31462</ListingID>
+      <Title><![CDATA[Apartamento térreo estilo garden com 2 vagas | Domingos Martins - LE]]></Title>
+      <TransactionType>For Sale</TransactionType>
+      <PublicationType>STANDARD</PublicationType>
+      <DetailViewUrl>https://casaimobiliariaes.com.br/ad/apartamento-terreo-estilo-garden-com-2-vagas-domingos-martins/</DetailViewUrl>
+      <Media>
+        <Item medium="image" caption="img1" primary="true">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/0b01c063-a78e-4df0-828e-3ace2dd84899-1.jpg</Item>
+        <Item medium="image" caption="img2">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/c298189d-d8ca-4b11-b155-eb08e129f126-1.jpg</Item>
+        <Item medium="image" caption="img3">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/99cc018e-b665-4db1-bfa3-fae718918fbc-1.jpg</Item>
+        <Item medium="image" caption="img4">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/dd83e200-a62e-4e6c-8897-6dcca01c13f4-1.jpg</Item>
+        <Item medium="image" caption="img5">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/ee25a6b1-cb15-4cf9-84a2-08fe39626e6b-1.jpg</Item>
+        <Item medium="image" caption="img6">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/163e8db7-1615-49fa-bd3e-f7653fe6c258-1.jpg</Item>
+        <Item medium="image" caption="img7">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/03011e30-9220-4d90-a634-39edffad8894-1.jpg</Item>
+        <Item medium="image" caption="img8">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/7b7ad33a-98ae-4526-8b7a-fce004b1a290-1.jpg</Item>
+        <Item medium="image" caption="img9">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/59e42feb-f99b-4c99-a1e8-f081ca2dae35-1.jpg</Item>
+        <Item medium="image" caption="img10">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/dbbad538-bec7-461f-af8a-1e2f45cf2763-1.jpg</Item>
+        <Item medium="image" caption="img11">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/e34d4432-7386-4f5e-8e43-1243216014ff-1.jpg</Item>
+      </Media>
+      <Details>
+        <UsageType>Residential</UsageType>
+        <PropertyType>Residential / Apartment</PropertyType>
+        <Description><![CDATA[Um café na Rua do Lazer, as compras no comércio de Campinho e uma área externa para aproveitar o fim da tarde em casa. É um pouco de como pode ser a rotina de quem mora no Parque Alpina. No Edifício Canto Verde, este apartamento fica no térreo, de fundos, próximo à APAE e a cerca de 10 minutos a pé da Rua do Lazer. * 3 quartos, sendo 1 suíte, e banheiro social * Aproximadamente 90 m² de área interna e 110 m² contando a área externa * 2 vagas de garagem, uma coberta e outra descoberta, um diferencial na região. * Elevador no edifício Não perca tempo! Entre em contato para agendar sua visita. Aceita Financiamento TR CEP: 29260-000 ED. Canto Verde]]></Description>
+        <ListPrice currency="BRL">940000</ListPrice>
+        <LivingArea unit="square metres">110</LivingArea>
+        <Bedrooms>3</Bedrooms>
+        <Bathrooms>2</Bathrooms>
+        <Garage type="Parking Space">2</Garage>
+      </Details>
+      <Location displayAddress="Neighborhood">
+        <Country abbreviation="BR">Brasil</Country>
+        <State abbreviation="ES"><![CDATA[Espirito Santo]]></State>
+        <City><![CDATA[Domingos Martins]]></City>
+        <Neighborhood><![CDATA[Centro]]></Neighborhood>
+        <PostalCode>29160-000</PostalCode>
+      </Location>
+      <ContactInfo>
+        <Name>Casa Imobiliaria ES</Name>
+        <Email>contato@casaimobiliariaes.com.br</Email>
+        <Website>https://casaimobiliariaes.com.br</Website>
+        <Telephone>(27) 3070-4717</Telephone>
+      </ContactInfo>
+    </Listing>
     <Listing>
       <ListingID>LE-31386</ListingID>
       <Title><![CDATA[Lindo Apartamento 2 Quartos em Colina de Laranjeiras ES - LE]]></Title>
@@ -2896,7 +2979,7 @@
     </Listing>
     <Listing>
       <ListingID>LE-29815</ListingID>
-      <Title><![CDATA[Excelente Casa Duplex 2 Quartos Suite &#8211; Resid Centro da Serra. - LE]]></Title>
+      <Title><![CDATA[Excelente Casa Duplex 2 Quartos Suite – Resid Centro da Serra. - LE]]></Title>
       <TransactionType>For Sale</TransactionType>
       <PublicationType>STANDARD</PublicationType>
       <DetailViewUrl>https://casaimobiliariaes.com.br/ad/excelente-casa-duplex-2-quartos-suite-resid-centro-da-serra/</DetailViewUrl>
@@ -2918,7 +3001,7 @@
         <UsageType>Residential</UsageType>
         <PropertyType>Residential / Home</PropertyType>
         <Description><![CDATA[Excelente oportunidade para quem busca conforto, privacidade e espaço para viver com qualidade de vida! Localizada no Residencial Centro da Serra, em Macafé, esta casa duplex individual é ideal para quem deseja conquistar seu próprio espaço e ter liberdade para aproveitar cada ambiente do imóvel. A casa conta com 80 m² de área construída, em um terreno de 170 m², distribuídos em dois pavimentos. São 2 quartos, sendo 1 suíte, além de 2 varandas com vista, proporcionando ambientes agradáveis para aproveitar momentos de descanso e tranquilidade. Um dos grandes diferenciais do imóvel é o amplo quintal, que oferece diversas possibilidades para você personalizar de acordo com suas necessidades. O espaço é ideal para construir uma área gourmet, instalar uma piscina, criar um ambiente de lazer ou até mesmo montar um belo jardim para reunir familiares e amigos. Por ser uma casa individual, proporciona mais privacidade e liberdade, além de oferecer espaço para realizar novos projetos e deixar o imóvel ainda mais aconchegante. Outro ponto importante é que a casa possui documentação em dia, proporcionando mais segurança e tranquilidade na hora de realizar a compra. Uma excelente oportunidade para quem procura uma casa com espaço externo, potencial de valorização e liberdade para construir o ambiente que sempre desejou. Entre em contato para obter mais informações e agende uma visita. JH/FB]]></Description>
-        <ListPrice currency="BRL">470000</ListPrice>
+        <ListPrice currency="BRL">440000</ListPrice>
         <LivingArea unit="square metres">170</LivingArea>
         <Bedrooms>2</Bedrooms>
         <Bathrooms>1</Bathrooms>
@@ -10733,57 +10816,6 @@
       </ContactInfo>
     </Listing>
     <Listing>
-      <ListingID>LE-22337</ListingID>
-      <Title><![CDATA[Apartamento 3 quartos com suíte no Ed. Martinica em Jardim Camburi. - LE]]></Title>
-      <TransactionType>For Sale</TransactionType>
-      <PublicationType>STANDARD</PublicationType>
-      <DetailViewUrl>https://casaimobiliariaes.com.br/ad/apartamento-3-quartos-com-suite-no-ed-martinica-em-jardim-camburi/</DetailViewUrl>
-      <Media>
-        <Item medium="image" caption="img1" primary="true">https://casaimobiliariaes.com.br/wp-content/uploads/2026/08/apto-beto1.jpeg</Item>
-        <Item medium="image" caption="img2">https://casaimobiliariaes.com.br/wp-content/uploads/2026/08/5b9bbe45-c704-4c14-8dd6-d354f4adc0a6bto-8.jpeg</Item>
-        <Item medium="image" caption="img3">https://casaimobiliariaes.com.br/wp-content/uploads/2026/08/beto-7.jpeg</Item>
-        <Item medium="image" caption="img4">https://casaimobiliariaes.com.br/wp-content/uploads/2026/08/beto-17.jpeg</Item>
-        <Item medium="image" caption="img5">https://casaimobiliariaes.com.br/wp-content/uploads/2026/08/beto2.jpeg</Item>
-        <Item medium="image" caption="img6">https://casaimobiliariaes.com.br/wp-content/uploads/2026/08/beto3.jpeg</Item>
-        <Item medium="image" caption="img7">https://casaimobiliariaes.com.br/wp-content/uploads/2026/08/beto4.jpeg</Item>
-        <Item medium="image" caption="img8">https://casaimobiliariaes.com.br/wp-content/uploads/2026/08/beto5.jpeg</Item>
-        <Item medium="image" caption="img9">https://casaimobiliariaes.com.br/wp-content/uploads/2026/08/beto6.jpeg</Item>
-        <Item medium="image" caption="img10">https://casaimobiliariaes.com.br/wp-content/uploads/2026/08/beto7.jpeg</Item>
-        <Item medium="image" caption="img11">https://casaimobiliariaes.com.br/wp-content/uploads/2026/08/beto10.jpeg</Item>
-        <Item medium="image" caption="img12">https://casaimobiliariaes.com.br/wp-content/uploads/2026/08/beto11.jpeg</Item>
-        <Item medium="image" caption="img13">https://casaimobiliariaes.com.br/wp-content/uploads/2026/08/beto13.jpeg</Item>
-        <Item medium="image" caption="img14">https://casaimobiliariaes.com.br/wp-content/uploads/2026/08/beto14.jpeg</Item>
-        <Item medium="image" caption="img15">https://casaimobiliariaes.com.br/wp-content/uploads/2026/08/beto15.jpeg</Item>
-        <Item medium="image" caption="img16">https://casaimobiliariaes.com.br/wp-content/uploads/2026/08/beto16.jpeg</Item>
-        <Item medium="image" caption="img17">https://casaimobiliariaes.com.br/wp-content/uploads/2026/08/beto19.jpeg</Item>
-        <Item medium="image" caption="img18">https://casaimobiliariaes.com.br/wp-content/uploads/2026/08/beto21.jpeg</Item>
-        <Item medium="image" caption="img19">https://casaimobiliariaes.com.br/wp-content/uploads/2026/08/download.png</Item>
-      </Media>
-      <Details>
-        <UsageType>Residential</UsageType>
-        <PropertyType>Residential / Apartment</PropertyType>
-        <Description><![CDATA[Edifício Martinica Apartamento com 3 quartos + 1, sendo 2 com suíte, bem arejados, sala ampla , cozinha e área de serviço bem espaçoso. Unidade com sol da manhã e excelente ventilação, proporcionando mais conforto e abundante iluminação natural em todos os ambientes com apenas 2 lances de escadas. O Edifício Martinica é torre única com 3 andares composto por 2 moradores por andar ideal para quem busca tranquilidade e conforto no melhor bairro de Vitória. Localizado em rua tranquila e residencial, próximo a mercados, escolas e comércios em geral, com fácil acesso ao transporte público e próximo a praia de Camburi. Agende sua visita e venha conhecer! AV/JBL]]></Description>
-        <ListPrice currency="BRL">650000</ListPrice>
-        <LivingArea unit="square metres">120</LivingArea>
-        <Bedrooms>3</Bedrooms>
-        <Bathrooms>3</Bathrooms>
-        <Garage type="Parking Space">1</Garage>
-      </Details>
-      <Location displayAddress="Neighborhood">
-        <Country abbreviation="BR">Brasil</Country>
-        <State abbreviation="ES"><![CDATA[Espirito Santo]]></State>
-        <City><![CDATA[Vitória]]></City>
-        <Neighborhood><![CDATA[Jardim Camburi]]></Neighborhood>
-        <PostalCode>29160-000</PostalCode>
-      </Location>
-      <ContactInfo>
-        <Name>Casa Imobiliaria ES</Name>
-        <Email>contato@casaimobiliariaes.com.br</Email>
-        <Website>https://casaimobiliariaes.com.br</Website>
-        <Telephone>(27) 3070-4717</Telephone>
-      </ContactInfo>
-    </Listing>
-    <Listing>
       <ListingID>LE-22049</ListingID>
       <Title><![CDATA[Apartamento 2 quartos c/ suíte, varanda, elevador em Jardim Camburi. - LE]]></Title>
       <TransactionType>For Sale</TransactionType>
@@ -12803,58 +12835,6 @@
         <City><![CDATA[Serra]]></City>
         <Neighborhood><![CDATA[Colina de Laranjeiras]]></Neighborhood>
         <PostalCode>29160-000</PostalCode>
-      </Location>
-      <ContactInfo>
-        <Name>Casa Imobiliaria ES</Name>
-        <Email>contato@casaimobiliariaes.com.br</Email>
-        <Website>https://casaimobiliariaes.com.br</Website>
-        <Telephone>(27) 3070-4717</Telephone>
-      </ContactInfo>
-    </Listing>
-    <Listing>
-      <ListingID>LE-18923</ListingID>
-      <Title><![CDATA[Lindo apartamento 3 quartos à venda na Praia da Costa! - LE]]></Title>
-      <TransactionType>For Sale</TransactionType>
-      <PublicationType>STANDARD</PublicationType>
-      <DetailViewUrl>https://casaimobiliariaes.com.br/ad/lindo-apartamento-3-quartos-a-venda-na-praia-da-costa/</DetailViewUrl>
-      <Media>
-        <Item medium="image" caption="img1" primary="true">https://casaimobiliariaes.com.br/wp-content/uploads/2026/06/WhatsApp-Image-2026-06-23-at-13.38.51.jpeg</Item>
-        <Item medium="image" caption="img2">https://casaimobiliariaes.com.br/wp-content/uploads/2026/06/WhatsApp-Image-2026-06-23-at-13.38.52-1.jpeg</Item>
-        <Item medium="image" caption="img3">https://casaimobiliariaes.com.br/wp-content/uploads/2026/06/WhatsApp-Image-2026-06-23-at-13.38.52.jpeg</Item>
-        <Item medium="image" caption="img4">https://casaimobiliariaes.com.br/wp-content/uploads/2026/06/WhatsApp-Image-2026-06-23-at-13.38.53.jpeg</Item>
-        <Item medium="image" caption="img5">https://casaimobiliariaes.com.br/wp-content/uploads/2026/06/WhatsApp-Image-2026-06-23-at-13.38.55.jpeg</Item>
-        <Item medium="image" caption="img6">https://casaimobiliariaes.com.br/wp-content/uploads/2026/06/WhatsApp-Image-2026-06-23-at-13.38.54-1.jpeg</Item>
-        <Item medium="image" caption="img7">https://casaimobiliariaes.com.br/wp-content/uploads/2026/06/WhatsApp-Image-2026-06-23-at-13.38.54-2.jpeg</Item>
-        <Item medium="image" caption="img8">https://casaimobiliariaes.com.br/wp-content/uploads/2026/06/WhatsApp-Image-2026-06-23-at-13.38.54.jpeg</Item>
-        <Item medium="image" caption="img9">https://casaimobiliariaes.com.br/wp-content/uploads/2026/06/WhatsApp-Image-2026-06-23-at-13.38.55-1.jpeg</Item>
-        <Item medium="image" caption="img10">https://casaimobiliariaes.com.br/wp-content/uploads/2026/06/WhatsApp-Image-2026-06-23-at-13.38.55-3.jpeg</Item>
-        <Item medium="image" caption="img11">https://casaimobiliariaes.com.br/wp-content/uploads/2026/06/WhatsApp-Image-2026-06-23-at-13.38.55-2.jpeg</Item>
-        <Item medium="image" caption="img12">https://casaimobiliariaes.com.br/wp-content/uploads/2026/06/WhatsApp-Image-2026-06-23-at-13.38.56-1.jpeg</Item>
-        <Item medium="image" caption="img13">https://casaimobiliariaes.com.br/wp-content/uploads/2026/06/WhatsApp-Image-2026-06-23-at-13.38.56-2.jpeg</Item>
-        <Item medium="image" caption="img14">https://casaimobiliariaes.com.br/wp-content/uploads/2026/06/WhatsApp-Image-2026-06-23-at-13.38.57.jpeg</Item>
-        <Item medium="image" caption="img15">https://casaimobiliariaes.com.br/wp-content/uploads/2026/06/WhatsApp-Image-2026-06-23-at-13.38.56.jpeg</Item>
-        <Item medium="image" caption="img16">https://casaimobiliariaes.com.br/wp-content/uploads/2026/06/WhatsApp-Image-2026-06-23-at-13.38.57-1.jpeg</Item>
-        <Item medium="image" caption="img17">https://casaimobiliariaes.com.br/wp-content/uploads/2026/06/WhatsApp-Image-2026-06-23-at-13.38.57-2.jpeg</Item>
-        <Item medium="image" caption="img18">https://casaimobiliariaes.com.br/wp-content/uploads/2026/06/WhatsApp-Image-2026-06-23-at-13.41.15-1.jpeg</Item>
-        <Item medium="image" caption="img19">https://casaimobiliariaes.com.br/wp-content/uploads/2026/06/WhatsApp-Image-2026-06-23-at-13.41.15.jpeg</Item>
-        <Item medium="image" caption="img20">https://casaimobiliariaes.com.br/wp-content/uploads/2026/06/WhatsApp-Image-2026-06-23-at-13.41.16.jpeg</Item>
-      </Media>
-      <Details>
-        <UsageType>Residential</UsageType>
-        <PropertyType>Residential / Apartment</PropertyType>
-        <Description><![CDATA[Apartamento à venda com 90m² no Edifício Mirage – Praia da Costa! More com conforto, sofisticação e praticidade em um apartamento totalmente montado e decorado, localizado na Avenida Antônio Gil Veloso, na charmosa Praia da Costa. O imóvel conta com: 3 quartos, sendo 1 suíte Banheiro social Sala ampla e aconchegante Cozinha americana integrada/Área de serviço 2 vagas de garagem cobertas Ambientes modernos, bem planejados e decorados Venda na modalidade porteira fechada: ficam todos os móveis, eletrodomésticos, decoração e itens presentes nas fotos. É entrar e morar! O condomínio oferece uma excelente estrutura de lazer com churrasqueira, piscina e sauna na cobertura, proporcionando uma vista incrível para a Praia da Costa — um verdadeiro convite para aproveitar momentos especiais com conforto e exclusividade. Ideal para quem busca praticidade, sofisticação e uma localização privilegiada, próximo à praia, restaurantes, comércio e toda a conveniência da região. Entre em contato para mais informações e agende sua visita! BOM]]></Description>
-        <ListPrice currency="BRL">1300000</ListPrice>
-        <LivingArea unit="square metres">90</LivingArea>
-        <Bedrooms>3</Bedrooms>
-        <Bathrooms>1</Bathrooms>
-        <Garage type="Parking Space">2</Garage>
-      </Details>
-      <Location displayAddress="Neighborhood">
-        <Country abbreviation="BR">Brasil</Country>
-        <State abbreviation="ES"><![CDATA[Espirito Santo]]></State>
-        <City><![CDATA[Vila Velha]]></City>
-        <Neighborhood><![CDATA[Praia da Costa]]></Neighborhood>
-        <PostalCode>29100-000</PostalCode>
       </Location>
       <ContactInfo>
         <Name>Casa Imobiliaria ES</Name>
@@ -14985,7 +14965,7 @@
       <Details>
         <UsageType>Residential</UsageType>
         <PropertyType>Residential / Home</PropertyType>
-        <Description><![CDATA[Casa Duplex 03 quartos com suíte no Condominio Monte Verde em Morada de Laranjeiras. Casa duplex geminada, totalmente montada e com uma área externa perfeita para receber familiares e amigos. Uma opção completa, confortável e pronta para morar em um dos condomínios mais desejados da região. &#8211; 3 quartos, sendo 1 suíte &#8211; 145m² de área construída + área externa &#8211; 2 vagas de garagem cobertas &#8211; Ótima ventilação &#8211; Armários na cozinha, sala e quartos &#8211; Área externa com cooktop O condomínio oferece uma estrutura completa de lazer, com piscina adulto e infantil, quadra poliesportiva, salão de festas, duas churrasqueiras, mercadinho, playground e portaria 24 horas, garantindo segurança e praticidade no dia a dia. O imóvel possui placas de energia solar instaladas antes da taxação, proporcionando ainda mais economia. Valor de venda: R$ 750.000,00 Aceita financiamento bancário e uso de FGTS. RNT]]></Description>
+        <Description><![CDATA[Casa Duplex 03 quartos com suíte no Condominio Monte Verde em Morada de Laranjeiras. Casa duplex geminada, totalmente montada e com uma área externa perfeita para receber familiares e amigos. Uma opção completa, confortável e pronta para morar em um dos condomínios mais desejados da região. &#8211; 3 quartos, sendo 1 suíte &#8211; 145m² de área construída + área externa &#8211; 2 vagas de garagem cobertas &#8211; Ótima ventilação &#8211; Armários na cozinha, sala e quartos &#8211; Área externa com cooktop O condomínio oferece uma estrutura completa de lazer, com piscina adulto e infantil, quadra poliesportiva, salão de festas, duas churrasqueiras, mercadinho, playground e portaria 24 horas, garantindo segurança e praticidade no dia a dia. O imóvel possui placas de energia solar instaladas antes da taxação, proporcionando ainda mais economia. Valor de venda: R$ 780.000,00 Aceita financiamento bancário e uso de FGTS. RNT]]></Description>
         <ListPrice currency="BRL">780000</ListPrice>
         <LivingArea unit="square metres">145</LivingArea>
         <Bedrooms>3</Bedrooms>
