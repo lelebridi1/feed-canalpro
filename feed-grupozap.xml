@@ -6,10 +6,101 @@
     <Provider>Casa Imobiliaria ES</Provider>
     <Email>contato@casaimobiliariaes.com.br</Email>
     <ContactName>Casa Imobiliaria ES</ContactName>
-    <PublishDate>2026-12-11T22:55:34</PublishDate>
+    <PublishDate>2026-12-12T21:38:06</PublishDate>
     <Telephone>(27) 3070-4717</Telephone>
   </Header>
   <Listings>
+    <Listing>
+      <ListingID>LE-31819</ListingID>
+      <Title><![CDATA[Casa de Luxo à Venda em Alphaville, Serra &#8211; ES | 5 Suítes. - LE]]></Title>
+      <TransactionType>For Sale</TransactionType>
+      <PublicationType>STANDARD</PublicationType>
+      <DetailViewUrl>https://casaimobiliariaes.com.br/ad/casa-de-luxo-a-venda-em-alphaville-serra-es-5-suites/</DetailViewUrl>
+      <Media>
+        <Item medium="image" caption="img1" primary="true">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/Interior-Moderno-com-Escada-Flutuante-e-Piscina.png</Item>
+        <Item medium="image" caption="img2">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/Cozinha-Moderna-com-Vista-para-a-Piscina.png</Item>
+        <Item medium="image" caption="img3">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-12-at-12.39.27.jpeg</Item>
+        <Item medium="image" caption="img4">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-12-at-12.39.28.jpeg</Item>
+        <Item medium="image" caption="img5">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-12-at-12.39.26-1.jpeg</Item>
+        <Item medium="image" caption="img6">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-12-at-11.14.44.jpeg</Item>
+        <Item medium="image" caption="img7">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/Interior-Moderno-Branco-e-Madeira.png</Item>
+        <Item medium="image" caption="img8">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-12-at-11.14.46-1.jpeg</Item>
+        <Item medium="image" caption="img9">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-12-at-12.39.25-1.jpeg</Item>
+        <Item medium="image" caption="img10">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/Interior-moderno-minimalista-vazio.png</Item>
+        <Item medium="image" caption="img11">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-12-at-11.14.51-2.jpeg</Item>
+        <Item medium="image" caption="img12">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-12-at-13.12.53.jpeg</Item>
+        <Item medium="image" caption="img13">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-12-at-12.39.22.jpeg</Item>
+        <Item medium="image" caption="img14">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-12-at-12.39.28-1-1.jpeg</Item>
+        <Item medium="image" caption="img15">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-12-at-11.14.41-2.jpeg</Item>
+        <Item medium="image" caption="img16">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-12-at-12.39.18-1.jpeg</Item>
+        <Item medium="image" caption="img17">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-12-at-12.39.25.jpeg</Item>
+      </Media>
+      <Details>
+        <UsageType>Residential</UsageType>
+        <PropertyType>Residential / Home</PropertyType>
+        <Description><![CDATA[Casa de Luxo à Venda em Alphaville, Serra &#8211; ES | 5 Suítes | Contemporânea Moderna. DESCRIÇÃO IDEAL. Onde o luxo encontra o contemporâneo em Alphaville, Serra &#8211; ES. Uma residência imponente, de arquitetura contemporânea, linhas retas, fachada sofisticada e muita luz natural. Destaques que encantam: 5 Suítes , Conforto absoluto para toda a família, sendo 1 Suíte Master espetacular com closet e banho de spa. Cinema privativo &#8211; Para momentos inesquecíveis sem sair de casa Sala com Pé-Direito Alto &#8211; Amplitude, imponência e sofisticação em cada detalhe Escada Flutuante &#8211; Um verdadeiro cartão-postal de design Cozinha Moderna &#8211; Integrada, funcional e com acabamento de alto padrão Despensa + Lavanderia &#8211; Organização e praticidade no dia a dia Piscina + Sauna &#8211; Seu resort particular, para relaxar e receber com estilo. Condominio com lazer e segurança para sua família. Restaurante particular. Tudo isso em um dos condomínios mais desejados e seguros do Espírito Santo, cercado de verde, tranquilidade e exclusividade.Isso não é só uma casa, é o seu novo estilo de vida. Agende sua visita exclusiva! JH-LU-RNT-MC]]></Description>
+        <ListPrice currency="BRL">4500000</ListPrice>
+        <LivingArea unit="square metres">220</LivingArea>
+        <Bedrooms>5</Bedrooms>
+        <Bathrooms>6</Bathrooms>
+        <Garage type="Parking Space">3</Garage>
+      </Details>
+      <Location displayAddress="Neighborhood">
+        <Country abbreviation="BR">Brasil</Country>
+        <State abbreviation="ES"><![CDATA[Espirito Santo]]></State>
+        <City><![CDATA[Serra]]></City>
+        <Neighborhood><![CDATA[Jacuhy]]></Neighborhood>
+        <PostalCode>29160-000</PostalCode>
+      </Location>
+      <ContactInfo>
+        <Name>Casa Imobiliaria ES</Name>
+        <Email>contato@casaimobiliariaes.com.br</Email>
+        <Website>https://casaimobiliariaes.com.br</Website>
+        <Telephone>(27) 3070-4717</Telephone>
+      </ContactInfo>
+    </Listing>
+    <Listing>
+      <ListingID>LE-31788</ListingID>
+      <Title><![CDATA[Apartamento 2 Quartos à Venda no Parque Vila Gardênia - LE]]></Title>
+      <TransactionType>For Sale</TransactionType>
+      <PublicationType>STANDARD</PublicationType>
+      <DetailViewUrl>https://casaimobiliariaes.com.br/ad/apartamento-2-quartos-a-venda-no-parque-vila-gardenia/</DetailViewUrl>
+      <Media>
+        <Item medium="image" caption="img1" primary="true">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp_Image_2026-12-12_at_10.26.36.jpg</Item>
+        <Item medium="image" caption="img2">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/SLA1GAR.jpg</Item>
+        <Item medium="image" caption="img3">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/SALAGARDENIA.jpg</Item>
+        <Item medium="image" caption="img4">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-12-at-10.26.11-3.jpeg</Item>
+        <Item medium="image" caption="img5">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-12-at-10.26.11.jpeg</Item>
+        <Item medium="image" caption="img6">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/cozinhagardenia.jpg</Item>
+        <Item medium="image" caption="img7">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/6a49e847-1244-4619-bb67-1f632feead89.jpg</Item>
+        <Item medium="image" caption="img8">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/0dd3403f-eaaf-43ea-9106-5c3b57ce9007.jpg</Item>
+        <Item medium="image" caption="img9">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-12-at-10.26.10.jpeg</Item>
+        <Item medium="image" caption="img10">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-12-at-10.26.11-2.jpeg</Item>
+      </Media>
+      <Details>
+        <UsageType>Residential</UsageType>
+        <PropertyType>Residential / Apartment</PropertyType>
+        <Description><![CDATA[Apartamento 2 Quartos à Venda no Parque Vila Gardênia – Serra/ES Excelente oportunidade para quem busca praticidade e conforto! Apartamento com 44m², composto por 2 quartos, sala, cozinha, banheiro social e 1 vaga de garagem. O imóvel está recém-pintado, desocupado e pronto para morar. Possui armários, que permanecerão no imóvel. Não ficam a máquina de lavar, televisão, cama e geladeira. Condomínio: lazer com piscina, portaria 24hrs, churrasqueira, mercadinho e muito mais. Localização: Jardim Limoeiro é uma região em constante desenvolvimento na Serra/ES, com localização estratégica e fácil acesso à Avenida Norte Sul, Avenida Lourival Nunes e BR-101. O bairro conta com uma boa variedade de comércios e serviços, incluindo supermercados, farmácias, restaurantes e centros comerciais, proporcionando praticidade e comodidade aos moradores. Também possui fácil ligação com Parque Residencial Laranjeiras e outras regiões da Serra, sendo uma excelente opção para quem busca facilidade de deslocamento e conveniência no dia a dia. Entre em contato para mais informações ou agendamento de visita! LRP]]></Description>
+        <ListPrice currency="BRL">250000</ListPrice>
+        <LivingArea unit="square metres">44</LivingArea>
+        <Bedrooms>2</Bedrooms>
+        <Bathrooms>1</Bathrooms>
+        <Garage type="Parking Space">1</Garage>
+      </Details>
+      <Location displayAddress="Neighborhood">
+        <Country abbreviation="BR">Brasil</Country>
+        <State abbreviation="ES"><![CDATA[Espirito Santo]]></State>
+        <City><![CDATA[Serra]]></City>
+        <Neighborhood><![CDATA[Jardim Limoeiro]]></Neighborhood>
+        <PostalCode>29160-000</PostalCode>
+      </Location>
+      <ContactInfo>
+        <Name>Casa Imobiliaria ES</Name>
+        <Email>contato@casaimobiliariaes.com.br</Email>
+        <Website>https://casaimobiliariaes.com.br</Website>
+        <Telephone>(27) 3070-4717</Telephone>
+      </ContactInfo>
+    </Listing>
     <Listing>
       <ListingID>LE-31736</ListingID>
       <Title><![CDATA[Excelente Casa de 3 pavimentos no Bairro Barcelona=Espaço conforto - LE]]></Title>
