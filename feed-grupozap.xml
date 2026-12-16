@@ -6,10 +6,57 @@
     <Provider>Casa Imobiliaria ES</Provider>
     <Email>contato@casaimobiliariaes.com.br</Email>
     <ContactName>Casa Imobiliaria ES</ContactName>
-    <PublishDate>2026-12-16T01:56:43</PublishDate>
+    <PublishDate>2026-12-16T16:44:32</PublishDate>
     <Telephone>(27) 3070-4717</Telephone>
   </Header>
   <Listings>
+    <Listing>
+      <ListingID>LE-32027</ListingID>
+      <Title><![CDATA[2 Quartos | Elevador 2 Vagas e Sol da Manhã &#8211; Colinas de Laranjeiras - LE]]></Title>
+      <TransactionType>For Sale</TransactionType>
+      <PublicationType>STANDARD</PublicationType>
+      <DetailViewUrl>https://casaimobiliariaes.com.br/ad/2-quartos-no-parque-boa-esperanca-2-vagas-e-sol-da-manha/</DetailViewUrl>
+      <Media>
+        <Item medium="image" caption="img1" primary="true">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2025-10-02-at-16.17.35.jpeg</Item>
+        <Item medium="image" caption="img2">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-07-at-09.06.30-2.jpeg</Item>
+        <Item medium="image" caption="img3">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-07-at-09.06.31-3.jpeg</Item>
+        <Item medium="image" caption="img4">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-07-at-09.06.31-4.jpeg</Item>
+        <Item medium="image" caption="img5">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-07-at-09.06.30-5.jpeg</Item>
+        <Item medium="image" caption="img6">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-07-at-09.06.30-1.jpeg</Item>
+        <Item medium="image" caption="img7">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-07-at-09.06.31-2.jpeg</Item>
+        <Item medium="image" caption="img8">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-07-at-09.06.30-6.jpeg</Item>
+        <Item medium="image" caption="img9">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-07-at-09.06.29-1.jpeg</Item>
+        <Item medium="image" caption="img10">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-07-at-09.06.30.jpeg</Item>
+        <Item medium="image" caption="img11">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-07-at-09.06.31.jpeg</Item>
+        <Item medium="image" caption="img12">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/imgi_8_IMG-20250929-WA0016.jpg</Item>
+        <Item medium="image" caption="img13">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2025-10-02-at-16.17.29.jpeg</Item>
+        <Item medium="image" caption="img14">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2025-10-02-at-16.17.50.jpeg</Item>
+        <Item medium="image" caption="img15">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2025-10-02-at-16.16.57-1.jpeg</Item>
+      </Media>
+      <Details>
+        <UsageType>Residential</UsageType>
+        <PropertyType>Residential / Apartment</PropertyType>
+        <Description><![CDATA[Descrição: Apartamento à venda no Condomínio Parque Boa Esperança, em Colinas de Laranjeiras, Serra/ES. Imóvel com excelente distribuição interna, planta de canto e ventilação cruzada, proporcionando ambientes mais arejados e ótima iluminação natural. Características do imóvel: 02 quartos; Sol da manhã; Planta de canto; Ventilação cruzada; Móveis planejados; Elevador; 02 vagas de garagem. Uma excelente oportunidade para quem busca conforto, praticidade e boa localização em Colinas de Laranjeiras. JBL]]></Description>
+        <ListPrice currency="BRL">399900</ListPrice>
+        <LivingArea unit="square metres">45</LivingArea>
+        <Bedrooms>2</Bedrooms>
+        <Bathrooms>1</Bathrooms>
+        <Garage type="Parking Space">2</Garage>
+      </Details>
+      <Location displayAddress="Neighborhood">
+        <Country abbreviation="BR">Brasil</Country>
+        <State abbreviation="ES"><![CDATA[Espirito Santo]]></State>
+        <City><![CDATA[Serra]]></City>
+        <Neighborhood><![CDATA[Colina de Laranjeiras]]></Neighborhood>
+        <PostalCode>29160-000</PostalCode>
+      </Location>
+      <ContactInfo>
+        <Name>Casa Imobiliaria ES</Name>
+        <Email>contato@casaimobiliariaes.com.br</Email>
+        <Website>https://casaimobiliariaes.com.br</Website>
+        <Telephone>(27) 3070-4717</Telephone>
+      </ContactInfo>
+    </Listing>
     <Listing>
       <ListingID>LE-31951</ListingID>
       <Title><![CDATA[GALPÃO PARA LOCAÇÃO EM SERRA DOURADA – SERRA/ES - LE]]></Title>
@@ -834,55 +881,6 @@
       </ContactInfo>
     </Listing>
     <Listing>
-      <ListingID>LE-31504</ListingID>
-      <Title><![CDATA[Amplo apartamento, sofisticação, amplitude conforto na Praia da Costa - LE]]></Title>
-      <TransactionType>For Sale</TransactionType>
-      <PublicationType>STANDARD</PublicationType>
-      <DetailViewUrl>https://casaimobiliariaes.com.br/ad/amplo-apartamento-sofisticacao-amplitude-conforto-na-praia-da-costa/</DetailViewUrl>
-      <Media>
-        <Item medium="image" caption="img1" primary="true">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-09-at-19.03.38-1.jpeg</Item>
-        <Item medium="image" caption="img2">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-09-at-19.03.36.jpeg</Item>
-        <Item medium="image" caption="img3">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-09-at-19.03.37.jpeg</Item>
-        <Item medium="image" caption="img4">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-09-at-19.03.36-1.jpeg</Item>
-        <Item medium="image" caption="img5">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-09-at-19.03.39-1.jpeg</Item>
-        <Item medium="image" caption="img6">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-09-at-19.03.39-2.jpeg</Item>
-        <Item medium="image" caption="img7">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-09-at-19.03.39.jpeg</Item>
-        <Item medium="image" caption="img8">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-09-at-19.03.42-1.jpeg</Item>
-        <Item medium="image" caption="img9">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-09-at-19.03.43-1.jpeg</Item>
-        <Item medium="image" caption="img10">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-09-at-19.03.43-2.jpeg</Item>
-        <Item medium="image" caption="img11">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-09-at-19.03.43-3.jpeg</Item>
-        <Item medium="image" caption="img12">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-09-at-19.03.43.jpeg</Item>
-        <Item medium="image" caption="img13">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-09-at-19.03.44-1.jpeg</Item>
-        <Item medium="image" caption="img14">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-09-at-19.03.44-3.jpeg</Item>
-        <Item medium="image" caption="img15">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-09-at-19.03.44.jpeg</Item>
-        <Item medium="image" caption="img16">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-09-at-19.03.45-1.jpeg</Item>
-        <Item medium="image" caption="img17">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-09-at-19.03.45-2.jpeg</Item>
-      </Media>
-      <Details>
-        <UsageType>Residential</UsageType>
-        <PropertyType>Residential / Apartment</PropertyType>
-        <Description><![CDATA[Excelente apartamento com 230 m² de área privativa , ideal para quem valoriza espaços amplos, privacidade e qualidade de vida em um dos bairros mais desejados de Vila Velha. O imóvel possui uma planta generosa e muito bem distribuída, composta por 4 quartos, sendo 2 suítes , proporcionando conforto e privacidade para toda a família. A área social conta com uma espaçosa sala para três ambientes, integrada a uma ampla varanda com fechamento em cortina de vidro, criando um ambiente agradável, versátil e perfeito para receber familiares e amigos. Dispõe ainda de sala íntima, ideal para momentos de descanso e convivência. A cozinha é completa e funcional, acompanhada de dependência completa de empregada (DCE), oferecendo praticidade e organização no dia a dia. O condomínio oferece uma estrutura de lazer completa, atualmente em reforma, com piscina, churrasqueira, salão de festas, playground e sauna. O apartamento conta ainda com 2 vagas de garagem soltas e cobertas , um diferencial importante que proporciona mais comodidade. Características do imóvel: 230 m² de área privativa; 4 quartos, sendo 2 suítes; Sala ampla para 3 ambientes; Varanda espaçosa com cortina de vidro; Sala íntima; Cozinha completa; DCE; 2 vagas soltas e cobertas; Condomínio com lazer completo. Investimento: R$ 1.890.000,00 Condomínio: R$ 1.600,00 Uma excelente oportunidade para quem procura um imóvel espaçoso, confortável e com localização privilegiada na Praia da Costa, em Vila Velha. Destacar melhor o lazer em reformaAdicionar uma chamada para visita LC CEP 29101-485 ED Millenium]]></Description>
-        <ListPrice currency="BRL">1890000</ListPrice>
-        <LivingArea unit="square metres">230</LivingArea>
-        <Bedrooms>4</Bedrooms>
-        <Bathrooms>4</Bathrooms>
-        <Garage type="Parking Space">2</Garage>
-      </Details>
-      <Location displayAddress="Neighborhood">
-        <Country abbreviation="BR">Brasil</Country>
-        <State abbreviation="ES"><![CDATA[Espirito Santo]]></State>
-        <City><![CDATA[Vila Velha]]></City>
-        <Neighborhood><![CDATA[Praia da Costa]]></Neighborhood>
-        <PostalCode>29100-000</PostalCode>
-      </Location>
-      <ContactInfo>
-        <Name>Casa Imobiliaria ES</Name>
-        <Email>contato@casaimobiliariaes.com.br</Email>
-        <Website>https://casaimobiliariaes.com.br</Website>
-        <Telephone>(27) 3070-4717</Telephone>
-      </ContactInfo>
-    </Listing>
-    <Listing>
       <ListingID>LE-31410</ListingID>
       <Title><![CDATA[LOCAÇÃO – APARTAMENTO DE LUXO COM VISTA MAR ENSEADA DO SUÁ – VITÓRIA - LE]]></Title>
       <TransactionType>For Sale</TransactionType>
@@ -1051,50 +1049,6 @@
         <State abbreviation="ES"><![CDATA[Espirito Santo]]></State>
         <City><![CDATA[Serra]]></City>
         <Neighborhood><![CDATA[Colina de Laranjeiras]]></Neighborhood>
-        <PostalCode>29160-000</PostalCode>
-      </Location>
-      <ContactInfo>
-        <Name>Casa Imobiliaria ES</Name>
-        <Email>contato@casaimobiliariaes.com.br</Email>
-        <Website>https://casaimobiliariaes.com.br</Website>
-        <Telephone>(27) 3070-4717</Telephone>
-      </ContactInfo>
-    </Listing>
-    <Listing>
-      <ListingID>LE-31423</ListingID>
-      <Title><![CDATA[Oportunidade! Apartamento 2 quartos no Solar de Jacaraipe! - LE]]></Title>
-      <TransactionType>For Sale</TransactionType>
-      <PublicationType>STANDARD</PublicationType>
-      <DetailViewUrl>https://casaimobiliariaes.com.br/ad/oportunidade-apartamento-2-quartos-no-solar-de-jacaraipe/</DetailViewUrl>
-      <Media>
-        <Item medium="image" caption="img1" primary="true">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-07-at-10.54.16-2.jpeg</Item>
-        <Item medium="image" caption="img2">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-07-at-10.54.16-9.jpeg</Item>
-        <Item medium="image" caption="img3">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-07-at-10.54.16-7.jpeg</Item>
-        <Item medium="image" caption="img4">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-07-at-10.54.16-3.jpeg</Item>
-        <Item medium="image" caption="img5">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-07-at-10.54.16-4.jpeg</Item>
-        <Item medium="image" caption="img6">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-07-at-10.54.16-5.jpeg</Item>
-        <Item medium="image" caption="img7">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-07-at-10.57.04-2.jpeg</Item>
-        <Item medium="image" caption="img8">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-07-at-10.57.04-3.jpeg</Item>
-        <Item medium="image" caption="img9">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-07-at-10.57.04-1.jpeg</Item>
-        <Item medium="image" caption="img10">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-07-at-10.57.04-4.jpeg</Item>
-        <Item medium="image" caption="img11">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-07-at-10.57.04-5.jpeg</Item>
-        <Item medium="image" caption="img12">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-07-at-10.57.04-6.jpeg</Item>
-      </Media>
-      <Details>
-        <UsageType>Residential</UsageType>
-        <PropertyType>Residential / Apartment</PropertyType>
-        <Description><![CDATA[Excelente apartamento 2 quartos no Cond. Solar e jacaraipe! Imóvel 2 quartos, sala, cozinha com armários, banheiro, sacada e conta com uma vaga de garagem. Condomínio com piscina, playground, salão de festas, churrasqueira, quadra poliesportiva e portaria 24 horas. Fica localizado no bairro jardim atlântico na grande jacaraipe, a 4 quadras da praia e próximo de todo comercio da região Agende já sua visita! JL/IRC]]></Description>
-        <ListPrice currency="BRL">225000</ListPrice>
-        <LivingArea unit="square metres">48</LivingArea>
-        <Bedrooms>2</Bedrooms>
-        <Bathrooms>1</Bathrooms>
-        <Garage type="Parking Space">1</Garage>
-      </Details>
-      <Location displayAddress="Neighborhood">
-        <Country abbreviation="BR">Brasil</Country>
-        <State abbreviation="ES"><![CDATA[Espirito Santo]]></State>
-        <City><![CDATA[Serra]]></City>
-        <Neighborhood><![CDATA[Jardim Atlântico]]></Neighborhood>
         <PostalCode>29160-000</PostalCode>
       </Location>
       <ContactInfo>
@@ -3708,45 +3662,6 @@
       </ContactInfo>
     </Listing>
     <Listing>
-      <ListingID>LE-29652</ListingID>
-      <Title><![CDATA[Galpão para locação em Costa Bela , Jacaraípe próximo ao radar - LE]]></Title>
-      <TransactionType>For Sale</TransactionType>
-      <PublicationType>STANDARD</PublicationType>
-      <DetailViewUrl>https://casaimobiliariaes.com.br/ad/galpao-para-locacao-em-capuba-jacaraipe-proximo-ao-radar/</DetailViewUrl>
-      <Media>
-        <Item medium="image" caption="img1" primary="true">https://casaimobiliariaes.com.br/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-12-at-15.36.36.jpeg</Item>
-        <Item medium="image" caption="img2">https://casaimobiliariaes.com.br/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-12-at-15.43.25-1.jpeg</Item>
-        <Item medium="image" caption="img3">https://casaimobiliariaes.com.br/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-12-at-15.43.25.jpeg</Item>
-        <Item medium="image" caption="img4">https://casaimobiliariaes.com.br/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-12-at-15.43.26-1.jpeg</Item>
-        <Item medium="image" caption="img5">https://casaimobiliariaes.com.br/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-12-at-15.43.27-1.jpeg</Item>
-        <Item medium="image" caption="img6">https://casaimobiliariaes.com.br/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-12-at-15.43.36.jpeg</Item>
-        <Item medium="image" caption="img7">https://casaimobiliariaes.com.br/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-12-at-15.43.26-2.jpeg</Item>
-        <Item medium="image" caption="img8">https://casaimobiliariaes.com.br/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-12-at-15.43.26.jpeg</Item>
-        <Item medium="image" caption="img9">https://casaimobiliariaes.com.br/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-12-at-15.43.27.jpeg</Item>
-      </Media>
-      <Details>
-        <UsageType>Residential</UsageType>
-        <PropertyType>Residential / Apartment</PropertyType>
-        <Description><![CDATA[Galpão comercial disponível para locação em Costa Bela, Jacaraípe, Serra/ES, localizado em frente ao Radar. Com 350 m² de área útil, o imóvel oferece: • Pé-direito alto, ideal para armazenagem e operações logísticas • Piso de concreto resistente • Portão de enrolar • Iluminação natural pela cobertura • Acesso de garagem pela rua dos fundos, com área de retorno para facilitar manobras de entrada e saída • Escritório integrado ao espaço • Copa • Banheiro com box O acesso pela rua dos fundos com área de retorno garante mais praticidade para veículos de carga realizarem manobras com segurança e eficiência. Valor da locação: R$ 7.000/mês Garantias aceitas: seguro-fiança, fiador ou caução. Agende uma visita e verifique se o espaço atende à sua operação! TR]]></Description>
-        <ListPrice currency="BRL">7000</ListPrice>
-        <LivingArea unit="square metres">350</LivingArea>
-        <Bathrooms>1</Bathrooms>
-      </Details>
-      <Location displayAddress="Neighborhood">
-        <Country abbreviation="BR">Brasil</Country>
-        <State abbreviation="ES"><![CDATA[Espirito Santo]]></State>
-        <City><![CDATA[Serra]]></City>
-        <Neighborhood><![CDATA[Costa Bela]]></Neighborhood>
-        <PostalCode>29160-000</PostalCode>
-      </Location>
-      <ContactInfo>
-        <Name>Casa Imobiliaria ES</Name>
-        <Email>contato@casaimobiliariaes.com.br</Email>
-        <Website>https://casaimobiliariaes.com.br</Website>
-        <Telephone>(27) 3070-4717</Telephone>
-      </ContactInfo>
-    </Listing>
-    <Listing>
       <ListingID>LE-29621</ListingID>
       <Title><![CDATA[Galpão na BR-101 com 2 docas e pátio de manobra para locação - LE]]></Title>
       <TransactionType>For Sale</TransactionType>
@@ -5847,31 +5762,33 @@
       <PublicationType>STANDARD</PublicationType>
       <DetailViewUrl>https://casaimobiliariaes.com.br/ad/casa-duplex-de-esquina-em-nova-itaparica-vila-velha-es/</DetailViewUrl>
       <Media>
-        <Item medium="image" caption="img1" primary="true">https://casaimobiliariaes.com.br/wp-content/uploads/2026/10/fachada-da-casa.png</Item>
-        <Item medium="image" caption="img2">https://casaimobiliariaes.com.br/wp-content/uploads/2026/10/20260320_103019-scaled.jpg</Item>
-        <Item medium="image" caption="img3">https://casaimobiliariaes.com.br/wp-content/uploads/2026/10/20260320_103107-scaled.jpg</Item>
-        <Item medium="image" caption="img4">https://casaimobiliariaes.com.br/wp-content/uploads/2026/10/20260512_150346-scaled.jpg</Item>
-        <Item medium="image" caption="img5">https://casaimobiliariaes.com.br/wp-content/uploads/2026/10/20260512_150253-scaled.jpg</Item>
-        <Item medium="image" caption="img6">https://casaimobiliariaes.com.br/wp-content/uploads/2026/10/20260320_103230-scaled.jpg</Item>
-        <Item medium="image" caption="img7">https://casaimobiliariaes.com.br/wp-content/uploads/2026/10/20260320_101220-scaled.jpg</Item>
-        <Item medium="image" caption="img8">https://casaimobiliariaes.com.br/wp-content/uploads/2026/10/20260320_101204-scaled.jpg</Item>
-        <Item medium="image" caption="img9">https://casaimobiliariaes.com.br/wp-content/uploads/2026/10/20260512_150500-scaled.jpg</Item>
-        <Item medium="image" caption="img10">https://casaimobiliariaes.com.br/wp-content/uploads/2026/10/20260512_150509-scaled.jpg</Item>
-        <Item medium="image" caption="img11">https://casaimobiliariaes.com.br/wp-content/uploads/2026/10/20260512_150625-scaled.jpg</Item>
-        <Item medium="image" caption="img12">https://casaimobiliariaes.com.br/wp-content/uploads/2026/10/20260512_150611-scaled.jpg</Item>
-        <Item medium="image" caption="img13">https://casaimobiliariaes.com.br/wp-content/uploads/2026/10/20260512_150533-scaled.jpg</Item>
-        <Item medium="image" caption="img14">https://casaimobiliariaes.com.br/wp-content/uploads/2026/10/20260512_150557-scaled.jpg</Item>
-        <Item medium="image" caption="img15">https://casaimobiliariaes.com.br/wp-content/uploads/2026/10/20260512_150405-scaled.jpg</Item>
+        <Item medium="image" caption="img1" primary="true">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/IMG-20260902-WA0066.jpg</Item>
+        <Item medium="image" caption="img2">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/IMG-20260902-WA0070.jpg</Item>
+        <Item medium="image" caption="img3">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/IMG-20260902-WA0071.jpg</Item>
+        <Item medium="image" caption="img4">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/IMG-20260902-WA0077.jpg</Item>
+        <Item medium="image" caption="img5">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/IMG-20260902-WA0069.jpg</Item>
+        <Item medium="image" caption="img6">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/IMG-20260902-WA0082.jpg</Item>
+        <Item medium="image" caption="img7">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/IMG-20260902-WA0063.jpg</Item>
+        <Item medium="image" caption="img8">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/IMG-20260902-WA0067.jpg</Item>
+        <Item medium="image" caption="img9">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/IMG-20260902-WA0076.jpg</Item>
+        <Item medium="image" caption="img10">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/IMG-20260902-WA0068.jpg</Item>
+        <Item medium="image" caption="img11">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/IMG-20260902-WA0065.jpg</Item>
+        <Item medium="image" caption="img12">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/IMG-20260902-WA0079.jpg</Item>
+        <Item medium="image" caption="img13">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/IMG-20260902-WA0072.jpg</Item>
+        <Item medium="image" caption="img14">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/IMG-20260902-WA0064.jpg</Item>
+        <Item medium="image" caption="img15">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/IMG-20260902-WA0080.jpg</Item>
+        <Item medium="image" caption="img16">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/IMG-20260902-WA0074.jpg</Item>
+        <Item medium="image" caption="img17">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/IMG-20260902-WA0081.jpg</Item>
       </Media>
       <Details>
         <UsageType>Residential</UsageType>
         <PropertyType>Residential / Home</PropertyType>
-        <Description><![CDATA[Espaço, sofisticação e conforto em um imóvel diferenciado! Excelente casa duplex de esquina, localizada em Nova Itaparica, Vila Velha/ES, ideal para quem busca amplitude, privacidade e qualidade de vida em um imóvel com características modernas e excelente padrão de acabamento. Ampla e espaçosa, a residência conta com uma planta bem distribuída, oferecendo ambientes confortáveis e funcionais para proporcionar bem-estar a toda a família. Características do imóvel: Casa duplex de esquina; 3 quartos, sendo 2 suítes; Preparação para instalação de ar-condicionado tipo split; Sistema de energia solar; Piso em porcelanato; Área com churrasqueira, ideal para receber familiares e amigos; Jacuzzi com capacidade para até 7 pessoas, perfeita para momentos de lazer e relaxamento. O imóvel reúne diferenciais que valorizam o conforto e a praticidade, além de recursos que contribuem para maior eficiência energética e uma experiência de moradia mais agradável. A jacuzzi para 7 lugares e o espaço com churrasqueira tornam esta residência especialmente convidativa para quem gosta de aproveitar momentos de descontração sem sair de casa. Valor de venda: R$ 990.000,00. Localização: Nova Itaparica – Vila Velha/ES. Uma excelente oportunidade para quem deseja morar em uma casa ampla, moderna e com diferenciais que fazem a diferença no dia a dia. Entre em contato para obter mais informações e agendar uma visita. Conheça de perto esta oportunidade e descubra seu próximo lar. LC 29.104-227]]></Description>
-        <ListPrice currency="BRL">990000</ListPrice>
-        <LivingArea unit="square metres">140</LivingArea>
+        <Description><![CDATA[Espaço, sofisticação e conforto em um imóvel diferenciado! Excelente casa duplex, localizada em Nova Itaparica, Vila Velha/ES, ideal para quem busca amplitude, privacidade e qualidade de vida em um imóvel com características modernas e excelente padrão de acabamento. Ampla e espaçosa, a residência conta com uma planta bem distribuída, oferecendo ambientes confortáveis e funcionais para proporcionar bem-estar a toda a família. Características do imóvel: Casa duplex; 3 quartos, sendo 2 suítes; Preparação para instalação de ar-condicionado tipo split; Preparação para sistema de energia solar; Piso em porcelanato; Área com churrasqueira, ideal para receber familiares e amigos; Jacuzzi com capacidade para até 6 pessoas, perfeita para momentos de lazer e relaxamento. O imóvel reúne diferenciais que valorizam o conforto e a praticidade, além de recursos que contribuem para maior eficiência energética e uma experiência de moradia mais agradável. A jacuzzi para 7 lugares e o espaço com churrasqueira tornam esta residência especialmente convidativa para quem gosta de aproveitar momentos de descontração sem sair de casa. Valor de venda: R$ 890.000,00. Localização: Nova Itaparica – Vila Velha/ES. Uma excelente oportunidade para quem deseja morar em uma casa ampla, moderna e com diferenciais que fazem a diferença no dia a dia. Entre em contato para obter mais informações e agendar uma visita. Conheça de perto esta oportunidade e descubra seu próximo lar. LC 29.104-227]]></Description>
+        <ListPrice currency="BRL">890000</ListPrice>
+        <LivingArea unit="square metres">120</LivingArea>
         <Bedrooms>3</Bedrooms>
         <Bathrooms>3</Bathrooms>
-        <Garage type="Parking Space">2</Garage>
+        <Garage type="Parking Space">1</Garage>
       </Details>
       <Location displayAddress="Neighborhood">
         <Country abbreviation="BR">Brasil</Country>
@@ -7700,12 +7617,12 @@
       <Details>
         <UsageType>Residential</UsageType>
         <PropertyType>Residential / Apartment</PropertyType>
-        <Description><![CDATA[APARTAMENTO DE ALTO PADRÃO | PORTEIRA FECHADA | A POUCOS PASSOS DA PRAIA DE ITAPARICA Uma excelente oportunidade para quem busca sofisticação, conforto, praticidade e qualidade de vida , em uma localização privilegiada, a poucos passos da Praia de Itaparica . Este elegante apartamento possui 3 quartos, sendo 1 suíte , com ambientes cuidadosamente planejados e mobiliados, sendo comercializado em porteira fechada — uma solução perfeita para quem deseja entrar e morar, sem a necessidade de grandes investimentos adicionais em mobília e decoração. O condomínio oferece uma completa estrutura de lazer e segurança, proporcionando conforto para toda a família: Piscina adulto e infantil Academia Salão de festas Quadra poliesportiva Portaria 24 horas Excelente localização, a poucos passos da Praia de Itaparica UMA OPORTUNIDADE COMPLETA Além de reunir uma estrutura de lazer diferenciada, o imóvel se destaca pela proximidade com a praia e pela praticidade de ser vendido porteira fechada , tornando-se uma opção interessante tanto para moradia quanto para investimento. 3 quartos | 1 suíte | Porteira fechada | Lazer completo | Portaria 24h | Próximo à Praia de Itaparica Valor de investimento: R$ 1.600.000,00 Condomínio: R$ 950,00 Um imóvel pronto para proporcionar conforto, praticidade e a experiência de viver perto do mar. LC Europa Towers]]></Description>
-        <ListPrice currency="BRL">1600000</ListPrice>
+        <Description><![CDATA[APARTAMENTO DE ALTO PADRÃO | PORTEIRA FECHADA | A POUCOS PASSOS DA PRAIA DE ITAPARICA Uma excelente oportunidade para quem busca sofisticação, conforto, praticidade e qualidade de vida , em uma localização privilegiada, a poucos passos da Praia de Itaparica . Este elegante apartamento possui 3 quartos, sendo 1 suíte , com ambientes cuidadosamente planejados e mobiliados, sendo comercializado em porteira fechada — uma solução perfeita para quem deseja entrar e morar, sem a necessidade de grandes investimentos adicionais em mobília e decoração. O condomínio oferece uma completa estrutura de lazer e segurança, proporcionando conforto para toda a família: Piscina adulto e infantil Academia Salão de festas Quadra poliesportiva Portaria 24 horas Excelente localização, a poucos passos da Praia de Itaparica UMA OPORTUNIDADE COMPLETA Além de reunir uma estrutura de lazer diferenciada, o imóvel se destaca pela proximidade com a praia e pela praticidade de ser vendido porteira fechada , tornando-se uma opção interessante tanto para moradia quanto para investimento. 3 quartos | 1 suíte | Porteira fechada | Lazer completo | Portaria 24h | Próximo à Praia de Itaparica Valor de investimento: R$ 1.580.000,00 Condomínio: R$ 950,00 Um imóvel pronto para proporcionar conforto, praticidade e a experiência de viver perto do mar. LC Europa Towers]]></Description>
+        <ListPrice currency="BRL">1580000</ListPrice>
         <LivingArea unit="square metres">121</LivingArea>
         <Bedrooms>3</Bedrooms>
         <Bathrooms>1</Bathrooms>
-        <Garage type="Parking Space">2</Garage>
+        <Garage type="Parking Space">1</Garage>
       </Details>
       <Location displayAddress="Neighborhood">
         <Country abbreviation="BR">Brasil</Country>
@@ -8645,7 +8562,7 @@
     </Listing>
     <Listing>
       <ListingID>LE-24955</ListingID>
-      <Title><![CDATA[Apartamento de 4 quartos suíte, 130 m² lazer- Itapoã – Vila Velha - LE]]></Title>
+      <Title><![CDATA[Locação: Apartamento de 4 quartos suíte, 130 m² &#8211; Itapoã – Vila Velha - LE]]></Title>
       <TransactionType>For Sale</TransactionType>
       <PublicationType>STANDARD</PublicationType>
       <DetailViewUrl>https://casaimobiliariaes.com.br/ad/apartamento-de-4-quartos-suite-130-m%c2%b2-lazer-itapoa-vila-velha/</DetailViewUrl>
@@ -8674,11 +8591,11 @@
       <Details>
         <UsageType>Residential</UsageType>
         <PropertyType>Residential / Apartment</PropertyType>
-        <Description><![CDATA[Excelente apartamento de 130 m² , localizado em uma das regiões mais desejadas de Itapoã, Vila Velha , ideal para quem busca espaço, conforto e qualidade de vida. O imóvel conta com 4 quartos, sendo 1 suíte , proporcionando ambientes amplos e funcionais para toda a família. Possui ainda 2 vagas de garagem e posição lateral, com sol da manhã , garantindo uma iluminação natural agradável e ambientes mais confortáveis. O condomínio oferece lazer completo , proporcionando praticidade e opções de entretenimento para todas as idades, sem abrir mão da comodidade de morar em uma excelente localização. Destaques do imóvel: 130 m² de área privativa 4 quartos 1 suíte 2 vagas de garagem Posição lateral Sol da manhã Condomínio com lazer completo Excelente localização em Itapoã, Vila Velha Valor de venda: R$ 1.250.000,00 Condomínio: R$ 870,00 Uma excelente oportunidade para quem deseja morar em Itapoã , com amplo espaço interno, lazer completo e toda a praticidade que a região oferece. Agende uma visita e venha conhecer este imóvel! LC Costa de Monaco]]></Description>
-        <ListPrice currency="BRL">1250000</ListPrice>
+        <Description><![CDATA[Locação: Excelente apartamento de 130 m² , localizado em uma das regiões mais desejadas de Itapoã, Vila Velha , ideal para quem busca espaço, conforto e qualidade de vida. O imóvel conta com 4 quartos, sendo 1 suíte , proporcionando ambientes amplos e funcionais para toda a família. Possui ainda 2 vagas de garagem e posição lateral, com sol da manhã , garantindo uma iluminação natural agradável e ambientes mais confortáveis. O condomínio oferece lazer completo , proporcionando praticidade e opções de entretenimento para todas as idades, sem abrir mão da comodidade de morar em uma excelente localização. Destaques do imóvel: 130 m² de área privativa 4 quartos 1 suíte 2 vagas de garagem Posição lateral Sol da manhã Condomínio com lazer completo Excelente localização em Itapoã, Vila Velha Valor de locação: R$ 6.000,00 Condomínio: R$ 870,00 Uma excelente oportunidade para quem deseja morar em Itapoã , com amplo espaço interno, lazer completo e toda a praticidade que a região oferece. Agende uma visita e venha conhecer este imóvel! LC cep: 29101502 Costa de Monaco]]></Description>
+        <ListPrice currency="BRL">6000</ListPrice>
         <LivingArea unit="square metres">130</LivingArea>
         <Bedrooms>4</Bedrooms>
-        <Bathrooms>1</Bathrooms>
+        <Bathrooms>3</Bathrooms>
         <Garage type="Parking Space">2</Garage>
       </Details>
       <Location displayAddress="Neighborhood">
