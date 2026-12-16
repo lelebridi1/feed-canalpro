@@ -6,10 +6,97 @@
     <Provider>Casa Imobiliaria ES</Provider>
     <Email>contato@casaimobiliariaes.com.br</Email>
     <ContactName>Casa Imobiliaria ES</ContactName>
-    <PublishDate>2026-12-15T00:40:19</PublishDate>
+    <PublishDate>2026-12-16T01:56:43</PublishDate>
     <Telephone>(27) 3070-4717</Telephone>
   </Header>
   <Listings>
+    <Listing>
+      <ListingID>LE-31951</ListingID>
+      <Title><![CDATA[GALPÃO PARA LOCAÇÃO EM SERRA DOURADA – SERRA/ES - LE]]></Title>
+      <TransactionType>For Sale</TransactionType>
+      <PublicationType>STANDARD</PublicationType>
+      <DetailViewUrl>https://casaimobiliariaes.com.br/ad/galpao-para-locacao-em-serra-dourada-serra-es/</DetailViewUrl>
+      <Media>
+        <Item medium="image" caption="img1" primary="true">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-14-at-16.25.12-3.jpeg</Item>
+        <Item medium="image" caption="img2">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-14-at-16.25.11.jpeg</Item>
+        <Item medium="image" caption="img3">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-14-at-16.25.12.jpeg</Item>
+        <Item medium="image" caption="img4">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-14-at-16.25.12-1.jpeg</Item>
+        <Item medium="image" caption="img5">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-14-at-16.25.12-2.jpeg</Item>
+      </Media>
+      <Details>
+        <UsageType>Residential</UsageType>
+        <PropertyType>Residential / Apartment</PropertyType>
+        <Description><![CDATA[Está procurando espaço para expandir sua empresa ou instalar sua operação na Serra? Esta é uma excelente oportunidade! Galpão com 840 m² de área coberta, além de 500 m² de pátio, oferecendo espaço e versatilidade para diferentes atividades comerciais e empresariais. Características do imóvel: * 840 m² de área de galpão; * 500 m² de pátio; * Pé-direito de 6 metros; * 2 banheiros; * Escritório; * Ampla área para operação e armazenamento. Indicado para: empresas de logística, distribuição, armazenamento, comércio, operações empresariais e atividades que necessitam de espaço coberto e área externa. Localização: Serra Dourada – Serra/ES. Valor da locação: R$ 10.000 mensais. Entre em contato e agende uma visita. Sua próxima operação pode começar aqui! TR]]></Description>
+        <ListPrice currency="BRL">10000</ListPrice>
+        <LivingArea unit="square metres">1340</LivingArea>
+        <Bathrooms>2</Bathrooms>
+      </Details>
+      <Location displayAddress="Neighborhood">
+        <Country abbreviation="BR">Brasil</Country>
+        <State abbreviation="ES"><![CDATA[Espirito Santo]]></State>
+        <City><![CDATA[Serra]]></City>
+        <Neighborhood><![CDATA[Serra Dourada]]></Neighborhood>
+        <PostalCode>29160-000</PostalCode>
+      </Location>
+      <ContactInfo>
+        <Name>Casa Imobiliaria ES</Name>
+        <Email>contato@casaimobiliariaes.com.br</Email>
+        <Website>https://casaimobiliariaes.com.br</Website>
+        <Telephone>(27) 3070-4717</Telephone>
+      </ContactInfo>
+    </Listing>
+    <Listing>
+      <ListingID>LE-32000</ListingID>
+      <Title><![CDATA[EXCELENTE CASA PARA LOCAÇÃO COMERCIAL – 380 m² - LE]]></Title>
+      <TransactionType>For Sale</TransactionType>
+      <PublicationType>STANDARD</PublicationType>
+      <DetailViewUrl>https://casaimobiliariaes.com.br/ad/excelente-casa-para-locacao-comercial-380-m%c2%b2/</DetailViewUrl>
+      <Media>
+        <Item medium="image" caption="img1" primary="true">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-15-at-10.56.48.jpeg</Item>
+        <Item medium="image" caption="img2">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-15-at-10.56.48-2.jpeg</Item>
+        <Item medium="image" caption="img3">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-15-at-10.56.48-1.jpeg</Item>
+        <Item medium="image" caption="img4">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-15-at-10.56.47-2.jpeg</Item>
+        <Item medium="image" caption="img5">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-15-at-10.56.46.jpeg</Item>
+        <Item medium="image" caption="img6">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-15-at-10.56.46-4.jpeg</Item>
+        <Item medium="image" caption="img7">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-15-at-10.56.46-3.jpeg</Item>
+        <Item medium="image" caption="img8">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-15-at-10.56.46-2.jpeg</Item>
+        <Item medium="image" caption="img9">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-15-at-10.56.46-1.jpeg</Item>
+        <Item medium="image" caption="img10">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-15-at-10.56.45.jpeg</Item>
+        <Item medium="image" caption="img11">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-15-at-10.56.45-3.jpeg</Item>
+        <Item medium="image" caption="img12">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-15-at-10.56.45-2.jpeg</Item>
+        <Item medium="image" caption="img13">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-15-at-10.56.45-1.jpeg</Item>
+        <Item medium="image" caption="img14">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-15-at-10.56.44.jpeg</Item>
+        <Item medium="image" caption="img15">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-15-at-10.56.44-4.jpeg</Item>
+        <Item medium="image" caption="img16">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-15-at-10.56.44-3.jpeg</Item>
+        <Item medium="image" caption="img17">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/COLOCAR4.jpeg</Item>
+        <Item medium="image" caption="img18">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/COLOCAR3.jpeg</Item>
+        <Item medium="image" caption="img19">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/COLOCAR2.jpeg</Item>
+        <Item medium="image" caption="img20">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/COLOCAR1.jpeg</Item>
+      </Media>
+      <Details>
+        <UsageType>Residential</UsageType>
+        <PropertyType>Residential / Home</PropertyType>
+        <Description><![CDATA[EXCELENTE IMÓVEL COMERCIAL PARA LOCAÇÃO – 380 m² | SÃO DIOGO I – SERRA/ES Excelente oportunidade para empresas e profissionais que buscam um espaço amplo, versátil e com estrutura para diferentes atividades comerciais e institucionais. Localizado no bairro São Diogo I, na Serra/ES , o imóvel está inserido em uma região com acesso a diferentes bairros e vias de circulação da cidade, oferecendo praticidade para empresas que precisam de uma localização estratégica para suas atividades. Com 380 m² de área , o imóvel oferece ambientes amplos e uma distribuição funcional, permitindo diversas possibilidades de utilização e adaptação conforme a necessidade do seu negócio. IMÓVEL São 5 quartos, sendo 2 suítes, 2 salas amplas, banheiro social, cozinha, copa e 1 vaga de garagem. A estrutura permite diferentes configurações de ambientes, podendo ser adaptada para escritórios, empresas, clínicas e outras atividades profissionais, conforme as adequações necessárias. O imóvel já teve utilização como escritório e alojamento para a Prefeitura, demonstrando sua versatilidade e potencial para diferentes finalidades comerciais. LOCALIZAÇÃO Situado em São Diogo I, na Serra/ES, o imóvel conta com localização de interesse para empresas que buscam espaço e facilidade de acesso dentro do município. A região permite conexão com outros bairros da Serra e com importantes vias de circulação, favorecendo o deslocamento de funcionários, clientes e fornecedores. Entre em contato para mais informações e agende uma visita! Seu próximo espaço comercial pode estar aqui! LRP]]></Description>
+        <ListPrice currency="BRL">4500</ListPrice>
+        <LivingArea unit="square metres">56</LivingArea>
+        <Bedrooms>5</Bedrooms>
+        <Bathrooms>1</Bathrooms>
+        <Garage type="Parking Space">1</Garage>
+      </Details>
+      <Location displayAddress="Neighborhood">
+        <Country abbreviation="BR">Brasil</Country>
+        <State abbreviation="ES"><![CDATA[Espirito Santo]]></State>
+        <City><![CDATA[Serra]]></City>
+        <Neighborhood><![CDATA[São Diogo I]]></Neighborhood>
+        <PostalCode>29160-000</PostalCode>
+      </Location>
+      <ContactInfo>
+        <Name>Casa Imobiliaria ES</Name>
+        <Email>contato@casaimobiliariaes.com.br</Email>
+        <Website>https://casaimobiliariaes.com.br</Website>
+        <Telephone>(27) 3070-4717</Telephone>
+      </ContactInfo>
+    </Listing>
     <Listing>
       <ListingID>LE-31969</ListingID>
       <Title><![CDATA[Casa linear 02 quartos à venda no bairro Alterosa - LE]]></Title>
@@ -83,7 +170,7 @@
       <Details>
         <UsageType>Residential</UsageType>
         <PropertyType>Residential / Apartment</PropertyType>
-        <Description><![CDATA[APARTAMENTO COM 2 QUARTSO À VENDA – SPAZIO VILA DAS CONCHAS Excelente oportunidade para quem busca conforto, praticidade e lazer completo! Apartamento composto por: &#8211; 2 quartos; &#8211; Sala de estar; &#8211; Cozinha com área de serviço; &#8211; Banheiro social; &#8211; 1 vaga de garagem; &#8211; Sol da manhã. Condomínio com lazer e comodidade: &#8211; Piscina; &#8211; Churrasqueira; &#8211; Salão de festas; &#8211; Salão de jogos; &#8211; Brinquedoteca; &#8211; Academia; &#8211; Portaria 24 horas; &#8211; Mercado autônomo. O Condomínio Spazio Vila das Conchas oferece uma excelente estrutura para você e sua família, proporcionando segurança, lazer e praticidade no dia a dia. Entre em contato e agende sua visita! BOM/FR]]></Description>
+        <Description><![CDATA[APARTAMENTO COM 2 QUARTOS À VENDA – SPAZIO VILA DAS CONCHAS Excelente oportunidade para quem busca conforto, praticidade e lazer completo! Apartamento composto por: &#8211; 2 quartos; &#8211; Sala de estar; &#8211; Cozinha com área de serviço; &#8211; Banheiro social; &#8211; 1 vaga de garagem; &#8211; Sol da manhã. Condomínio com lazer e comodidade: &#8211; Piscina; &#8211; Churrasqueira; &#8211; Salão de festas; &#8211; Salão de jogos; &#8211; Brinquedoteca; &#8211; Academia; &#8211; Portaria 24 horas; &#8211; Mercado autônomo. O Condomínio Spazio Vila das Conchas oferece uma excelente estrutura para você e sua família, proporcionando segurança, lazer e praticidade no dia a dia. Entre em contato e agende sua visita! BOM/FR]]></Description>
         <ListPrice currency="BRL">350000</ListPrice>
         <LivingArea unit="square metres">45</LivingArea>
         <Bedrooms>2</Bedrooms>
@@ -132,7 +219,7 @@
       <Details>
         <UsageType>Residential</UsageType>
         <PropertyType>Residential / Apartment</PropertyType>
-        <Description><![CDATA[APARTAMENTO COM 2 QUARTSO À VENDA – SPAZIO VILA DAS CONCHAS Excelente oportunidade para quem busca conforto, praticidade e lazer completo! Apartamento composto por: – 2 quartos; – Sala de estar; – Cozinha com área de serviço; – Banheiro social; – 1 vaga de garagem; – Andar alto. Condomínio com lazer e comodidade: – Piscina; – Churrasqueira; – Salão de festas; – Salão de jogos; – Brinquedoteca; – Academia; – Portaria 24 horas; – Mercado autônomo. O Condomínio Spazio Vila das Conchas oferece uma excelente estrutura para você e sua família, proporcionando segurança, lazer e praticidade no dia a dia. Entre em contato e agende sua visita! BOM/FR]]></Description>
+        <Description><![CDATA[APARTAMENTO COM 2 QUARTOS À VENDA – SPAZIO VILA DAS CONCHAS Excelente oportunidade para quem busca conforto, praticidade e lazer completo! Apartamento composto por: – 2 quartos; – Sala de estar; – Cozinha com área de serviço; – Banheiro social; – 1 vaga de garagem; – Andar alto. Condomínio com lazer e comodidade: – Piscina; – Churrasqueira; – Salão de festas; – Salão de jogos; – Brinquedoteca; – Academia; – Portaria 24 horas; – Mercado autônomo. O Condomínio Spazio Vila das Conchas oferece uma excelente estrutura para você e sua família, proporcionando segurança, lazer e praticidade no dia a dia. Entre em contato e agende sua visita! BOM/FR]]></Description>
         <ListPrice currency="BRL">350000</ListPrice>
         <LivingArea unit="square metres">45</LivingArea>
         <Bedrooms>2</Bedrooms>
@@ -327,7 +414,7 @@
       <Details>
         <UsageType>Residential</UsageType>
         <PropertyType>Residential / Home</PropertyType>
-        <Description><![CDATA[Excelente oportunidade para renda ou uso misto! ​Prédio composto por diferentes espaços amplos e versáteis, ideal para quem procura rentabilidade com locações, montar negócio próprio ou acomodar família grande: ​1.º andar: Espaço amplo em piso frio/contrapiso, com iluminação natural, janelas em arco com grades e porta dupla envidraçada — ótimo potencial comercial, administrativo ou para adaptação residencial. ​2.º andar: Área ampla com piso cerâmico claro, varanda/circulação e portas/janelas em vidro que favorecem a ventilação e a luminosidade. ​Kitnet nos fundos (2.ª casa): Unidade compacta com cômodos e banheiro, boa opção para renda extra. ​Terraço (cobertura): Ampla área coberta com telhado cerâmico, estrutura em pilares, vista aberta e espaço IRC/JH]]></Description>
+        <Description><![CDATA[Excelente oportunidade para renda ou uso misto! ​Prédio composto por diferentes espaços amplos e versáteis, ideal para quem procura rentabilidade com locações, montar negócio próprio ou acomodar família grande: ​1.º andar: Espaço amplo em piso frio/contrapiso, com iluminação natural, janelas em arco com grades e porta dupla envidraçada — ótimo potencial comercial, administrativo ou para adaptação residencial. ​2.º andar: Área ampla com piso cerâmico claro, varanda/circulação e portas/janelas em vidro que favorecem a ventilação e a luminosidade. ​Kitnet nos fundos (2.ª casa): Unidade compacta com cômodos e banheiro, boa opção para renda extra. ​Terraço (cobertura): Ampla área coberta com telhado cerâmico, estrutura em pilares, vista aberta e espaço Não aceita Financiamento ótima Oportunidade para investidor IRC/JH]]></Description>
         <ListPrice currency="BRL">890000</ListPrice>
         <LivingArea unit="square metres">200</LivingArea>
         <Bedrooms>10</Bedrooms>
@@ -4862,9 +4949,9 @@
       <Details>
         <UsageType>Residential</UsageType>
         <PropertyType>Residential / Land Lot</PropertyType>
-        <Description><![CDATA[LOTE À VENDA EM MANGUINHOS – SERRA/ES Excelente oportunidade para investir ou construir em Manguinhos, uma das regiões mais charmosas do litoral capixaba! Terreno com 348 m², contendo uma pequena construção, ideal para quem busca um espaço para desenvolver um projeto personalizado, ampliar uma estrutura existente ou investir em uma localização com potencial de valorização. Com excelente potencial para uso residencial, o imóvel oferece uma ótima oportunidade para quem deseja construir, reformar ou investir em uma das regiões mais procuradas da Serra. Destaques do imóvel: Área total de 348 m² Pequena construção existente Localização em Manguinhos, Serra – ES Ideal para construção, reforma ou investimento Valor de venda: R$ 450.000,00 Aproveite esta oportunidade de adquirir seu imóvel em Manguinhos! Entre em contato para mais informações e agende uma visita. PA]]></Description>
-        <ListPrice currency="BRL">450000</ListPrice>
-        <LivingArea unit="square metres">8</LivingArea>
+        <Description><![CDATA[LOTE À VENDA EM MANGUINHOS – SERRA/ES Excelente oportunidade para investir ou construir em Manguinhos, uma das regiões mais charmosas do litoral capixaba! Terreno com 342m², contendo uma pequena construção, ideal para quem busca um espaço para desenvolver um projeto personalizado, ampliar uma estrutura existente ou investir em uma localização com potencial de valorização. Com excelente potencial para uso residencial, o imóvel oferece uma ótima oportunidade para quem deseja construir ou investir em uma das regiões mais procuradas da Serra. Destaques do imóvel: Área total de 342m² Pequena construção existente Localização em Manguinhos, Serra – ES Ideal para construção ou investimento Valor de venda: R$ 350.000,00 Aproveite esta oportunidade de adquirir seu imóvel em Manguinhos! Entre em contato para mais informações e agende uma visita. PA]]></Description>
+        <ListPrice currency="BRL">350000</ListPrice>
+        <LivingArea unit="square metres">342</LivingArea>
       </Details>
       <Location displayAddress="Neighborhood">
         <Country abbreviation="BR">Brasil</Country>
@@ -6130,50 +6217,6 @@
         <State abbreviation="ES"><![CDATA[Espirito Santo]]></State>
         <City><![CDATA[Serra]]></City>
         <Neighborhood><![CDATA[Manguinhos]]></Neighborhood>
-        <PostalCode>29160-000</PostalCode>
-      </Location>
-      <ContactInfo>
-        <Name>Casa Imobiliaria ES</Name>
-        <Email>contato@casaimobiliariaes.com.br</Email>
-        <Website>https://casaimobiliariaes.com.br</Website>
-        <Telephone>(27) 3070-4717</Telephone>
-      </ContactInfo>
-    </Listing>
-    <Listing>
-      <ListingID>LE-27805</ListingID>
-      <Title><![CDATA[Casa à venda em Portal de Jacaraípe por R$ 460 mil | 2 quartos e suíte - LE]]></Title>
-      <TransactionType>For Sale</TransactionType>
-      <PublicationType>STANDARD</PublicationType>
-      <DetailViewUrl>https://casaimobiliariaes.com.br/ad/casa-a-venda-em-portal-de-jacaraipe-por-r-450-mil-2-quartos-e-suite/</DetailViewUrl>
-      <Media>
-        <Item medium="image" caption="img1" primary="true">https://casaimobiliariaes.com.br/wp-content/uploads/2026/10/WhatsApp-Image-2026-10-23-at-11.22.17.jpeg</Item>
-        <Item medium="image" caption="img2">https://casaimobiliariaes.com.br/wp-content/uploads/2026/10/WhatsApp-Image-2026-10-23-at-11.22.17-1.jpeg</Item>
-        <Item medium="image" caption="img3">https://casaimobiliariaes.com.br/wp-content/uploads/2026/10/4-1.jpeg</Item>
-        <Item medium="image" caption="img4">https://casaimobiliariaes.com.br/wp-content/uploads/2026/10/3-1.jpeg</Item>
-        <Item medium="image" caption="img5">https://casaimobiliariaes.com.br/wp-content/uploads/2026/10/5-1.jpeg</Item>
-        <Item medium="image" caption="img6">https://casaimobiliariaes.com.br/wp-content/uploads/2026/10/6-1.jpeg</Item>
-        <Item medium="image" caption="img7">https://casaimobiliariaes.com.br/wp-content/uploads/2026/10/7-1.jpeg</Item>
-        <Item medium="image" caption="img8">https://casaimobiliariaes.com.br/wp-content/uploads/2026/10/8-1.jpeg</Item>
-        <Item medium="image" caption="img9">https://casaimobiliariaes.com.br/wp-content/uploads/2026/10/9.jpeg</Item>
-        <Item medium="image" caption="img10">https://casaimobiliariaes.com.br/wp-content/uploads/2026/10/WhatsApp-Image-2026-10-21-at-11.56.34.jpeg</Item>
-        <Item medium="image" caption="img11">https://casaimobiliariaes.com.br/wp-content/uploads/2026/10/WhatsApp-Image-2026-10-21-at-12.01.51.jpeg</Item>
-        <Item medium="image" caption="img12">https://casaimobiliariaes.com.br/wp-content/uploads/2026/10/WhatsApp-Image-2026-10-21-at-12.06.47.jpeg</Item>
-      </Media>
-      <Details>
-        <UsageType>Residential</UsageType>
-        <PropertyType>Residential / Home</PropertyType>
-        <Description><![CDATA[Casa com 2 quartos, suíte, quintal e 2 vagas em Portal de Jacaraípe! Se você procura espaço, conforto e praticidade para sua família, essa casa merece sua atenção! Localizada em Portal de Jacaraípe, na Serra/ES, esta é uma excelente oportunidade para conquistar seu imóvel próprio, com ambientes que oferecem conforto para o dia a dia e espaço para aproveitar bons momentos em família. Características do imóvel: 100 m² de área 2 quartos, sendo 1 suíte 1 banheiro social 2 vagas de garagem Quintal com espaço para aproveitar como você quiser Valor de venda: R$ 460.000 Localização: Portal de Jacaraípe – Serra/ES. Mais espaço, privacidade e conforto para viver do seu jeito! Entre em contato para obter mais informações e agendar sua visita. Venha conhecer seu próximo lar JBL/JL Cep: 29173-833]]></Description>
-        <ListPrice currency="BRL">460000</ListPrice>
-        <LivingArea unit="square metres">100</LivingArea>
-        <Bedrooms>2</Bedrooms>
-        <Bathrooms>1</Bathrooms>
-        <Garage type="Parking Space">2</Garage>
-      </Details>
-      <Location displayAddress="Neighborhood">
-        <Country abbreviation="BR">Brasil</Country>
-        <State abbreviation="ES"><![CDATA[Espirito Santo]]></State>
-        <City><![CDATA[Serra]]></City>
-        <Neighborhood><![CDATA[Portal de Jacaraípe]]></Neighborhood>
         <PostalCode>29160-000</PostalCode>
       </Location>
       <ContactInfo>
@@ -10190,49 +10233,6 @@
         <State abbreviation="ES"><![CDATA[Espirito Santo]]></State>
         <City><![CDATA[Serra]]></City>
         <Neighborhood><![CDATA[São Francisco]]></Neighborhood>
-        <PostalCode>29160-000</PostalCode>
-      </Location>
-      <ContactInfo>
-        <Name>Casa Imobiliaria ES</Name>
-        <Email>contato@casaimobiliariaes.com.br</Email>
-        <Website>https://casaimobiliariaes.com.br</Website>
-        <Telephone>(27) 3070-4717</Telephone>
-      </ContactInfo>
-    </Listing>
-    <Listing>
-      <ListingID>LE-23396</ListingID>
-      <Title><![CDATA[Apartamento para aluguel de 2 Quartos no Recreio das Laranjeiras! - LE]]></Title>
-      <TransactionType>For Sale</TransactionType>
-      <PublicationType>STANDARD</PublicationType>
-      <DetailViewUrl>https://casaimobiliariaes.com.br/ad/apartamento-2-quartos-no-recreio-das-laranjeiras/</DetailViewUrl>
-      <Media>
-        <Item medium="image" caption="img1" primary="true">https://casaimobiliariaes.com.br/wp-content/uploads/2026/09/WhatsApp-Image-2026-09-01-at-12.02.37-2.jpeg</Item>
-        <Item medium="image" caption="img2">https://casaimobiliariaes.com.br/wp-content/uploads/2026/09/WhatsApp-Image-2026-09-01-at-12.02.38-1-1.jpeg</Item>
-        <Item medium="image" caption="img3">https://casaimobiliariaes.com.br/wp-content/uploads/2026/09/WhatsApp-Image-2026-09-01-at-12.02.37-1-1.jpeg</Item>
-        <Item medium="image" caption="img4">https://casaimobiliariaes.com.br/wp-content/uploads/2026/09/WhatsApp-Image-2026-09-01-at-12.02.38-4.jpeg</Item>
-        <Item medium="image" caption="img5">https://casaimobiliariaes.com.br/wp-content/uploads/2026/09/WhatsApp-Image-2026-09-01-at-12.02.38-2-1.jpeg</Item>
-        <Item medium="image" caption="img6">https://casaimobiliariaes.com.br/wp-content/uploads/2026/09/WhatsApp-Image-2026-09-01-at-12.02.39-3.jpeg</Item>
-        <Item medium="image" caption="img7">https://casaimobiliariaes.com.br/wp-content/uploads/2026/09/WhatsApp-Image-2026-09-01-at-12.02.38-3-1.jpeg</Item>
-        <Item medium="image" caption="img8">https://casaimobiliariaes.com.br/wp-content/uploads/2026/09/WhatsApp-Image-2026-09-01-at-12.02.39-1-1.jpeg</Item>
-        <Item medium="image" caption="img9">https://casaimobiliariaes.com.br/wp-content/uploads/2026/09/WhatsApp-Image-2026-09-01-at-12.02.39-2-1.jpeg</Item>
-        <Item medium="image" caption="img10">https://casaimobiliariaes.com.br/wp-content/uploads/2026/09/WhatsApp-Image-2026-09-01-at-12.02.40-2.jpeg</Item>
-        <Item medium="image" caption="img11">https://casaimobiliariaes.com.br/wp-content/uploads/2026/09/WhatsApp-Image-2026-09-01-at-12.02.40-1-1.jpeg</Item>
-      </Media>
-      <Details>
-        <UsageType>Residential</UsageType>
-        <PropertyType>Residential / Apartment</PropertyType>
-        <Description><![CDATA[Localizado em um dos melhores bairros da Serra &#8211; COLINA DE LARANJEIRAS, Apartamento no Cond. Recreio das Laranjeiras. Excelente apartamento, pronto para morar! * 2 quartos; * ⁠1 Banheiro social; * Sala; * Varanda; * ⁠Armários na cozinha, banheiros e quarto; * Lazer completo. Aluguel: R$ 2.200,00 com condomínio incluso Excelente localização, próximo a: * Farmácias; * Supermercados; * Pracinhas; * Escolas; * Fácil acesso aos principais serviços e comércios da região. Agende sua visita e venha conhecer seu novo lar! AND]]></Description>
-        <ListPrice currency="BRL">2200</ListPrice>
-        <LivingArea unit="square metres">48</LivingArea>
-        <Bedrooms>2</Bedrooms>
-        <Bathrooms>1</Bathrooms>
-        <Garage type="Parking Space">1</Garage>
-      </Details>
-      <Location displayAddress="Neighborhood">
-        <Country abbreviation="BR">Brasil</Country>
-        <State abbreviation="ES"><![CDATA[Espirito Santo]]></State>
-        <City><![CDATA[Serra]]></City>
-        <Neighborhood><![CDATA[Colina de Laranjeiras]]></Neighborhood>
         <PostalCode>29160-000</PostalCode>
       </Location>
       <ContactInfo>
