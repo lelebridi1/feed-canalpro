@@ -6,10 +6,148 @@
     <Provider>Casa Imobiliaria ES</Provider>
     <Email>contato@casaimobiliariaes.com.br</Email>
     <ContactName>Casa Imobiliaria ES</ContactName>
-    <PublishDate>2026-12-18T12:01:41</PublishDate>
+    <PublishDate>2026-12-20T11:41:30</PublishDate>
     <Telephone>(27) 3070-4717</Telephone>
   </Header>
   <Listings>
+    <Listing>
+      <ListingID>LE-32169</ListingID>
+      <Title><![CDATA[OPORTUNIDADE EM JACARAÍPE – CASA COM KITNET EM TERRENO DE 420 m²! - LE]]></Title>
+      <TransactionType>For Sale</TransactionType>
+      <PublicationType>STANDARD</PublicationType>
+      <DetailViewUrl>https://casaimobiliariaes.com.br/ad/oportunidade-em-jacaraipe-casa-com-kitnet-em-terreno-de-420-m%c2%b2/</DetailViewUrl>
+      <Media>
+        <Item medium="image" caption="img1" primary="true">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/FRENTE-MURETA.webp</Item>
+        <Item medium="image" caption="img2">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/ENTRADA-2.webp</Item>
+        <Item medium="image" caption="img3">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/SALA1.webp</Item>
+        <Item medium="image" caption="img4">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/SALA-ENTRADA.webp</Item>
+        <Item medium="image" caption="img5">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/SALA2.webp</Item>
+        <Item medium="image" caption="img6">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/QUARTO-1.png</Item>
+        <Item medium="image" caption="img7">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/QUARTO-2.webp</Item>
+        <Item medium="image" caption="img8">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/COZINHA.webp</Item>
+        <Item medium="image" caption="img9">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/COZINHA1.webp</Item>
+        <Item medium="image" caption="img10">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/BANHEIRO.webp</Item>
+        <Item medium="image" caption="img11">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/Garagem-Coberta-Vazia-e-Rustica-1.png</Item>
+        <Item medium="image" caption="img12">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/Area-de-Servico-Rustica-e-Minimalista-1.png</Item>
+        <Item medium="image" caption="img13">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/QUINTAL4.webp</Item>
+        <Item medium="image" caption="img14">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/VARANDA.webp</Item>
+        <Item medium="image" caption="img15">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/QUINTAL3.webp</Item>
+        <Item medium="image" caption="img16">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/QUINTAL5.webp</Item>
+      </Media>
+      <Details>
+        <UsageType>Residential</UsageType>
+        <PropertyType>Residential / Home</PropertyType>
+        <Description><![CDATA[EXCELENTE OPORTUNIDADE EM JACARAÍPE – CASA COM KITNET EM TERRENO DE 420 m²! Conforto, espaço e possibilidade de renda extra em um só imóvel! Excelente imóvel em Jacaraípe, em terreno de 420 m², com aproximadamente 177 m² de área construída, composto por casa principal, kitnet independente e cômodo adicional no quintal. CASA PRINCIPAL 2 quartos, sendo 1 suíte com closet; Sala aconchegante; Cozinha; Área de serviço; Churrasqueira; 2 vagas de garagem cobertas. Varanda KITNET INDEPENDENTE 1 quarto; Sala; Banheiro. ÁREA EXTERNA E DIFERENCIAIS Amplo quintal arborizado; Árvores frutíferas: mangueira, aceroleira e pitangueira; Cômodo independente no quintal, ideal para guarda-volumes e armazenamento; Terreno com 420 m²; 177 m² de área construída. OPORTUNIDADE! Imóvel versátil, ideal para moradia familiar, com possibilidade de renda extra através da kitnet independente. ACEITA FINANCIAMENTO BANCÁRIO! Entre em contato e agende sua visita. Venha conhecer essa excelente oportunidade em Jacaraípe! PA]]></Description>
+        <ListPrice currency="BRL">600000</ListPrice>
+        <LivingArea unit="square metres">420</LivingArea>
+        <Bedrooms>2</Bedrooms>
+        <Bathrooms>1</Bathrooms>
+        <Garage type="Parking Space">2</Garage>
+      </Details>
+      <Location displayAddress="Neighborhood">
+        <Country abbreviation="BR">Brasil</Country>
+        <State abbreviation="ES"><![CDATA[Espirito Santo]]></State>
+        <City><![CDATA[Serra]]></City>
+        <Neighborhood><![CDATA[das Laranjeiras]]></Neighborhood>
+        <PostalCode>29160-000</PostalCode>
+      </Location>
+      <ContactInfo>
+        <Name>Casa Imobiliaria ES</Name>
+        <Email>contato@casaimobiliariaes.com.br</Email>
+        <Website>https://casaimobiliariaes.com.br</Website>
+        <Telephone>(27) 3070-4717</Telephone>
+      </ContactInfo>
+    </Listing>
+    <Listing>
+      <ListingID>LE-32332</ListingID>
+      <Title><![CDATA[Apto térreo 2Q 82m² Parque Jacaraípe | 300m da Praia e 50m do Mercado - LE]]></Title>
+      <TransactionType>For Sale</TransactionType>
+      <PublicationType>STANDARD</PublicationType>
+      <DetailViewUrl>https://casaimobiliariaes.com.br/ad/apto-terreo-2q-82m%c2%b2-parque-jacaraipe-300m-da-praia-e-50m-do-mercado/</DetailViewUrl>
+      <Media>
+        <Item medium="image" caption="img1" primary="true">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/TERRACO-1.jpeg</Item>
+        <Item medium="image" caption="img2">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/SALA-IA-1.jpeg</Item>
+        <Item medium="image" caption="img3">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/varanda.jpeg</Item>
+        <Item medium="image" caption="img4">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/SALA-IA-2.jpeg</Item>
+        <Item medium="image" caption="img5">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/COZINHA-IA.jpeg</Item>
+        <Item medium="image" caption="img6">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/copa.jpeg</Item>
+        <Item medium="image" caption="img7">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/MINI-DISPENSA-IA.jpeg</Item>
+        <Item medium="image" caption="img8">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/quarto-2.jpeg</Item>
+        <Item medium="image" caption="img9">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/quarto-1.jpeg</Item>
+        <Item medium="image" caption="img10">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/BAHEIRO-1-IA.jpeg</Item>
+        <Item medium="image" caption="img11">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/BANHEIRO-2-IA.jpeg</Item>
+        <Item medium="image" caption="img12">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/AREA-DE-SERVICO-2.jpeg</Item>
+        <Item medium="image" caption="img13">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/AREA-DE-SERVICO-1.jpeg</Item>
+        <Item medium="image" caption="img14">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/area-comum-de-quintal-1.jpeg</Item>
+        <Item medium="image" caption="img15">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/area-comum-de-quintal-2.jpeg</Item>
+        <Item medium="image" caption="img16">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/TERRACO-2-IA.jpeg</Item>
+      </Media>
+      <Details>
+        <UsageType>Residential</UsageType>
+        <PropertyType>Residential / Apartment</PropertyType>
+        <Description><![CDATA[Imagine acordar, dar apenas dois passos e sentir a brisa do mar no rosto — e ainda ter absolutamente tudo o que você precisa na porta de casa. Apresento uma oportunidade rara em Parque Jacaraípe : um apartamento amplo de 82m² e 2 quartos , perfeito para quem busca o equilíbrio ideal entre o espaço de uma casa, a segurança de um apartamento e a qualidade de vida de morar literalmente na praia. O que faz deste imóvel uma escolha única: Espaço de sobra: Com 82m² muito bem distribuídos, você não abre mão do conforto no dia a dia. Os ambientes são arejados, iluminados e prontos para receber a sua família. Um refúgio no topo: O prédio conta com um terraço coletivo com vista livre para o mar — o cenário perfeito para curtir o pôr do sol, relaxar no fim do dia ou simplesmente apreciar a vista da orla. Localização imbatível (faça tudo a pé!): Esqueça o trânsito e a necessidade de tirar o carro da garagem. Você estará a apenas 200 metros da praia e a 50 metros do Supermercado Extrabom. Comodidade completa no seu entorno: A poucos passos da sua porta, o bairro oferece uma infraestrutura completa: farmácias, padarias, restaurantes, escolas, clínicas médicas, pet shops e comércios variados. É a praticidade que transforma a sua rotina. Imóveis com essa metragem, nessa localização exata e com essa proximidade do mar não costumam ficar disponíveis por muito tempo. Entre em contato agora mesmo e agende a sua visita! AL]]></Description>
+        <ListPrice currency="BRL">300000</ListPrice>
+        <LivingArea unit="square metres">82</LivingArea>
+        <Bedrooms>2</Bedrooms>
+        <Bathrooms>1</Bathrooms>
+        <Garage type="Parking Space">1</Garage>
+      </Details>
+      <Location displayAddress="Neighborhood">
+        <Country abbreviation="BR">Brasil</Country>
+        <State abbreviation="ES"><![CDATA[Espirito Santo]]></State>
+        <City><![CDATA[Serra]]></City>
+        <Neighborhood><![CDATA[Parque Jacaraípe]]></Neighborhood>
+        <PostalCode>29160-000</PostalCode>
+      </Location>
+      <ContactInfo>
+        <Name>Casa Imobiliaria ES</Name>
+        <Email>contato@casaimobiliariaes.com.br</Email>
+        <Website>https://casaimobiliariaes.com.br</Website>
+        <Telephone>(27) 3070-4717</Telephone>
+      </ContactInfo>
+    </Listing>
+    <Listing>
+      <ListingID>LE-32260</ListingID>
+      <Title><![CDATA[Excelente Casa 2 Quartos 1 Suite Portal de Jacaraípe - LE]]></Title>
+      <TransactionType>For Sale</TransactionType>
+      <PublicationType>STANDARD</PublicationType>
+      <DetailViewUrl>https://casaimobiliariaes.com.br/ad/excelente-casa-2-quartos-1-suite-praia-da-baleia/</DetailViewUrl>
+      <Media>
+        <Item medium="image" caption="img1" primary="true">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/Sala-de-Estar-Moderna-e-Aconchegante.png</Item>
+        <Item medium="image" caption="img2">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/Sala-moderna-neutra-com-rede-e-TV.png</Item>
+        <Item medium="image" caption="img3">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/Cozinha-Moderna-com-Sala-de-Jantar.png</Item>
+        <Item medium="image" caption="img4">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/Banheiro-moderno-com-nichos-iluminados.png</Item>
+        <Item medium="image" caption="img5">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/Hall-de-Escada-Moderna-com-Luz-Aconchegante.png</Item>
+        <Item medium="image" caption="img6">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/Quarto-Moderno-com-Iluminacao-Aconchegante.png</Item>
+        <Item medium="image" caption="img7">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/Quarto-moderno-com-armarios-planejados.png</Item>
+        <Item medium="image" caption="img8">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/Quarto-moderno-com-cama-azul-e-armario-bege.png</Item>
+        <Item medium="image" caption="img9">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/Corredor-de-Lavanderia-Iluminado.png</Item>
+        <Item medium="image" caption="img10">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/Corredor-Externo-Moderno-com-Plantas.png</Item>
+      </Media>
+      <Details>
+        <UsageType>Residential</UsageType>
+        <PropertyType>Residential / Home</PropertyType>
+        <Description><![CDATA[Se você procura um imóvel que reúna conforto, espaço, praticidade e uma localização privilegiada, esta é uma excelente oportunidade para conquistar seu novo lar ou investir em qualidade de vida! Localizada em Portal de Jacaraípe, esta casa oferece um grande diferencial: está próximo a praia e também comércios da região, proporcionando mais comodidade e facilidade no dia a dia. Uma localização ideal para quem deseja aproveitar o melhor do litoral, ter o mar por perto e desfrutar de momentos especiais com a família e os amigos. O imóvel possui um terreno de 150 m² , com 114 m² de área construída , distribuídos em dois pavimentos, proporcionando ambientes bem distribuídos e excelente aproveitamento dos espaços. A residência conta com 2 quartos, sendo 1 suíte , além de 1 banheiro social e 1 lavabo, oferecendo mais conforto, privacidade e praticidade para os moradores e visitantes. A sala ampla proporciona um ambiente aconchegante e confortável, ideal para momentos de convivência e descanso em família. A cozinha também se destaca pelo espaço generoso, permitindo uma excelente organização dos móveis e eletrodomésticos, além de oferecer praticidade para a rotina. Outro grande diferencial é o amplo espaço disponível para a criação de uma área gourmet, perfeito para quem gosta de receber amigos, reunir a família e aproveitar momentos de lazer no conforto de casa. Você terá a liberdade de projetar e personalizar esse ambiente de acordo com seu gosto e estilo. Com dois pavimentos, ambientes espaçosos e uma localização privilegiada em Portal de Jacaraípe, este imóvel reúne características excelentes para quem deseja morar e ter praticidade no dia a dia e desfrutar de mais qualidade de vida. Entre em contato para mais informações e agende sua visita. Venha conhecer essa oportunidade. JH-FB]]></Description>
+        <ListPrice currency="BRL">890000</ListPrice>
+        <LivingArea unit="square metres">150</LivingArea>
+        <Bedrooms>2</Bedrooms>
+        <Bathrooms>1</Bathrooms>
+        <Garage type="Parking Space">1</Garage>
+      </Details>
+      <Location displayAddress="Neighborhood">
+        <Country abbreviation="BR">Brasil</Country>
+        <State abbreviation="ES"><![CDATA[Espirito Santo]]></State>
+        <City><![CDATA[Serra]]></City>
+        <Neighborhood><![CDATA[Portal de Jacaraípe]]></Neighborhood>
+        <PostalCode>29160-000</PostalCode>
+      </Location>
+      <ContactInfo>
+        <Name>Casa Imobiliaria ES</Name>
+        <Email>contato@casaimobiliariaes.com.br</Email>
+        <Website>https://casaimobiliariaes.com.br</Website>
+        <Telephone>(27) 3070-4717</Telephone>
+      </ContactInfo>
+    </Listing>
     <Listing>
       <ListingID>LE-32244</ListingID>
       <Title><![CDATA[Apartamento 2 quartos com suíte no Contemporâneo - LE]]></Title>
@@ -99,49 +237,6 @@
         <City><![CDATA[Serra]]></City>
         <Neighborhood><![CDATA[Colina de Laranjeiras]]></Neighborhood>
         <PostalCode>29160-000</PostalCode>
-      </Location>
-      <ContactInfo>
-        <Name>Casa Imobiliaria ES</Name>
-        <Email>contato@casaimobiliariaes.com.br</Email>
-        <Website>https://casaimobiliariaes.com.br</Website>
-        <Telephone>(27) 3070-4717</Telephone>
-      </ContactInfo>
-    </Listing>
-    <Listing>
-      <ListingID>LE-32139</ListingID>
-      <Title><![CDATA[Vendo Apt 3 quartos, 1 suíte – Ed Terrace - LE]]></Title>
-      <TransactionType>For Sale</TransactionType>
-      <PublicationType>STANDARD</PublicationType>
-      <DetailViewUrl>https://casaimobiliariaes.com.br/ad/vendo-apt-3-quartos-1-suite-ed-terrace/</DetailViewUrl>
-      <Media>
-        <Item medium="image" caption="img1" primary="true">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-17-at-12.08.26.jpeg</Item>
-        <Item medium="image" caption="img2">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-17-at-12.08.27.jpeg</Item>
-        <Item medium="image" caption="img3">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-17-at-12.08.25-1.jpeg</Item>
-        <Item medium="image" caption="img4">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-17-at-12.08.25.jpeg</Item>
-        <Item medium="image" caption="img5">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-17-at-12.08.26-1.jpeg</Item>
-        <Item medium="image" caption="img6">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-17-at-12.08.27-1.jpeg</Item>
-        <Item medium="image" caption="img7">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-17-at-12.08.27-2.jpeg</Item>
-        <Item medium="image" caption="img8">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-17-at-12.08.28-1.jpeg</Item>
-        <Item medium="image" caption="img9">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-17-at-12.08.28.jpeg</Item>
-        <Item medium="image" caption="img10">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-17-at-15.29.58-1.jpeg</Item>
-        <Item medium="image" caption="img11">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-17-at-15.29.57.jpeg</Item>
-        <Item medium="image" caption="img12">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-17-at-15.29.58.jpeg</Item>
-      </Media>
-      <Details>
-        <UsageType>Residential</UsageType>
-        <PropertyType>Residential / Apartment</PropertyType>
-        <Description><![CDATA[SEU NOVO ENDEREÇO NA PRAIA DA COSTA! Sofisticação, conforto e qualidade de vida no Edifício Terrace – Parque das Castanheiras , em Vila Velha/ES! Uma excelente oportunidade para morar ou investir em uma das regiões mais valorizadas da cidade. Apartamento 66,61 m² de área privativa 2 quartos, sendo 1 suíte 1 vaga de garagem coberta Sol da manhã Área de lazer Piscina na cobertura Praia da Costa – Vila Velha/ES Entregue: julho de 2026. Não perca a oportunidade de garantir seu imóvel em uma localização privilegiada! Entre em contato e saiba mais! DNE/BOM]]></Description>
-        <ListPrice currency="BRL">1300000</ListPrice>
-        <LivingArea unit="square metres">98</LivingArea>
-        <Bedrooms>3</Bedrooms>
-        <Bathrooms>1</Bathrooms>
-      </Details>
-      <Location displayAddress="Neighborhood">
-        <Country abbreviation="BR">Brasil</Country>
-        <State abbreviation="ES"><![CDATA[Espirito Santo]]></State>
-        <City><![CDATA[Vila Velha]]></City>
-        <Neighborhood><![CDATA[Praia da Costa]]></Neighborhood>
-        <PostalCode>29100-000</PostalCode>
       </Location>
       <ContactInfo>
         <Name>Casa Imobiliaria ES</Name>
@@ -2259,54 +2354,6 @@
         <State abbreviation="ES"><![CDATA[Espirito Santo]]></State>
         <City><![CDATA[Serra]]></City>
         <Neighborhood><![CDATA[Parque Residencial Laranjeiras]]></Neighborhood>
-        <PostalCode>29160-000</PostalCode>
-      </Location>
-      <ContactInfo>
-        <Name>Casa Imobiliaria ES</Name>
-        <Email>contato@casaimobiliariaes.com.br</Email>
-        <Website>https://casaimobiliariaes.com.br</Website>
-        <Telephone>(27) 3070-4717</Telephone>
-      </ContactInfo>
-    </Listing>
-    <Listing>
-      <ListingID>LE-30631</ListingID>
-      <Title><![CDATA[Apartamento 3 quartos no Vista Dos Ipês - LE]]></Title>
-      <TransactionType>For Sale</TransactionType>
-      <PublicationType>STANDARD</PublicationType>
-      <DetailViewUrl>https://casaimobiliariaes.com.br/ad/apartamento-3-quartos-no-vista-dos-ipes/</DetailViewUrl>
-      <Media>
-        <Item medium="image" caption="img1" primary="true">https://casaimobiliariaes.com.br/wp-content/uploads/2026/11/2805dc7e-c92a-4fc4-bd6b-da45afac9a0d1761860692262.jpg</Item>
-        <Item medium="image" caption="img2">https://casaimobiliariaes.com.br/wp-content/uploads/2026/11/282e072c-d824-47f8-bf44-2f95d41386c21761860692405.jpg</Item>
-        <Item medium="image" caption="img3">https://casaimobiliariaes.com.br/wp-content/uploads/2026/11/17229253-5e1e-431d-89ba-30f996cba7321761860692487.jpg</Item>
-        <Item medium="image" caption="img4">https://casaimobiliariaes.com.br/wp-content/uploads/2026/11/99243076-8ab3-4b3d-aec6-8543e4d17cab1761860692536.jpg</Item>
-        <Item medium="image" caption="img5">https://casaimobiliariaes.com.br/wp-content/uploads/2026/11/whatsapp-image-2025-10-31-at-17-06-37-11761942064538.jpeg</Item>
-        <Item medium="image" caption="img6">https://casaimobiliariaes.com.br/wp-content/uploads/2026/11/whatsapp-image-2025-10-31-at-17-06-38-11761942064873.jpeg</Item>
-        <Item medium="image" caption="img7">https://casaimobiliariaes.com.br/wp-content/uploads/2026/11/whatsapp-image-2025-10-31-at-17-06-37-21761942064640.jpeg</Item>
-        <Item medium="image" caption="img8">https://casaimobiliariaes.com.br/wp-content/uploads/2026/11/whatsapp-image-2025-10-31-at-17-06-38-31761942064591.jpeg</Item>
-        <Item medium="image" caption="img9">https://casaimobiliariaes.com.br/wp-content/uploads/2026/11/whatsapp-image-2025-10-31-at-17-06-391761942064892.jpeg</Item>
-        <Item medium="image" caption="img10">https://casaimobiliariaes.com.br/wp-content/uploads/2026/11/whatsapp-image-2025-10-31-at-17-06-38-41761942064815.jpeg</Item>
-        <Item medium="image" caption="img11">https://casaimobiliariaes.com.br/wp-content/uploads/2026/11/whatsapp-image-2025-10-31-at-17-06-39-21761942064895.jpeg</Item>
-        <Item medium="image" caption="img12">https://casaimobiliariaes.com.br/wp-content/uploads/2026/11/whatsapp-image-2025-10-31-at-17-06-371761942064870.jpeg</Item>
-        <Item medium="image" caption="img13">https://casaimobiliariaes.com.br/wp-content/uploads/2026/11/2b35c7e0-86bc-4bce-b686-f74160b625b9-copia1761860692517.jpg</Item>
-        <Item medium="image" caption="img14">https://casaimobiliariaes.com.br/wp-content/uploads/2026/11/0803dc0a-521d-447f-82ac-89651b307df21761860692513.jpg</Item>
-        <Item medium="image" caption="img15">https://casaimobiliariaes.com.br/wp-content/uploads/2026/11/d8efd652-9a94-4b03-879a-9ff3bdfde7ca-copia1761860692482.jpg</Item>
-        <Item medium="image" caption="img16">https://casaimobiliariaes.com.br/wp-content/uploads/2026/11/b4be44e9-76ad-4ea3-b53e-355c8891d7aa-copia-copia1761860692533.jpg</Item>
-      </Media>
-      <Details>
-        <UsageType>Residential</UsageType>
-        <PropertyType>Residential / Apartment</PropertyType>
-        <Description><![CDATA[Apartamento 3 quartos à venda – Condomínio Vista dos Ipês | Vista do Mestre – Serra/ES Excelente oportunidade para quem busca conforto, praticidade e qualidade de vida! Apartamento de 3 quartos, localizado no Condomínio Vista dos Ipês, no bairro Vista do Mestre, em uma região que oferece praticidade e comodidade para o dia a dia. O imóvel conta com armários planejados na cozinha e está situado em andar alto, proporcionando maior privacidade e uma vista privilegiada. O condomínio oferece elevador e área de lazer completa, ideal para aproveitar bons momentos com a família sem sair de casa. Uma excelente oportunidade para conquistar seu novo lar e viver com mais conforto e qualidade de vida! Entre em contato para mais informações e agende sua visita! DNO]]></Description>
-        <ListPrice currency="BRL">360000</ListPrice>
-        <LivingArea unit="square metres">56</LivingArea>
-        <Bedrooms>3</Bedrooms>
-        <Bathrooms>1</Bathrooms>
-        <Garage type="Parking Space">1</Garage>
-      </Details>
-      <Location displayAddress="Neighborhood">
-        <Country abbreviation="BR">Brasil</Country>
-        <State abbreviation="ES"><![CDATA[Espirito Santo]]></State>
-        <City><![CDATA[Serra]]></City>
-        <Neighborhood><![CDATA[Residencial Vista do Mestre]]></Neighborhood>
         <PostalCode>29160-000</PostalCode>
       </Location>
       <ContactInfo>
