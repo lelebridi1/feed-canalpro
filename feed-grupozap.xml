@@ -6,10 +6,234 @@
     <Provider>Casa Imobiliaria ES</Provider>
     <Email>contato@casaimobiliariaes.com.br</Email>
     <ContactName>Casa Imobiliaria ES</ContactName>
-    <PublishDate>2026-12-22T13:33:07</PublishDate>
+    <PublishDate>2026-12-23T13:10:18</PublishDate>
     <Telephone>(27) 3070-4717</Telephone>
   </Header>
   <Listings>
+    <Listing>
+      <ListingID>LE-32073</ListingID>
+      <Title><![CDATA[Apartamento de 2 quartos Taquara I– Serra. - LE]]></Title>
+      <TransactionType>For Sale</TransactionType>
+      <PublicationType>STANDARD</PublicationType>
+      <DetailViewUrl>https://casaimobiliariaes.com.br/ad/apartamento-de-2-quartos-taquara-i-serra/</DetailViewUrl>
+      <Media>
+        <Item medium="image" caption="img1" primary="true">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/35e45797-340c-46a8-970b-0319c52b106e.jpg</Item>
+        <Item medium="image" caption="img2">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/4edcb18b-3b87-4fa6-9205-b832212e9a22.jpg</Item>
+        <Item medium="image" caption="img3">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/c500e389-8c99-4401-938a-fcbf8ce7d35c.jpg</Item>
+        <Item medium="image" caption="img4">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/b6a41a9b-3286-43af-82a6-c73e009457a0.jpg</Item>
+        <Item medium="image" caption="img5">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/135c05a4-98a7-4802-b2fa-9988f34118c7.jpg</Item>
+        <Item medium="image" caption="img6">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/ae287779-df5f-4176-a83f-ac29397e04fc.jpg</Item>
+        <Item medium="image" caption="img7">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/ada7d38b-39b6-487e-8b37-bac44e21e27a.jpg</Item>
+        <Item medium="image" caption="img8">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/b9de051a-7960-487f-9215-1876e941286e.jpg</Item>
+        <Item medium="image" caption="img9">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/e2662ab7-1454-4f78-b1b4-246d4d5ca23d.jpg</Item>
+        <Item medium="image" caption="img10">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/bb4ed5b9-9e3d-4c86-b7d2-8b2809dd7b35.jpg</Item>
+        <Item medium="image" caption="img11">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/3355405e-5274-4a62-833e-b2b36eb86486.jpg</Item>
+        <Item medium="image" caption="img12">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/406f0b76-4e96-4bac-b28c-33837a5f05e3.jpg</Item>
+        <Item medium="image" caption="img13">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/373d2509-b039-4b70-bc70-d732a122eb14.jpg</Item>
+      </Media>
+      <Details>
+        <UsageType>Residential</UsageType>
+        <PropertyType>Residential / Apartment</PropertyType>
+        <Description><![CDATA[Sobre R$ 200.000,00 Está procurando um imóvel prático, bem iluminado e pronto para morar ou investir na serra, este apartamento no bairro Taquara I pode ser o seu próximo endereço. Os ambientes contam com boa ventilação e iluminação natural, distribuídos de forma funcional para o dia a dia. o que você encontra no imóvel: sala iluminada com janela ampla e ótima circulação cozinha prática com armários e área de serviço bem aproveitada 2 quartos com boa iluminação natural banheiro com box e acabamento funcional Valor da venda: R$ 200.000,00 . Ideal para quem quer fechar negócio com agilidade e ótimo custo-benefício. Entre em contato agora mesmo para agendar uma visita e garanta essa oportunidade antes que saia do mercado. MG Comodidades do Condomínio *Câmeras de segurança *Portaria 24h. *Salão de festas.]]></Description>
+        <ListPrice currency="BRL">200000</ListPrice>
+        <LivingArea unit="square metres">48</LivingArea>
+        <Bedrooms>2</Bedrooms>
+        <Bathrooms>1</Bathrooms>
+        <Garage type="Parking Space">1</Garage>
+      </Details>
+      <Location displayAddress="Neighborhood">
+        <Country abbreviation="BR">Brasil</Country>
+        <State abbreviation="ES"><![CDATA[Espirito Santo]]></State>
+        <City><![CDATA[Serra]]></City>
+        <Neighborhood><![CDATA[Taquara I]]></Neighborhood>
+        <PostalCode>29160-000</PostalCode>
+      </Location>
+      <ContactInfo>
+        <Name>Casa Imobiliaria ES</Name>
+        <Email>contato@casaimobiliariaes.com.br</Email>
+        <Website>https://casaimobiliariaes.com.br</Website>
+        <Telephone>(27) 3070-4717</Telephone>
+      </ContactInfo>
+    </Listing>
+    <Listing>
+      <ListingID>LE-32221</ListingID>
+      <Title><![CDATA[Vendo – Ed Terrace, Parque das Castanheiras Vila Velha. - LE]]></Title>
+      <TransactionType>For Sale</TransactionType>
+      <PublicationType>STANDARD</PublicationType>
+      <DetailViewUrl>https://casaimobiliariaes.com.br/ad/vendo-ed-terrace-parque-das-castanheiras-vila-velha/</DetailViewUrl>
+      <Media>
+        <Item medium="image" caption="img1" primary="true">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-15-at-16.17.39.jpeg</Item>
+        <Item medium="image" caption="img2">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-15-at-16.17.37-1.jpeg</Item>
+        <Item medium="image" caption="img3">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-15-at-16.17.39-2-1.jpeg</Item>
+        <Item medium="image" caption="img4">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-15-at-16.17.41-4.jpeg</Item>
+        <Item medium="image" caption="img5">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-15-at-16.17.41-3.jpeg</Item>
+        <Item medium="image" caption="img6">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-15-at-16.17.41-5.jpeg</Item>
+        <Item medium="image" caption="img7">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-15-at-16.17.40-3.jpeg</Item>
+        <Item medium="image" caption="img8">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-15-at-16.17.40-4.jpeg</Item>
+        <Item medium="image" caption="img9">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-15-at-16.17.42-1.jpeg</Item>
+        <Item medium="image" caption="img10">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-15-at-16.17.40-2.jpeg</Item>
+        <Item medium="image" caption="img11">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-17-at-15.29.58-1-1.jpeg</Item>
+        <Item medium="image" caption="img12">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-17-at-15.29.57-1.jpeg</Item>
+        <Item medium="image" caption="img13">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-17-at-15.29.58-2.jpeg</Item>
+      </Media>
+      <Details>
+        <UsageType>Residential</UsageType>
+        <PropertyType>Residential / Apartment</PropertyType>
+        <Description><![CDATA[Vendo apt ed. Terrace &#8211; Praia da Costa More conforto, sofisticação e qualidade de vida no Edifício Terrace , localizado no Parque das Castanheiras! Um imóvel espaçoso, moderno e com excelente localização para quem busca morar bem! 66,61 m² de área privativa 2 quartos, sendo 1 suíte 1 vaga de garagem coberta Sol da manhã Área de lazer e a piscina na cobertura Parque das Castanheiras – Praia da Costa, Vila Velha/ES. Entregue: julho de 2026. Seu novo lar está esperando por você! Entre em contato para mais informações e agende seu atendimento! DNE/BOM]]></Description>
+        <ListPrice currency="BRL">1100000</ListPrice>
+        <LivingArea unit="square metres">66</LivingArea>
+        <Bedrooms>2</Bedrooms>
+        <Bathrooms>1</Bathrooms>
+      </Details>
+      <Location displayAddress="Neighborhood">
+        <Country abbreviation="BR">Brasil</Country>
+        <State abbreviation="ES"><![CDATA[Espirito Santo]]></State>
+        <City><![CDATA[Vila Velha]]></City>
+        <Neighborhood><![CDATA[Praia da Costa]]></Neighborhood>
+        <PostalCode>29100-000</PostalCode>
+      </Location>
+      <ContactInfo>
+        <Name>Casa Imobiliaria ES</Name>
+        <Email>contato@casaimobiliariaes.com.br</Email>
+        <Website>https://casaimobiliariaes.com.br</Website>
+        <Telephone>(27) 3070-4717</Telephone>
+      </ContactInfo>
+    </Listing>
+    <Listing>
+      <ListingID>LE-32308</ListingID>
+      <Title><![CDATA[Oportunidade de locação – Ed. Terrace/ Praia da Costa - LE]]></Title>
+      <TransactionType>For Sale</TransactionType>
+      <PublicationType>STANDARD</PublicationType>
+      <DetailViewUrl>https://casaimobiliariaes.com.br/ad/oportunidade-de-locacao-ed-terrace-praia-da-costa/</DetailViewUrl>
+      <Media>
+        <Item medium="image" caption="img1" primary="true">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-18-at-11.11.50-1.jpeg</Item>
+        <Item medium="image" caption="img2">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-18-at-11.11.49.jpeg</Item>
+        <Item medium="image" caption="img3">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-18-at-11.11.49-1.jpeg</Item>
+        <Item medium="image" caption="img4">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-18-at-11.11.49-6.jpeg</Item>
+        <Item medium="image" caption="img5">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-18-at-11.11.50.jpeg</Item>
+        <Item medium="image" caption="img6">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-18-at-11.11.51-2.jpeg</Item>
+        <Item medium="image" caption="img7">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-18-at-11.11.50-2.jpeg</Item>
+        <Item medium="image" caption="img8">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-18-at-11.11.51.jpeg</Item>
+        <Item medium="image" caption="img9">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-18-at-11.11.51-3.jpeg</Item>
+        <Item medium="image" caption="img10">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-18-at-11.11.50-3.jpeg</Item>
+        <Item medium="image" caption="img11">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-18-at-11.11.49-3.jpeg</Item>
+        <Item medium="image" caption="img12">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-18-at-11.15.40-1.jpeg</Item>
+        <Item medium="image" caption="img13">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-18-at-11.15.40.jpeg</Item>
+        <Item medium="image" caption="img14">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-18-at-11.15.39.jpeg</Item>
+      </Media>
+      <Details>
+        <UsageType>Residential</UsageType>
+        <PropertyType>Residential / Apartment</PropertyType>
+        <Description><![CDATA[More com conforto, sofisticação e qualidade de vida em uma das regiões mais valorizadas de Vila Velha! Edifício Terrace – Parque das Castanheiras Aproximadamente 98 m² 3 quartos 1 suíte 1 banheiro social 2 vagas de garagem cobertas Condomínio com área de lazer e academia Piscina na cobertura Localização privilegiada na Praia da Costa Aluguel: R$ 7.000,00/mês Condomínio estimado: R$ 1.600,00 DNE/BOM]]></Description>
+        <ListPrice currency="BRL">7000</ListPrice>
+        <LivingArea unit="square metres">98</LivingArea>
+        <Bedrooms>3</Bedrooms>
+        <Bathrooms>1</Bathrooms>
+      </Details>
+      <Location displayAddress="Neighborhood">
+        <Country abbreviation="BR">Brasil</Country>
+        <State abbreviation="ES"><![CDATA[Espirito Santo]]></State>
+        <City><![CDATA[Vila Velha]]></City>
+        <Neighborhood><![CDATA[Praia da Costa]]></Neighborhood>
+        <PostalCode>29100-000</PostalCode>
+      </Location>
+      <ContactInfo>
+        <Name>Casa Imobiliaria ES</Name>
+        <Email>contato@casaimobiliariaes.com.br</Email>
+        <Website>https://casaimobiliariaes.com.br</Website>
+        <Telephone>(27) 3070-4717</Telephone>
+      </ContactInfo>
+    </Listing>
+    <Listing>
+      <ListingID>LE-32405</ListingID>
+      <Title><![CDATA[Terreno de 300m² em Praia Grande &#8211; Fundão - LE]]></Title>
+      <TransactionType>For Sale</TransactionType>
+      <PublicationType>STANDARD</PublicationType>
+      <DetailViewUrl>https://casaimobiliariaes.com.br/ad/terreno-de-300m%c2%b2-em-praia-grande-fundao/</DetailViewUrl>
+      <Media>
+        <Item medium="image" caption="img1" primary="true">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/foto-original.jpeg</Item>
+        <Item medium="image" caption="img2">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/foto-1.jpeg</Item>
+        <Item medium="image" caption="img3">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/FOTO-IA-DE-CIMA.jpeg</Item>
+        <Item medium="image" caption="img4">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/exemplos-de-comrcio-visto-de-baixo.jpeg</Item>
+        <Item medium="image" caption="img5">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/5-excemplos-de-comercio-no-terreno-do-alto.jpeg</Item>
+        <Item medium="image" caption="img6">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/farmacia.jpeg</Item>
+        <Item medium="image" caption="img7">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/galpao.jpeg</Item>
+        <Item medium="image" caption="img8">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/mini-mercado.jpeg</Item>
+        <Item medium="image" caption="img9">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/oficina.jpeg</Item>
+        <Item medium="image" caption="img10">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/padaria.jpeg</Item>
+      </Media>
+      <Details>
+        <UsageType>Residential</UsageType>
+        <PropertyType>Residential / Land Lot</PropertyType>
+        <Description><![CDATA[Terreno de 300 m² em Praia Grande, Fundão, com escritura definitiva e pronto para construir. Uma oportunidade rara para quem busca morar ou investir em um dos trechos mais encantadores do litoral capixaba. Praia Grande se destaca pelo clima acolhedor, pela proximidade com o mar, pela brisa constante e pela atmosfera tranquila que convida ao descanso sem abrir mão da praticidade. A região reúne paisagens naturais marcantes, ruas arborizadas e fácil acesso ao eixo litorâneo, atraindo tanto famílias que desejam construir a casa própria quanto investidores de olho em casas de veraneio, pousadas ou pontos comerciais de bairro. O terreno já se apresenta limpo e bem definido, reduzindo etapas iniciais e permitindo que o projeto avance com agilidade. Por ser escriturado, oferece tranquilidade na negociação, no financiamento ou na aprovação de projeto, valorizando cada metro quadrado investido. Seja para erguer uma residência com quintal, área gourmet e espaço para lazer, ou para desenvolver um projeto comercial voltado ao fluxo local e de veranistas, esta área entrega metragem versátil e excelente potencial de valorização. OBS: cliente aceita avaliar proposta e veículo como parte do pagamento e aceita financiamento bancário. Agende uma visita para conhecer o local de perto, conferir as dimensões e dar o próximo passo com segurança. AL]]></Description>
+        <ListPrice currency="BRL">160000</ListPrice>
+        <LivingArea unit="square metres">300</LivingArea>
+      </Details>
+      <Location displayAddress="Neighborhood">
+        <Country abbreviation="BR">Brasil</Country>
+        <State abbreviation="ES"><![CDATA[Espirito Santo]]></State>
+        <City><![CDATA[Fundão]]></City>
+        <Neighborhood><![CDATA[Praia Grande]]></Neighborhood>
+        <PostalCode>29160-000</PostalCode>
+      </Location>
+      <ContactInfo>
+        <Name>Casa Imobiliaria ES</Name>
+        <Email>contato@casaimobiliariaes.com.br</Email>
+        <Website>https://casaimobiliariaes.com.br</Website>
+        <Telephone>(27) 3070-4717</Telephone>
+      </ContactInfo>
+    </Listing>
+    <Listing>
+      <ListingID>LE-32451</ListingID>
+      <Title><![CDATA[Apartamento TÉRREO 3Q sol da manhã &#8211; Colina de Laranjeiras! - LE]]></Title>
+      <TransactionType>For Sale</TransactionType>
+      <PublicationType>STANDARD</PublicationType>
+      <DetailViewUrl>https://casaimobiliariaes.com.br/ad/apartamento-terreo-3q-sol-da-manha-colina-de-laranjeiras/</DetailViewUrl>
+      <Media>
+        <Item medium="image" caption="img1" primary="true">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-11-14-at-15.40.31-3.jpeg</Item>
+        <Item medium="image" caption="img2">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-11-14-at-15.40.31.jpeg</Item>
+        <Item medium="image" caption="img3">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-11-14-at-15.40.31-1.jpeg</Item>
+        <Item medium="image" caption="img4">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-11-14-at-15.40.31-2.jpeg</Item>
+        <Item medium="image" caption="img5">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-11-14-at-15.40.31-4.jpeg</Item>
+        <Item medium="image" caption="img6">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-11-14-at-15.40.29.jpeg</Item>
+        <Item medium="image" caption="img7">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-11-14-at-15.40.30-1.jpeg</Item>
+        <Item medium="image" caption="img8">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-11-14-at-15.40.30.jpeg</Item>
+        <Item medium="image" caption="img9">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-11-14-at-15.40.30-2.jpeg</Item>
+        <Item medium="image" caption="img10">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-11-14-at-15.40.30-3.jpeg</Item>
+        <Item medium="image" caption="img11">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-11-14-at-15.40.30-4.jpeg</Item>
+        <Item medium="image" caption="img12">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-13-at-10.09.00-2-2.jpeg</Item>
+        <Item medium="image" caption="img13">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-13-at-10.09.00-5.jpeg</Item>
+        <Item medium="image" caption="img14">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-13-at-10.09.01-4.jpeg</Item>
+        <Item medium="image" caption="img15">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-13-at-10.09.02-4.jpeg</Item>
+        <Item medium="image" caption="img16">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-13-at-10.09.03-1-4.jpeg</Item>
+        <Item medium="image" caption="img17">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-13-at-10.09.03-2-2.jpeg</Item>
+        <Item medium="image" caption="img18">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-13-at-10.09.03-4.jpeg</Item>
+        <Item medium="image" caption="img19">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-13-at-10.09.04-1-3.jpeg</Item>
+        <Item medium="image" caption="img20">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-13-at-10.09.04-2-2.jpeg</Item>
+      </Media>
+      <Details>
+        <UsageType>Residential</UsageType>
+        <PropertyType>Residential / Apartment</PropertyType>
+        <Description><![CDATA[APARTAMENTO TÉRREO À VENDA – ILHA DE VITÓRIA | COLINA DE LARANJEIRAS – SERRA/ES Excelente oportunidade para você que busca conforto, praticidade e lazer completo para toda a família! Apartamento térreo, sol da manhã, muito bem ventilado e com ótima distribuição dos ambientes. Características do imóvel: &#8211; 3 quartos; &#8211; 1 banheiro; &#8211; Cozinha com espaço adicional, possibilitando a criação de uma lavanderia separada; &#8211; Piso laminado; &#8211; Rebaixamento em gesso; &#8211; Apartamento térreo; &#8211; Sol da manhã; &#8211; Ambiente bem ventilado. Condomínio com lazer completo: &#8211; Piscina; &#8211; Churrasqueira; &#8211; Salões de festas; &#8211; Brinquedoteca; &#8211; Sala de jogos; &#8211; Sauna; &#8211; Portaria 24 horas. Um condomínio pensado para proporcionar conforto, segurança e diversão para toda a família! RM. Venha conhecer e se encantar com essa oportunidade!]]></Description>
+        <ListPrice currency="BRL">450000</ListPrice>
+        <LivingArea unit="square metres">65</LivingArea>
+        <Bedrooms>3</Bedrooms>
+        <Bathrooms>1</Bathrooms>
+      </Details>
+      <Location displayAddress="Neighborhood">
+        <Country abbreviation="BR">Brasil</Country>
+        <State abbreviation="ES"><![CDATA[Espirito Santo]]></State>
+        <City><![CDATA[Serra]]></City>
+        <Neighborhood><![CDATA[Colina de Laranjeiras]]></Neighborhood>
+        <PostalCode>29160-000</PostalCode>
+      </Location>
+      <ContactInfo>
+        <Name>Casa Imobiliaria ES</Name>
+        <Email>contato@casaimobiliariaes.com.br</Email>
+        <Website>https://casaimobiliariaes.com.br</Website>
+        <Telephone>(27) 3070-4717</Telephone>
+      </ContactInfo>
+    </Listing>
     <Listing>
       <ListingID>LE-32365</ListingID>
       <Title><![CDATA[Excelente apartamento 3 quartos com suíte, condomínio Happy Days - LE]]></Title>
@@ -2416,83 +2640,6 @@
       </ContactInfo>
     </Listing>
     <Listing>
-      <ListingID>LE-30596</ListingID>
-      <Title><![CDATA[Casa Apartamento 2 Quartos – Nova Carapina 2 - LE]]></Title>
-      <TransactionType>For Sale</TransactionType>
-      <PublicationType>STANDARD</PublicationType>
-      <DetailViewUrl>https://casaimobiliariaes.com.br/ad/casa-apartamento-2-quartos-nova-carapina-2-2/</DetailViewUrl>
-      <Media>
-        <Item medium="image" caption="img1" primary="true">https://casaimobiliariaes.com.br/wp-content/uploads/2026/11/imgi_16_apartamento-com-2-quartos-a-venda-56m-no-nova-carapina-serra.webp</Item>
-        <Item medium="image" caption="img2">https://casaimobiliariaes.com.br/wp-content/uploads/2026/11/imgi_17_apartamento-com-2-quartos-a-venda-56m-no-nova-carapina-serra.webp</Item>
-        <Item medium="image" caption="img3">https://casaimobiliariaes.com.br/wp-content/uploads/2026/11/imgi_18_apartamento-com-2-quartos-a-venda-56m-no-nova-carapina-serra.webp</Item>
-        <Item medium="image" caption="img4">https://casaimobiliariaes.com.br/wp-content/uploads/2026/11/imgi_19_apartamento-com-2-quartos-a-venda-56m-no-nova-carapina-serra.webp</Item>
-        <Item medium="image" caption="img5">https://casaimobiliariaes.com.br/wp-content/uploads/2026/11/imgi_20_apartamento-com-2-quartos-a-venda-56m-no-nova-carapina-serra.webp</Item>
-        <Item medium="image" caption="img6">https://casaimobiliariaes.com.br/wp-content/uploads/2026/11/imgi_101_apartamento-com-2-quartos-a-venda-56m-no-nova-carapina-serra.webp</Item>
-        <Item medium="image" caption="img7">https://casaimobiliariaes.com.br/wp-content/uploads/2026/11/imgi_106_apartamento-com-2-quartos-a-venda-56m-no-nova-carapina-serra.webp</Item>
-      </Media>
-      <Details>
-        <UsageType>Residential</UsageType>
-        <PropertyType>Residential / Apartment</PropertyType>
-        <Description><![CDATA[Casa / Apartamento no 2º Pavimento – 2 Quartos em Nova Carapina II Excelente oportunidade para moradia! Imóvel bem dividido, claro e muito arejado, localizado no segundo pavimento no bairro Nova Carapina II. Características do imóvel: 2 Quartos amplos e bem ventilados; Sala aconchegante com ótimo espaço; Cozinha funcional e prática; Área de serviço independente; Banheiro social ; Localizado no 2º andar (proporciona mais privacidade, segurança e excelente ventilação). Localização: Situado em rua tranquila de Nova Carapina II, com fácil acesso a ponto de ônibus, escolas, supermercados, padarias e ao comércio da região. JH/MG]]></Description>
-        <ListPrice currency="BRL">1100</ListPrice>
-        <LivingArea unit="square metres">56</LivingArea>
-        <Bedrooms>2</Bedrooms>
-        <Bathrooms>1</Bathrooms>
-      </Details>
-      <Location displayAddress="Neighborhood">
-        <Country abbreviation="BR">Brasil</Country>
-        <State abbreviation="ES"><![CDATA[Espirito Santo]]></State>
-        <City><![CDATA[Serra]]></City>
-        <Neighborhood><![CDATA[Nova Carapina II]]></Neighborhood>
-        <PostalCode>29160-000</PostalCode>
-      </Location>
-      <ContactInfo>
-        <Name>Casa Imobiliaria ES</Name>
-        <Email>contato@casaimobiliariaes.com.br</Email>
-        <Website>https://casaimobiliariaes.com.br</Website>
-        <Telephone>(27) 3070-4717</Telephone>
-      </ContactInfo>
-    </Listing>
-    <Listing>
-      <ListingID>LE-30607</ListingID>
-      <Title><![CDATA[Casa Apartamento 2 Quartos – Nova Carapina 2 - LE]]></Title>
-      <TransactionType>For Sale</TransactionType>
-      <PublicationType>STANDARD</PublicationType>
-      <DetailViewUrl>https://casaimobiliariaes.com.br/ad/casa-apartamento-2-quartos-nova-carapina-2/</DetailViewUrl>
-      <Media>
-        <Item medium="image" caption="img1" primary="true">https://casaimobiliariaes.com.br/wp-content/uploads/2026/11/imgi_16_casa-com-2-quartos-a-venda-49m-no-nova-carapina-serra.webp</Item>
-        <Item medium="image" caption="img2">https://casaimobiliariaes.com.br/wp-content/uploads/2026/11/imgi_17_casa-com-2-quartos-a-venda-49m-no-nova-carapina-serra.webp</Item>
-        <Item medium="image" caption="img3">https://casaimobiliariaes.com.br/wp-content/uploads/2026/11/imgi_18_casa-com-2-quartos-a-venda-49m-no-nova-carapina-serra.webp</Item>
-        <Item medium="image" caption="img4">https://casaimobiliariaes.com.br/wp-content/uploads/2026/11/imgi_19_casa-com-2-quartos-a-venda-49m-no-nova-carapina-serra.webp</Item>
-        <Item medium="image" caption="img5">https://casaimobiliariaes.com.br/wp-content/uploads/2026/11/imgi_20_casa-com-2-quartos-a-venda-49m-no-nova-carapina-serra.webp</Item>
-        <Item medium="image" caption="img6">https://casaimobiliariaes.com.br/wp-content/uploads/2026/11/imgi_21_casa-com-2-quartos-a-venda-49m-no-nova-carapina-serra.webp</Item>
-        <Item medium="image" caption="img7">https://casaimobiliariaes.com.br/wp-content/uploads/2026/11/imgi_106_casa-com-2-quartos-a-venda-49m-no-nova-carapina-serra.webp</Item>
-        <Item medium="image" caption="img8">https://casaimobiliariaes.com.br/wp-content/uploads/2026/11/imgi_112_casa-com-2-quartos-a-venda-49m-no-nova-carapina-serra.webp</Item>
-      </Media>
-      <Details>
-        <UsageType>Residential</UsageType>
-        <PropertyType>Residential / Apartment</PropertyType>
-        <Description><![CDATA[ALUGA-SE– CASA APARTAMENTO (2º PAVIMENTO) EM NOVA CARAPINA II (SERRA) Ótima oportunidade para morar! Imóvel no segundo andar , super ventilado e com excelente privacidade. 2 quartos, sala, cozinha, banheiro e área de serviço ; Ambiente familiar, seguro e tranquilo; Próximo a ponto de ônibus, escola e comércio local; JH/MG]]></Description>
-        <ListPrice currency="BRL">1000</ListPrice>
-        <LivingArea unit="square metres">49</LivingArea>
-        <Bedrooms>2</Bedrooms>
-        <Bathrooms>1</Bathrooms>
-      </Details>
-      <Location displayAddress="Neighborhood">
-        <Country abbreviation="BR">Brasil</Country>
-        <State abbreviation="ES"><![CDATA[Espirito Santo]]></State>
-        <City><![CDATA[Serra]]></City>
-        <Neighborhood><![CDATA[Nova Carapina II]]></Neighborhood>
-        <PostalCode>29160-000</PostalCode>
-      </Location>
-      <ContactInfo>
-        <Name>Casa Imobiliaria ES</Name>
-        <Email>contato@casaimobiliariaes.com.br</Email>
-        <Website>https://casaimobiliariaes.com.br</Website>
-        <Telephone>(27) 3070-4717</Telephone>
-      </ContactInfo>
-    </Listing>
-    <Listing>
       <ListingID>LE-30447</ListingID>
       <Title><![CDATA[Oportunidade de Apto 2 Quartos em Morada de Laranjeiras - LE]]></Title>
       <TransactionType>For Sale</TransactionType>
@@ -4131,79 +4278,6 @@
       </ContactInfo>
     </Listing>
     <Listing>
-      <ListingID>LE-29523</ListingID>
-      <Title><![CDATA[Casa Apartamento 2 Quartos – Nova Carapina 2 - LE]]></Title>
-      <TransactionType>For Sale</TransactionType>
-      <PublicationType>STANDARD</PublicationType>
-      <DetailViewUrl>https://casaimobiliariaes.com.br/ad/oportunidade-casa-apartamento-2-quartos-nova-carapina-2/</DetailViewUrl>
-      <Media>
-        <Item medium="image" caption="img1" primary="true">https://casaimobiliariaes.com.br/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-11-at-10.20.25.jpeg</Item>
-        <Item medium="image" caption="img2">https://casaimobiliariaes.com.br/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-11-at-10.20.26.jpeg</Item>
-        <Item medium="image" caption="img3">https://casaimobiliariaes.com.br/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-11-at-10.20.26-2.jpeg</Item>
-        <Item medium="image" caption="img4">https://casaimobiliariaes.com.br/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-11-at-10.20.26-1.jpeg</Item>
-        <Item medium="image" caption="img5">https://casaimobiliariaes.com.br/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-11-at-10.20.26-3.jpeg</Item>
-      </Media>
-      <Details>
-        <UsageType>Residential</UsageType>
-        <PropertyType>Residential / Apartment</PropertyType>
-        <Description><![CDATA[Casa / Apartamento no 2º Pavimento – 2 Quartos em Nova Carapina II Excelente oportunidade para sair do aluguel! Imóvel bem dividido, claro e muito arejado, localizado no segundo pavimento no bairro Nova Carapina II. Características do imóvel: 2 Quartos amplos e bem ventilados; Sala aconchegante com ótimo espaço; Cozinha funcional e prática; Área de serviço independente; Banheiro social ; Localizado no 2º andar (proporciona mais privacidade, segurança e excelente ventilação). Localização: Situado em rua tranquila de Nova Carapina II, com fácil acesso a ponto de ônibus, escolas, supermercados, padarias e ao comércio da região. Valor: R$ 220.000,00 (À vista / Estudo proposta) &#8211; ACEITA CARRO COMO PARTE DE PAGAMENTO. Documentação: Contrato de compra e venda (não possui escritura, portanto não aceita financiamento bancário ). JH/MG]]></Description>
-        <ListPrice currency="BRL">189000</ListPrice>
-        <LivingArea unit="square metres">56</LivingArea>
-        <Bedrooms>2</Bedrooms>
-        <Bathrooms>1</Bathrooms>
-      </Details>
-      <Location displayAddress="Neighborhood">
-        <Country abbreviation="BR">Brasil</Country>
-        <State abbreviation="ES"><![CDATA[Espirito Santo]]></State>
-        <City><![CDATA[Serra]]></City>
-        <Neighborhood><![CDATA[Nova Carapina II]]></Neighborhood>
-        <PostalCode>29160-000</PostalCode>
-      </Location>
-      <ContactInfo>
-        <Name>Casa Imobiliaria ES</Name>
-        <Email>contato@casaimobiliariaes.com.br</Email>
-        <Website>https://casaimobiliariaes.com.br</Website>
-        <Telephone>(27) 3070-4717</Telephone>
-      </ContactInfo>
-    </Listing>
-    <Listing>
-      <ListingID>LE-29532</ListingID>
-      <Title><![CDATA[Vendo Casa/Apto 2 Quartos no 2º Andar – Nova Carapina II, Serra - LE]]></Title>
-      <TransactionType>For Sale</TransactionType>
-      <PublicationType>STANDARD</PublicationType>
-      <DetailViewUrl>https://casaimobiliariaes.com.br/ad/vendo-casa-apto-2-quartos-no-2o-andar-nova-carapina-ii-serra/</DetailViewUrl>
-      <Media>
-        <Item medium="image" caption="img1" primary="true">https://casaimobiliariaes.com.br/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-11-at-11.50.21-2.jpeg</Item>
-        <Item medium="image" caption="img2">https://casaimobiliariaes.com.br/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-11-at-11.50.24.jpeg</Item>
-        <Item medium="image" caption="img3">https://casaimobiliariaes.com.br/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-11-at-11.50.22-1.jpeg</Item>
-        <Item medium="image" caption="img4">https://casaimobiliariaes.com.br/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-11-at-11.50.22.jpeg</Item>
-        <Item medium="image" caption="img5">https://casaimobiliariaes.com.br/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-11-at-11.50.21-1.jpeg</Item>
-        <Item medium="image" caption="img6">https://casaimobiliariaes.com.br/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-11-at-11.50.21.jpeg</Item>
-      </Media>
-      <Details>
-        <UsageType>Residential</UsageType>
-        <PropertyType>Residential / Home</PropertyType>
-        <Description><![CDATA[VENDE-SE – CASA APARTAMENTO (2º PAVIMENTO) EM NOVA CARAPINA II (SERRA) Ótima oportunidade para morar ou investir! Imóvel no segundo andar , super ventilado e com excelente privacidade. 2 quartos, sala, cozinha, banheiro e área de serviço ; Ambiente familiar, seguro e tranquilo; Próximo a ponto de ônibus, escola e comércio local; Documentação: Contrato de compra e venda (venda à vista / não financia). Valor: 200.000,00 JH/MG]]></Description>
-        <ListPrice currency="BRL">180000</ListPrice>
-        <LivingArea unit="square metres">49</LivingArea>
-        <Bedrooms>2</Bedrooms>
-        <Bathrooms>1</Bathrooms>
-      </Details>
-      <Location displayAddress="Neighborhood">
-        <Country abbreviation="BR">Brasil</Country>
-        <State abbreviation="ES"><![CDATA[Espirito Santo]]></State>
-        <City><![CDATA[Serra]]></City>
-        <Neighborhood><![CDATA[Nova Carapina II]]></Neighborhood>
-        <PostalCode>29160-000</PostalCode>
-      </Location>
-      <ContactInfo>
-        <Name>Casa Imobiliaria ES</Name>
-        <Email>contato@casaimobiliariaes.com.br</Email>
-        <Website>https://casaimobiliariaes.com.br</Website>
-        <Telephone>(27) 3070-4717</Telephone>
-      </ContactInfo>
-    </Listing>
-    <Listing>
       <ListingID>LE-29356</ListingID>
       <Title><![CDATA[APARTAMENTO À VENDA – CONDOMÍNIO VIVA LAGUNA - LE]]></Title>
       <TransactionType>For Sale</TransactionType>
@@ -4885,46 +4959,6 @@
         <State abbreviation="ES"><![CDATA[Espirito Santo]]></State>
         <City><![CDATA[Serra]]></City>
         <Neighborhood><![CDATA[Morada de Laranjeiras]]></Neighborhood>
-        <PostalCode>29160-000</PostalCode>
-      </Location>
-      <ContactInfo>
-        <Name>Casa Imobiliaria ES</Name>
-        <Email>contato@casaimobiliariaes.com.br</Email>
-        <Website>https://casaimobiliariaes.com.br</Website>
-        <Telephone>(27) 3070-4717</Telephone>
-      </ContactInfo>
-    </Listing>
-    <Listing>
-      <ListingID>LE-28897</ListingID>
-      <Title><![CDATA[Apartamento 2 quartos &#8211; Mobiliado no Condomínio Maria da Penha - LE]]></Title>
-      <TransactionType>For Sale</TransactionType>
-      <PublicationType>STANDARD</PublicationType>
-      <DetailViewUrl>https://casaimobiliariaes.com.br/ad/apartamento-2-quartos-mobiliado-no-condominio-maria-da-penha/</DetailViewUrl>
-      <Media>
-        <Item medium="image" caption="img1" primary="true">https://casaimobiliariaes.com.br/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-05-at-09.36.24.jpeg</Item>
-        <Item medium="image" caption="img2">https://casaimobiliariaes.com.br/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-05-at-09.36.26.jpeg</Item>
-        <Item medium="image" caption="img3">https://casaimobiliariaes.com.br/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-05-at-09.36.25-4.jpeg</Item>
-        <Item medium="image" caption="img4">https://casaimobiliariaes.com.br/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-05-at-09.36.25-3.jpeg</Item>
-        <Item medium="image" caption="img5">https://casaimobiliariaes.com.br/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-05-at-09.36.25-2.jpeg</Item>
-        <Item medium="image" caption="img6">https://casaimobiliariaes.com.br/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-05-at-09.36.25-1.jpeg</Item>
-        <Item medium="image" caption="img7">https://casaimobiliariaes.com.br/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-05-at-09.36.25.jpeg</Item>
-        <Item medium="image" caption="img8">https://casaimobiliariaes.com.br/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-05-at-09.36.24-1.jpeg</Item>
-      </Media>
-      <Details>
-        <UsageType>Residential</UsageType>
-        <PropertyType>Residential / Apartment</PropertyType>
-        <Description><![CDATA[Oportunidade única em São Judas Tadeu, Serra &#8211; ES! Conheça este excelente apartamento no 3º andar do Condomínio Residencial Professora Maria da Penha . Com posição privilegiada voltada para o sol da manhã , o imóvel destaca-se pelo seu aproveitamento inteligente de espaço, contando com armários modulados sob medida em todos os seus cómodos , unindo sofisticação, organização e praticidade. Detalhes do Imóvel: 2 Quartos: Com armários modulados planejados para otimizar o espaço e a organização. Sala: Ambiente aconchegante com painel e mesa com 4 cadeiras. Cozinha: Totalmente equipada com armários modulados aéreos , geladeira, fogão. Banheiro: Com armário embutido JH cep 29177-001]]></Description>
-        <ListPrice currency="BRL">210000</ListPrice>
-        <LivingArea unit="square metres">49</LivingArea>
-        <Bedrooms>2</Bedrooms>
-        <Bathrooms>1</Bathrooms>
-        <Garage type="Parking Space">1</Garage>
-      </Details>
-      <Location displayAddress="Neighborhood">
-        <Country abbreviation="BR">Brasil</Country>
-        <State abbreviation="ES"><![CDATA[Espirito Santo]]></State>
-        <City><![CDATA[Serra]]></City>
-        <Neighborhood><![CDATA[São Judas Tadeu]]></Neighborhood>
         <PostalCode>29160-000</PostalCode>
       </Location>
       <ContactInfo>
@@ -9030,100 +9064,6 @@
       </ContactInfo>
     </Listing>
     <Listing>
-      <ListingID>LE-24418</ListingID>
-      <Title><![CDATA[PORTEIRA FECHADA Cond Top life – Suíte-2 vagas livres-Sol da manhã! - LE]]></Title>
-      <TransactionType>For Sale</TransactionType>
-      <PublicationType>STANDARD</PublicationType>
-      <DetailViewUrl>https://casaimobiliariaes.com.br/ad/porteira-fechada-cond-top-life-suite-2-vagas-livres-sol-da-manha/</DetailViewUrl>
-      <Media>
-        <Item medium="image" caption="img1" primary="true">https://casaimobiliariaes.com.br/wp-content/uploads/2026/09/WhatsApp-Image-2026-09-22-at-12.47.16-1.jpeg</Item>
-        <Item medium="image" caption="img2">https://casaimobiliariaes.com.br/wp-content/uploads/2026/09/WhatsApp-Image-2026-09-22-at-12.47.11.jpeg</Item>
-        <Item medium="image" caption="img3">https://casaimobiliariaes.com.br/wp-content/uploads/2026/09/WhatsApp-Image-2026-09-22-at-12.47.15.jpeg</Item>
-        <Item medium="image" caption="img4">https://casaimobiliariaes.com.br/wp-content/uploads/2026/09/WhatsApp-Image-2026-09-22-at-12.47.16.jpeg</Item>
-        <Item medium="image" caption="img5">https://casaimobiliariaes.com.br/wp-content/uploads/2026/09/WhatsApp-Image-2026-09-22-at-12.47.18.jpeg</Item>
-        <Item medium="image" caption="img6">https://casaimobiliariaes.com.br/wp-content/uploads/2026/09/WhatsApp-Image-2026-09-22-at-12.47.11-2.jpeg</Item>
-        <Item medium="image" caption="img7">https://casaimobiliariaes.com.br/wp-content/uploads/2026/09/WhatsApp-Image-2026-09-22-at-12.47.12.jpeg</Item>
-        <Item medium="image" caption="img8">https://casaimobiliariaes.com.br/wp-content/uploads/2026/09/WhatsApp-Image-2026-09-22-at-12.47.13-2.jpeg</Item>
-        <Item medium="image" caption="img9">https://casaimobiliariaes.com.br/wp-content/uploads/2026/09/WhatsApp-Image-2026-09-22-at-12.47.12-1.jpeg</Item>
-        <Item medium="image" caption="img10">https://casaimobiliariaes.com.br/wp-content/uploads/2026/09/WhatsApp-Image-2026-09-22-at-12.47.14.jpeg</Item>
-        <Item medium="image" caption="img11">https://casaimobiliariaes.com.br/wp-content/uploads/2026/09/WhatsApp-Image-2026-09-22-at-12.47.14-1.jpeg</Item>
-        <Item medium="image" caption="img12">https://casaimobiliariaes.com.br/wp-content/uploads/2026/09/WhatsApp-Image-2026-09-22-at-12.47.13-1.jpeg</Item>
-        <Item medium="image" caption="img13">https://casaimobiliariaes.com.br/wp-content/uploads/2026/09/WhatsApp-Image-2026-09-22-at-12.47.09-1.jpeg</Item>
-        <Item medium="image" caption="img14">https://casaimobiliariaes.com.br/wp-content/uploads/2026/09/WhatsApp-Image-2026-09-22-at-12.47.09-2.jpeg</Item>
-        <Item medium="image" caption="img15">https://casaimobiliariaes.com.br/wp-content/uploads/2026/09/WhatsApp-Image-2026-09-22-at-12.47.09.jpeg</Item>
-        <Item medium="image" caption="img16">https://casaimobiliariaes.com.br/wp-content/uploads/2026/09/WhatsApp-Image-2026-09-22-at-12.47.10-1.jpeg</Item>
-        <Item medium="image" caption="img17">https://casaimobiliariaes.com.br/wp-content/uploads/2026/09/WhatsApp-Image-2026-09-22-at-13.18.15.jpeg</Item>
-      </Media>
-      <Details>
-        <UsageType>Residential</UsageType>
-        <PropertyType>Residential / Apartment</PropertyType>
-        <Description><![CDATA[OPORTUNIDADE à venda apartamento PORTEIRA FECHADA no Top Life Mallorca &#8211; São Diogo II Imóvel REFORMADO, TUDO NOVO! pronto para morar, sendo sol da manhã, ambientes claros e bem divididos! &#8211; 2 quartos sendo 01 suíte; &#8211; 2 vagas livres; &#8211; fica tudo que está na foto ! &#8211; 5º andar de escada. &#8211; Valor do Condomínio : R$ 350,00 incluso água e gás. &#8211; condomínio com estrutura de lazer completo incluindo piscina, churrasqueira, mercadinho, quadra, playground e segurança 24hs. RM]]></Description>
-        <ListPrice currency="BRL">295000</ListPrice>
-        <LivingArea unit="square metres">51</LivingArea>
-        <Bedrooms>2</Bedrooms>
-        <Bathrooms>1</Bathrooms>
-      </Details>
-      <Location displayAddress="Neighborhood">
-        <Country abbreviation="BR">Brasil</Country>
-        <State abbreviation="ES"><![CDATA[Espirito Santo]]></State>
-        <City><![CDATA[Serra]]></City>
-        <Neighborhood><![CDATA[São Diogo II]]></Neighborhood>
-        <PostalCode>29160-000</PostalCode>
-      </Location>
-      <ContactInfo>
-        <Name>Casa Imobiliaria ES</Name>
-        <Email>contato@casaimobiliariaes.com.br</Email>
-        <Website>https://casaimobiliariaes.com.br</Website>
-        <Telephone>(27) 3070-4717</Telephone>
-      </ContactInfo>
-    </Listing>
-    <Listing>
-      <ListingID>LE-24331</ListingID>
-      <Title><![CDATA[Apartamento no Via Sol para locação Mobiliado! - LE]]></Title>
-      <TransactionType>For Sale</TransactionType>
-      <PublicationType>STANDARD</PublicationType>
-      <DetailViewUrl>https://casaimobiliariaes.com.br/ad/apartamento-terreo-no-via-sol-para-locacao-mobiliado/</DetailViewUrl>
-      <Media>
-        <Item medium="image" caption="img1" primary="true">https://casaimobiliariaes.com.br/wp-content/uploads/2026/11/foto_09.jpg</Item>
-        <Item medium="image" caption="img2">https://casaimobiliariaes.com.br/wp-content/uploads/2026/11/foto_05.jpg</Item>
-        <Item medium="image" caption="img3">https://casaimobiliariaes.com.br/wp-content/uploads/2026/11/foto_06.jpg</Item>
-        <Item medium="image" caption="img4">https://casaimobiliariaes.com.br/wp-content/uploads/2026/11/foto_01.jpg</Item>
-        <Item medium="image" caption="img5">https://casaimobiliariaes.com.br/wp-content/uploads/2026/11/foto_02.jpg</Item>
-        <Item medium="image" caption="img6">https://casaimobiliariaes.com.br/wp-content/uploads/2026/11/foto_03.jpg</Item>
-        <Item medium="image" caption="img7">https://casaimobiliariaes.com.br/wp-content/uploads/2026/11/foto_07.jpg</Item>
-        <Item medium="image" caption="img8">https://casaimobiliariaes.com.br/wp-content/uploads/2026/11/foto_08.jpg</Item>
-        <Item medium="image" caption="img9">https://casaimobiliariaes.com.br/wp-content/uploads/2026/11/foto_10.jpg</Item>
-        <Item medium="image" caption="img10">https://casaimobiliariaes.com.br/wp-content/uploads/2026/11/foto_11.jpg</Item>
-        <Item medium="image" caption="img11">https://casaimobiliariaes.com.br/wp-content/uploads/2026/11/foto_12.jpg</Item>
-        <Item medium="image" caption="img12">https://casaimobiliariaes.com.br/wp-content/uploads/2026/11/foto_13.jpg</Item>
-        <Item medium="image" caption="img13">https://casaimobiliariaes.com.br/wp-content/uploads/2026/11/foto_14.jpg</Item>
-        <Item medium="image" caption="img14">https://casaimobiliariaes.com.br/wp-content/uploads/2026/11/foto_15.jpg</Item>
-      </Media>
-      <Details>
-        <UsageType>Residential</UsageType>
-        <PropertyType>Residential / Apartment</PropertyType>
-        <Description><![CDATA[Localizado em um dos melhores bairros da Serra, em Morada de Laranjeiras, Apartamento no Condomínio Via Sol mobiliado! | Sol da manhã | Área edificada: 45 m² Excelente apartamento, pronto para morar, composto por: • 2 quartos; • Sala; • Varanda privativa; • Cozinha; • Banheiro social; • Lazer completo. Aluguel: R$ 2.100,00 (condomínio incluso) IPTU: R$ 250,00 (Média) Disposto a negociações. Garantias aceitas para locação pela imobiliária: caução no valor equivalente a 3 (três) meses de aluguel ou seguro fiança . Excelente localização, próximo a: • Farmácias; • Supermercados; • Escolas; • Fácil acesso aos principais serviços e comércios da região. Agende sua visita e venha conhecer seu novo lar! Casaimobies]]></Description>
-        <ListPrice currency="BRL">2100</ListPrice>
-        <LivingArea unit="square metres">45</LivingArea>
-        <Bedrooms>2</Bedrooms>
-        <Bathrooms>1</Bathrooms>
-        <Garage type="Parking Space">1</Garage>
-      </Details>
-      <Location displayAddress="Neighborhood">
-        <Country abbreviation="BR">Brasil</Country>
-        <State abbreviation="ES"><![CDATA[Espirito Santo]]></State>
-        <City><![CDATA[Serra]]></City>
-        <Neighborhood><![CDATA[Morada de Laranjeiras]]></Neighborhood>
-        <PostalCode>29160-000</PostalCode>
-      </Location>
-      <ContactInfo>
-        <Name>Casa Imobiliaria ES</Name>
-        <Email>contato@casaimobiliariaes.com.br</Email>
-        <Website>https://casaimobiliariaes.com.br</Website>
-        <Telephone>(27) 3070-4717</Telephone>
-      </ContactInfo>
-    </Listing>
-    <Listing>
       <ListingID>LE-24185</ListingID>
       <Title><![CDATA[Casa Duplex na Planta – Em Reserva da Morada - LE]]></Title>
       <TransactionType>For Sale</TransactionType>
@@ -10999,7 +10939,7 @@
         <UsageType>Residential</UsageType>
         <PropertyType>Residential / Village House</PropertyType>
         <Description><![CDATA[Excelente casa linear 2 quartos, com sala de estar e jantar integradas, cozinha americana, area de serviço externa e 2 vagas de garagem. O imóvel possui 50,05 m² de área construída em terreno de 100 m², com acabamento de rebaixamento de gesso, porcelanato, bancadas em granito, laje e telha colonial. Localização estratégica ao lado de Porto Canoa, com fácil acesso a todo comércio da região Valor da aquisição: R$ 390.000,00 Agende já sua visita! JL/FR]]></Description>
-        <ListPrice currency="BRL">390000</ListPrice>
+        <ListPrice currency="BRL">410000</ListPrice>
         <LivingArea unit="square metres">100</LivingArea>
         <Bedrooms>2</Bedrooms>
         <Bathrooms>1</Bathrooms>
@@ -12036,44 +11976,6 @@
         <State abbreviation="ES"><![CDATA[Espirito Santo]]></State>
         <City><![CDATA[Serra]]></City>
         <Neighborhood><![CDATA[Jardim Atlântico]]></Neighborhood>
-        <PostalCode>29160-000</PostalCode>
-      </Location>
-      <ContactInfo>
-        <Name>Casa Imobiliaria ES</Name>
-        <Email>contato@casaimobiliariaes.com.br</Email>
-        <Website>https://casaimobiliariaes.com.br</Website>
-        <Telephone>(27) 3070-4717</Telephone>
-      </ContactInfo>
-    </Listing>
-    <Listing>
-      <ListingID>LE-20037</ListingID>
-      <Title><![CDATA[Casa com 2 Quartos e quintal em Serra Dourada 3 - LE]]></Title>
-      <TransactionType>For Sale</TransactionType>
-      <PublicationType>STANDARD</PublicationType>
-      <DetailViewUrl>https://casaimobiliariaes.com.br/ad/casa-com-2-quartos-e-quintal-em-serra-dourada-3/</DetailViewUrl>
-      <Media>
-        <Item medium="image" caption="img1" primary="true">https://casaimobiliariaes.com.br/wp-content/uploads/2026/07/1-3.jpeg</Item>
-        <Item medium="image" caption="img2">https://casaimobiliariaes.com.br/wp-content/uploads/2026/07/6-6.jpeg</Item>
-        <Item medium="image" caption="img3">https://casaimobiliariaes.com.br/wp-content/uploads/2026/07/2-5.jpeg</Item>
-        <Item medium="image" caption="img4">https://casaimobiliariaes.com.br/wp-content/uploads/2026/07/3-5.jpeg</Item>
-        <Item medium="image" caption="img5">https://casaimobiliariaes.com.br/wp-content/uploads/2026/07/4-5.jpeg</Item>
-        <Item medium="image" caption="img6">https://casaimobiliariaes.com.br/wp-content/uploads/2026/07/5-5.jpeg</Item>
-      </Media>
-      <Details>
-        <UsageType>Residential</UsageType>
-        <PropertyType>Residential / Home</PropertyType>
-        <Description><![CDATA[Casa com 2 Quartos com suite em Serra Dourada 3 Casa Completa , conforto, espaço e lazer para toda família. 2 quartos , Hall de Entrada Sala Muito Espaçosa Cozinha 2 Cômodos que podem ser usados como escritório ou quarto Varanda Quinta Área Gourmet Churrasqueira Terraço com Banheiro Localização maravilhosa, perto de Academia, Pracinha, Supermercado, feira, Pizzaria entre outros comércios. Agende agora mesmo a sua vista, JH]]></Description>
-        <ListPrice currency="BRL">450000</ListPrice>
-        <LivingArea unit="square metres">246</LivingArea>
-        <Bedrooms>2</Bedrooms>
-        <Bathrooms>2</Bathrooms>
-        <Garage type="Parking Space">4</Garage>
-      </Details>
-      <Location displayAddress="Neighborhood">
-        <Country abbreviation="BR">Brasil</Country>
-        <State abbreviation="ES"><![CDATA[Espirito Santo]]></State>
-        <City><![CDATA[Serra]]></City>
-        <Neighborhood><![CDATA[Serra Dourada III]]></Neighborhood>
         <PostalCode>29160-000</PostalCode>
       </Location>
       <ContactInfo>
