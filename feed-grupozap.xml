@@ -6,7 +6,7 @@
     <Provider>Casa Imobiliaria ES</Provider>
     <Email>contato@casaimobiliariaes.com.br</Email>
     <ContactName>Casa Imobiliaria ES</ContactName>
-    <PublishDate>2026-12-28T15:40:46</PublishDate>
+    <PublishDate>2026-12-29T14:37:07</PublishDate>
     <Telephone>(27) 3070-4717</Telephone>
   </Header>
   <Listings>
@@ -4872,51 +4872,6 @@
       </ContactInfo>
     </Listing>
     <Listing>
-      <ListingID>LE-29085</ListingID>
-      <Title><![CDATA[Lindo Apartamento 2 quartos no Cond. Solar de Jacaraipe ES - LE]]></Title>
-      <TransactionType>For Sale</TransactionType>
-      <PublicationType>STANDARD</PublicationType>
-      <DetailViewUrl>https://casaimobiliariaes.com.br/ad/lindo-apartamento-2-quartos-no-cond-solar-de-jacaraipe-es/</DetailViewUrl>
-      <Media>
-        <Item medium="image" caption="img1" primary="true">https://casaimobiliariaes.com.br/wp-content/uploads/2026/11/2.jpeg</Item>
-        <Item medium="image" caption="img2">https://casaimobiliariaes.com.br/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-05-at-19.41.14.jpeg</Item>
-        <Item medium="image" caption="img3">https://casaimobiliariaes.com.br/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-05-at-19.40.3.jpeg</Item>
-        <Item medium="image" caption="img4">https://casaimobiliariaes.com.br/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-05-at-19.40.32.jpeg</Item>
-        <Item medium="image" caption="img5">https://casaimobiliariaes.com.br/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-05-at-.jpeg</Item>
-        <Item medium="image" caption="img6">https://casaimobiliariaes.com.br/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-05-at-19.40.321.jpeg</Item>
-        <Item medium="image" caption="img7">https://casaimobiliariaes.com.br/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-05-at-19.52.27.jpeg</Item>
-        <Item medium="image" caption="img8">https://casaimobiliariaes.com.br/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-05-at-19.40.322.jpeg</Item>
-        <Item medium="image" caption="img9">https://casaimobiliariaes.com.br/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-05-at-19.41.13.jpeg</Item>
-        <Item medium="image" caption="img10">https://casaimobiliariaes.com.br/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-05-at-13.jpeg</Item>
-        <Item medium="image" caption="img11">https://casaimobiliariaes.com.br/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-05-at-14.jpeg</Item>
-        <Item medium="image" caption="img12">https://casaimobiliariaes.com.br/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-05-at-19.39.47.jpeg</Item>
-        <Item medium="image" caption="img13">https://casaimobiliariaes.com.br/wp-content/uploads/2026/11/1.jpeg</Item>
-      </Media>
-      <Details>
-        <UsageType>Residential</UsageType>
-        <PropertyType>Residential / Apartment</PropertyType>
-        <Description><![CDATA[Mudar para perto da praia com conforto e segurança ficou fácil! Se você busca uma rotina prática, cercada de conveniências e a pouquíssimos passos do mar, esse apartamento de dois quartos no Condomínio Solar de Jacaraípe é o seu próximo destino. O imóvel oferece 2 quartos,uma sala espaçosa e muito aconchegante, Cozinha Planejada com móveis sob medida, trazendo organização e modernidade, Conta com banheiro social e também com um lavabo independente. E 1 vaga de estacionamento. A estrutura do condomínio: Portaria 24 horas, salão de festas para suas comemorações, churrasqueira, playground e quadra poliesportiva. Localização privilegiada: O condomínio fica a apenas a algumas quadras da praia .e comércios ao redor, como padaria, distribuidora e escola bem proximo. Aceita financiamento! Agende uma visita! DS]]></Description>
-        <ListPrice currency="BRL">240000</ListPrice>
-        <LivingArea unit="square metres">45</LivingArea>
-        <Bedrooms>2</Bedrooms>
-        <Bathrooms>1</Bathrooms>
-        <Garage type="Parking Space">1</Garage>
-      </Details>
-      <Location displayAddress="Neighborhood">
-        <Country abbreviation="BR">Brasil</Country>
-        <State abbreviation="ES"><![CDATA[Espirito Santo]]></State>
-        <City><![CDATA[Serra]]></City>
-        <Neighborhood><![CDATA[Jardim Atlântico]]></Neighborhood>
-        <PostalCode>29160-000</PostalCode>
-      </Location>
-      <ContactInfo>
-        <Name>Casa Imobiliaria ES</Name>
-        <Email>contato@casaimobiliariaes.com.br</Email>
-        <Website>https://casaimobiliariaes.com.br</Website>
-        <Telephone>(27) 3070-4717</Telephone>
-      </ContactInfo>
-    </Listing>
-    <Listing>
       <ListingID>LE-29124</ListingID>
       <Title><![CDATA[Belíssima Casa Duplex 3 quartos/suíte e closet em Planície da Serra - LE]]></Title>
       <TransactionType>For Sale</TransactionType>
@@ -5729,51 +5684,6 @@
         <City><![CDATA[Vila Velha]]></City>
         <Neighborhood><![CDATA[Centro de Vila Velha]]></Neighborhood>
         <PostalCode>29100-000</PostalCode>
-      </Location>
-      <ContactInfo>
-        <Name>Casa Imobiliaria ES</Name>
-        <Email>contato@casaimobiliariaes.com.br</Email>
-        <Website>https://casaimobiliariaes.com.br</Website>
-        <Telephone>(27) 3070-4717</Telephone>
-      </ContactInfo>
-    </Listing>
-    <Listing>
-      <ListingID>LE-28286</ListingID>
-      <Title><![CDATA[Excelente Oportunidade de apartamento 3 quartos em Jardim Limoeiro - LE]]></Title>
-      <TransactionType>For Sale</TransactionType>
-      <PublicationType>STANDARD</PublicationType>
-      <DetailViewUrl>https://casaimobiliariaes.com.br/ad/excelente-oportunidade-de-apartamento-3-quartos-em-jardim-limoeiro/</DetailViewUrl>
-      <Media>
-        <Item medium="image" caption="img1" primary="true">https://casaimobiliariaes.com.br/wp-content/uploads/2026/10/9-1.jpeg</Item>
-        <Item medium="image" caption="img2">https://casaimobiliariaes.com.br/wp-content/uploads/2026/10/5-2.jpeg</Item>
-        <Item medium="image" caption="img3">https://casaimobiliariaes.com.br/wp-content/uploads/2026/10/WhatsApp-Image-2026-10-29-at-16.10.17.jpeg</Item>
-        <Item medium="image" caption="img4">https://casaimobiliariaes.com.br/wp-content/uploads/2026/10/1-3.jpeg</Item>
-        <Item medium="image" caption="img5">https://casaimobiliariaes.com.br/wp-content/uploads/2026/10/2-3.jpeg</Item>
-        <Item medium="image" caption="img6">https://casaimobiliariaes.com.br/wp-content/uploads/2026/10/3-2.jpeg</Item>
-        <Item medium="image" caption="img7">https://casaimobiliariaes.com.br/wp-content/uploads/2026/10/4-2.jpeg</Item>
-        <Item medium="image" caption="img8">https://casaimobiliariaes.com.br/wp-content/uploads/2026/10/6-2.jpeg</Item>
-        <Item medium="image" caption="img9">https://casaimobiliariaes.com.br/wp-content/uploads/2026/10/7-2.jpeg</Item>
-        <Item medium="image" caption="img10">https://casaimobiliariaes.com.br/wp-content/uploads/2026/10/WhatsApp-Image-2026-10-29-at-16.04.14.jpeg</Item>
-        <Item medium="image" caption="img11">https://casaimobiliariaes.com.br/wp-content/uploads/2026/10/WhatsApp-Image-2026-10-29-at-16.04.1.jpeg</Item>
-        <Item medium="image" caption="img12">https://casaimobiliariaes.com.br/wp-content/uploads/2026/10/WhatsApp-Image-2026-10-29-at-.jpeg</Item>
-        <Item medium="image" caption="img13">https://casaimobiliariaes.com.br/wp-content/uploads/2026/10/WhatsApp-Image-2026-10-29-at-16.04.jpeg</Item>
-      </Media>
-      <Details>
-        <UsageType>Residential</UsageType>
-        <PropertyType>Residential / Apartment</PropertyType>
-        <Description><![CDATA[Se você procura conforto, praticidade e uma localização estratégica, este é o imóvel ideal. Localizado no Condomínio Porto Seguro, em Jardim Limoeiro, este apartamento une o espaço que sua família precisa com uma área de lazer completa! Características do Imóvel: .3 quartos bem arejados e iluminados. . 1 banheiro social. .Sala ampla para dois ambientes, ideal para receber amigos e família. .Cozinha prática integrada à área de serviço. . excelente ventilação e conforto térmico o dia todo. Estrutura Completa do Condomínio Porto Seguro: . Vaga de estacionamento. . Área de lazer com churrasqueira para os seus finais de semana. . Salão de festas . . Quadra poliesportiva . . Bicicletário . Localização Privilegiada: Morar em Jardim Limoeiro é ter tudo pertinho! O condomínio fica próximo aos principais comércios do bairro, a poucos minutos da Avenida Dorival Nunes e com fácil acesso à Rodovia Norte-Sul. Facilidade total para o seu dia a dia. Entre em contato e agende sua visita! DS/RNT]]></Description>
-        <ListPrice currency="BRL">270000</ListPrice>
-        <LivingArea unit="square metres">83</LivingArea>
-        <Bedrooms>3</Bedrooms>
-        <Bathrooms>1</Bathrooms>
-        <Garage type="Parking Space">1</Garage>
-      </Details>
-      <Location displayAddress="Neighborhood">
-        <Country abbreviation="BR">Brasil</Country>
-        <State abbreviation="ES"><![CDATA[Espirito Santo]]></State>
-        <City><![CDATA[Serra]]></City>
-        <Neighborhood><![CDATA[Jardim Limoeiro]]></Neighborhood>
-        <PostalCode>29160-000</PostalCode>
       </Location>
       <ContactInfo>
         <Name>Casa Imobiliaria ES</Name>
@@ -8910,40 +8820,6 @@
         <City><![CDATA[Vila Velha]]></City>
         <Neighborhood><![CDATA[Praia de Itaparica]]></Neighborhood>
         <PostalCode>29100-000</PostalCode>
-      </Location>
-      <ContactInfo>
-        <Name>Casa Imobiliaria ES</Name>
-        <Email>contato@casaimobiliariaes.com.br</Email>
-        <Website>https://casaimobiliariaes.com.br</Website>
-        <Telephone>(27) 3070-4717</Telephone>
-      </ContactInfo>
-    </Listing>
-    <Listing>
-      <ListingID>LE-25146</ListingID>
-      <Title><![CDATA[Lote com 276 metros pronto para construir – Serra Ville - LE]]></Title>
-      <TransactionType>For Sale</TransactionType>
-      <PublicationType>STANDARD</PublicationType>
-      <DetailViewUrl>https://casaimobiliariaes.com.br/ad/lote-com-276-metros-pronto-para-construir-serra-ville/</DetailViewUrl>
-      <Media>
-        <Item medium="image" caption="img1" primary="true">https://casaimobiliariaes.com.br/wp-content/uploads/2026/09/b67beac8-b4ce-4a94-b0f9-71711adf91d1.jpg</Item>
-        <Item medium="image" caption="img2">https://casaimobiliariaes.com.br/wp-content/uploads/2026/09/3e053b75-d800-456a-a355-04a9de089810.jpg</Item>
-        <Item medium="image" caption="img3">https://casaimobiliariaes.com.br/wp-content/uploads/2026/09/41889267-53a1-4903-ade1-03aab100cda3.jpg</Item>
-        <Item medium="image" caption="img4">https://casaimobiliariaes.com.br/wp-content/uploads/2026/09/ae3783f8-b84d-4d81-91b8-535bfc27c1f8.jpg</Item>
-        <Item medium="image" caption="img5">https://casaimobiliariaes.com.br/wp-content/uploads/2026/09/a07eac90-347e-44b1-92dd-4ae9a9443c6f.jpg</Item>
-      </Media>
-      <Details>
-        <UsageType>Residential</UsageType>
-        <PropertyType>Residential / Land Lot</PropertyType>
-        <Description><![CDATA[Lote de 276 m² (12&#215;23) no Serra Ville – Pronto para Construir o Seu Projeto! Excelente oportunidade para investidores ou para quem deseja construir a casa dos sonhos. Apresentamos este excelente terreno plano com 276 m² de área total , possuindo uma testada ideal de 12 metros de frente por 23 metros de fundos . Uma configuração perfeita para projetos arquitetónicos modernos, com excelente aproveitamento de espaço para quintal, área de lazer ou garagem. Destaques do Terreno: Dimensões ideais: 12 metros de frente por 23 metros de comprimento. Excelente incidência de sol , valorizando a iluminação natural da sua futura construção. Localização consolidada: Bairro com infraestrutura em expansão. Localização Estratégica: Situado no Serra Ville , a poucos minutos da nova estrada que liga a Serra Sede . Uma região que se valoriza a cada dia, garantindo um excelente retorno financeiro para o seu investimento e facilidade de acesso a comércio e serviços. Agenda agora mesmo a sua visita! JH]]></Description>
-        <ListPrice currency="BRL">135000</ListPrice>
-        <LivingArea unit="square metres">276</LivingArea>
-      </Details>
-      <Location displayAddress="Neighborhood">
-        <Country abbreviation="BR">Brasil</Country>
-        <State abbreviation="ES"><![CDATA[Espirito Santo]]></State>
-        <City><![CDATA[Serra]]></City>
-        <Neighborhood><![CDATA[Planalto Serrano]]></Neighborhood>
-        <PostalCode>29160-000</PostalCode>
       </Location>
       <ContactInfo>
         <Name>Casa Imobiliaria ES</Name>
@@ -14548,51 +14424,6 @@
         <State abbreviation="ES"><![CDATA[Espirito Santo]]></State>
         <City><![CDATA[Serra]]></City>
         <Neighborhood><![CDATA[Colina de Laranjeiras]]></Neighborhood>
-        <PostalCode>29160-000</PostalCode>
-      </Location>
-      <ContactInfo>
-        <Name>Casa Imobiliaria ES</Name>
-        <Email>contato@casaimobiliariaes.com.br</Email>
-        <Website>https://casaimobiliariaes.com.br</Website>
-        <Telephone>(27) 3070-4717</Telephone>
-      </ContactInfo>
-    </Listing>
-    <Listing>
-      <ListingID>LE-13010</ListingID>
-      <Title><![CDATA[Excelente apartamento 2 quartos no Condomínio Solar de Jacaraipe - LE]]></Title>
-      <TransactionType>For Sale</TransactionType>
-      <PublicationType>STANDARD</PublicationType>
-      <DetailViewUrl>https://casaimobiliariaes.com.br/ad/excelente-apartamento-2-quartos-no-condominio-solar-de-jacaraipe/</DetailViewUrl>
-      <Media>
-        <Item medium="image" caption="img1" primary="true">https://casaimobiliariaes.com.br/wp-content/uploads/2026/04/689c9f80-7878-4786-afcb-f889add87f22.jpeg</Item>
-        <Item medium="image" caption="img2">https://casaimobiliariaes.com.br/wp-content/uploads/2026/04/acb85a06-0a44-4750-b053-c5fe147887b3.jpeg</Item>
-        <Item medium="image" caption="img3">https://casaimobiliariaes.com.br/wp-content/uploads/2026/04/2571d4d9-cd98-4ced-83b9-7cd4bf43f46b.jpeg</Item>
-        <Item medium="image" caption="img4">https://casaimobiliariaes.com.br/wp-content/uploads/2026/04/342eb2c6-ba43-4888-af36-dc96b5d8d114.jpeg</Item>
-        <Item medium="image" caption="img5">https://casaimobiliariaes.com.br/wp-content/uploads/2026/04/db3c0926-eab0-49da-9f94-2add0694e034.jpeg</Item>
-        <Item medium="image" caption="img6">https://casaimobiliariaes.com.br/wp-content/uploads/2026/04/c7683f10-ce9d-4fbd-aa8f-d47cc2ad3c26.jpeg</Item>
-        <Item medium="image" caption="img7">https://casaimobiliariaes.com.br/wp-content/uploads/2026/04/667bf937-53de-41dc-a93a-eb0ac27e8576.jpeg</Item>
-        <Item medium="image" caption="img8">https://casaimobiliariaes.com.br/wp-content/uploads/2026/04/d4692724-918e-4ed3-9dd3-900652a659db.jpeg</Item>
-        <Item medium="image" caption="img9">https://casaimobiliariaes.com.br/wp-content/uploads/2026/04/1b002ef5-241e-4bca-837a-4a9c142473b9.jpeg</Item>
-        <Item medium="image" caption="img10">https://casaimobiliariaes.com.br/wp-content/uploads/2026/04/6f3cfd8e-907d-45bd-bc08-cfb92c760622.jpeg</Item>
-        <Item medium="image" caption="img11">https://casaimobiliariaes.com.br/wp-content/uploads/2026/04/91ed6f58-82e4-44a2-ab53-cc09af606ee6.jpeg</Item>
-        <Item medium="image" caption="img12">https://casaimobiliariaes.com.br/wp-content/uploads/2026/04/76070df4-b9e5-47dd-9e05-078d1ae1b232.jpeg</Item>
-        <Item medium="image" caption="img13">https://casaimobiliariaes.com.br/wp-content/uploads/2026/04/5d084e3b-fe46-49cf-a87d-6df31e488a43.jpeg</Item>
-      </Media>
-      <Details>
-        <UsageType>Residential</UsageType>
-        <PropertyType>Residential / Apartment</PropertyType>
-        <Description><![CDATA[Condomínio Solar de Jacaraipe. Excelente oportunidade com 2 quartos, bem localizado próximo á praia de Jacaraipe. O imóvel conta uma área de lazer ampla, piscina, play ground, churrasqueira e salão de festas, oferecendo conforto e acessibilidade. A portaria Garante também segurança 24 horas, sua localização estratégica, com padaria, escolas , farmácias , atacado, algumas quadras da praia e avenida principal de Jacaraipe. Conheça e se encante! Agende sua visita! DS]]></Description>
-        <ListPrice currency="BRL">240000</ListPrice>
-        <LivingArea unit="square metres">47</LivingArea>
-        <Bedrooms>2</Bedrooms>
-        <Bathrooms>1</Bathrooms>
-        <Garage type="Parking Space">1</Garage>
-      </Details>
-      <Location displayAddress="Neighborhood">
-        <Country abbreviation="BR">Brasil</Country>
-        <State abbreviation="ES"><![CDATA[Espirito Santo]]></State>
-        <City><![CDATA[Serra]]></City>
-        <Neighborhood><![CDATA[Jardim Atlântico]]></Neighborhood>
         <PostalCode>29160-000</PostalCode>
       </Location>
       <ContactInfo>
