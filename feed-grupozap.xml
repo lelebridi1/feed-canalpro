@@ -6,10 +6,158 @@
     <Provider>Casa Imobiliaria ES</Provider>
     <Email>contato@casaimobiliariaes.com.br</Email>
     <ContactName>Casa Imobiliaria ES</ContactName>
-    <PublishDate>2026-12-29T14:37:07</PublishDate>
+    <PublishDate>2026-12-30T13:43:27</PublishDate>
     <Telephone>(27) 3070-4717</Telephone>
   </Header>
   <Listings>
+    <Listing>
+      <ListingID>LE-32718</ListingID>
+      <Title><![CDATA[Oportunidade 3quartos à venda no Ilha de Vitória – Lazer Completo - LE]]></Title>
+      <TransactionType>For Sale</TransactionType>
+      <PublicationType>STANDARD</PublicationType>
+      <DetailViewUrl>https://casaimobiliariaes.com.br/ad/oportunidade-3quartos-a-venda-no-ilha-de-vitoria-lazer-completo-2/</DetailViewUrl>
+      <Media>
+        <Item medium="image" caption="img1" primary="true">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-13-at-10.09.01-1-1.jpeg</Item>
+        <Item medium="image" caption="img2">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-12-at-18.19.54-3-1.jpeg</Item>
+        <Item medium="image" caption="img3">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-12-at-18.19.55-4-1.jpeg</Item>
+        <Item medium="image" caption="img4">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-12-at-18.19.54-4.jpeg</Item>
+        <Item medium="image" caption="img5">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-12-at-18.19.54-1-1.jpeg</Item>
+        <Item medium="image" caption="img6">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-12-at-18.19.55-2-1.jpeg</Item>
+        <Item medium="image" caption="img7">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-12-at-18.19.55-1-1.jpeg</Item>
+        <Item medium="image" caption="img8">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-12-at-18.19.55-5.jpeg</Item>
+        <Item medium="image" caption="img9">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-12-at-18.19.56-1-1.jpeg</Item>
+        <Item medium="image" caption="img10">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-12-at-18.19.55-3-1.jpeg</Item>
+        <Item medium="image" caption="img11">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-13-at-10.09.00-1-1.jpeg</Item>
+        <Item medium="image" caption="img12">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-13-at-10.09.00-6.jpeg</Item>
+        <Item medium="image" caption="img13">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-13-at-10.09.01-5.jpeg</Item>
+        <Item medium="image" caption="img14">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-13-at-10.09.02-1-4.jpeg</Item>
+        <Item medium="image" caption="img15">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-13-at-10.09.02-5.jpeg</Item>
+        <Item medium="image" caption="img16">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-13-at-10.09.03-1-5.jpeg</Item>
+        <Item medium="image" caption="img17">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-13-at-10.09.03-5.jpeg</Item>
+        <Item medium="image" caption="img18">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-13-at-10.09.04-1-4.jpeg</Item>
+      </Media>
+      <Details>
+        <UsageType>Residential</UsageType>
+        <PropertyType>Residential / Apartment</PropertyType>
+        <Description><![CDATA[OPORTUNIDADE !! APARTAMENTO À VENDA – CONDOMÍNIO ILHA DE VITÓRIA Colina de Laranjeiras – Serra/ES Excelente oportunidade para quem busca conforto, espaço e qualidade de vida! O apartamento conta com: – 3 quartos; – 1 banheiro com armário; – 1 vaga de garagem; – Cozinha ampla com armários; – Sala espaçosa para dois ambientes; – Varanda; – Andar alto; – Muito bem ventilado. Condomínio com lazer completo: – Piscina; – Academia; – Brinquedoteca; – Salão de jogos; – Quadra esportiva; – Churrasqueira; – Salão de festas climatizado; – Portaria 24 horas. Um condomínio completo, ideal para quem deseja morar com conforto, segurança e praticidade! Entre em contato para mais informações e agende sua visita! RM]]></Description>
+        <ListPrice currency="BRL">430000</ListPrice>
+        <LivingArea unit="square metres">70</LivingArea>
+        <Bedrooms>3</Bedrooms>
+        <Bathrooms>1</Bathrooms>
+        <Garage type="Parking Space">1</Garage>
+      </Details>
+      <Location displayAddress="Neighborhood">
+        <Country abbreviation="BR">Brasil</Country>
+        <State abbreviation="ES"><![CDATA[Espirito Santo]]></State>
+        <City><![CDATA[Serra]]></City>
+        <Neighborhood><![CDATA[Colina de Laranjeiras]]></Neighborhood>
+        <PostalCode>29160-000</PostalCode>
+      </Location>
+      <ContactInfo>
+        <Name>Casa Imobiliaria ES</Name>
+        <Email>contato@casaimobiliariaes.com.br</Email>
+        <Website>https://casaimobiliariaes.com.br</Website>
+        <Telephone>(27) 3070-4717</Telephone>
+      </ContactInfo>
+    </Listing>
+    <Listing>
+      <ListingID>LE-32691</ListingID>
+      <Title><![CDATA[Casa 4 Quartos com Suíte na Quadra do Mar – Enseada de Jacaraípe - LE]]></Title>
+      <TransactionType>For Sale</TransactionType>
+      <PublicationType>STANDARD</PublicationType>
+      <DetailViewUrl>https://casaimobiliariaes.com.br/ad/casa-4-quartos-com-suite-na-quadra-do-mar-enseada-de-jacaraipe/</DetailViewUrl>
+      <Media>
+        <Item medium="image" caption="img1" primary="true">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/6c2b5560-961a-4f3f-9da3-67a3c26a156f.jpg</Item>
+        <Item medium="image" caption="img2">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/de13e039-9d1a-4e88-bffc-d421127ef06b-scaled.jpg</Item>
+        <Item medium="image" caption="img3">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/9f4eb3f4-2696-4724-9b99-2d9461135950-scaled.jpg</Item>
+        <Item medium="image" caption="img4">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/be017110-2024-4910-834b-c5755c321998.jpg</Item>
+        <Item medium="image" caption="img5">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/6fb688cf-1d27-46ed-8ab4-b967f06ed94c.jpg</Item>
+        <Item medium="image" caption="img6">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/2574f88c-23c9-44a4-b235-bbdf7175a3b0.jpg</Item>
+        <Item medium="image" caption="img7">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/4f97be62-d87a-4cda-ae00-5bf76c225d58.jpg</Item>
+        <Item medium="image" caption="img8">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/dcc4bd87-6dd7-4b24-b877-f37ca61f36b1.jpg</Item>
+        <Item medium="image" caption="img9">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/01441e79-6930-42a2-affd-c62aa412f9ab-scaled.jpg</Item>
+        <Item medium="image" caption="img10">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/cfyigadk.jpg</Item>
+        <Item medium="image" caption="img11">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/asbciyagsb.jpg</Item>
+        <Item medium="image" caption="img12">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/isd.jpg</Item>
+        <Item medium="image" caption="img13">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/fbd27a85-193d-4e89-bf22-96855790daa2.jpg</Item>
+        <Item medium="image" caption="img14">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/514954dd-3feb-4c19-bde0-5cc179ac61f5.jpg</Item>
+        <Item medium="image" caption="img15">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/3867c2cb-fc1d-4988-b044-117dc3fff58b.jpg</Item>
+        <Item medium="image" caption="img16">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/12d1a243-f0db-4026-93ab-f0dcb4a4d557.jpg</Item>
+        <Item medium="image" caption="img17">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/9fd03554-9867-4123-98d4-8d70f11070a5.jpg</Item>
+        <Item medium="image" caption="img18">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/9c73e8b7-bf6c-4478-8ffe-2cd56df2b406.jpg</Item>
+        <Item medium="image" caption="img19">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/4e59bbd5-8411-4d54-b23b-ecdab951ab19.jpg</Item>
+        <Item medium="image" caption="img20">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/5f0c24cc-1980-4916-ad3c-dc58e4f3875c.jpg</Item>
+      </Media>
+      <Details>
+        <UsageType>Residential</UsageType>
+        <PropertyType>Residential / Home</PropertyType>
+        <Description><![CDATA[Casa 4 Quartos com Suíte na Quadra do Mar – Enseada de Jacaraípe | Serra/ES Excelente oportunidade para quem busca espaço, conforto e versatilidade em uma localização privilegiada! Casa construída em terreno de 360 m², com aproximadamente 270 m² de área construída, distribuída em dois pavimentos, localizada na quadra do mar, em Enseada de Jacaraípe. O imóvel possui entradas individuais e independentes, oferecendo mais privacidade e possibilidades de utilização residencial e comercial. Imóvel No primeiro pavimento, conta com cozinha industrial equipada com gás encanado, despensa, banheiro social e espaço comercial integrado ao imóvel, ideal para quem deseja empreender ou obter uma renda extra. Na área externa, dispõe de dois banheiros, garagem para dois carros, playground infantil em madeira, jardim, quintal e uma ampla área gourmet montada, com churrasqueira e bancadas em mármore. No segundo pavimento, a casa possui sala integrada à cozinha, banheiro social, quatro quartos, sendo uma suíte com closet, além de varanda ampla e bem ventilada. Conta com ar-condicionado, área de serviço, excelente incidência de sol da manhã, pé-direito alto, piso em porcelanato, telhado colonial e acabamento em gesso rebaixado. Entre os diferenciais, destacam-se as instalações elétricas e hidráulicas totalmente refeitas, sistema de esgoto renovado até a calçada e sistema de monitoramento por câmeras. O imóvel apresenta excelente padrão de acabamento, com ambientes planejados em todos os detalhes. Localização Localizada em Enseada de Jacaraípe, na quadra do mar, a aproximadamente 70 metros da orla da Praia de Jacaraípe e a apenas 50 metros da região comercial, oferecendo praticidade no dia a dia e fácil acesso a comércios e serviços. Uma excelente opção para moradia, instalação de atividade comercial ou investimento, reunindo espaço, independência e localização privilegiada. WPJ-FRAN]]></Description>
+        <ListPrice currency="BRL">998000</ListPrice>
+        <LivingArea unit="square metres">360</LivingArea>
+        <Bedrooms>4</Bedrooms>
+        <Bathrooms>3</Bathrooms>
+        <Garage type="Parking Space">5</Garage>
+      </Details>
+      <Location displayAddress="Neighborhood">
+        <Country abbreviation="BR">Brasil</Country>
+        <State abbreviation="ES"><![CDATA[Espirito Santo]]></State>
+        <City><![CDATA[Serra]]></City>
+        <Neighborhood><![CDATA[Enseada de Jacaraípe]]></Neighborhood>
+        <PostalCode>29160-000</PostalCode>
+      </Location>
+      <ContactInfo>
+        <Name>Casa Imobiliaria ES</Name>
+        <Email>contato@casaimobiliariaes.com.br</Email>
+        <Website>https://casaimobiliariaes.com.br</Website>
+        <Telephone>(27) 3070-4717</Telephone>
+      </ContactInfo>
+    </Listing>
+    <Listing>
+      <ListingID>LE-32655</ListingID>
+      <Title><![CDATA[Apartamento 2Q/suíte no Cond. Praças Reserva &#8211; Praia da baleia ES - LE]]></Title>
+      <TransactionType>For Sale</TransactionType>
+      <PublicationType>STANDARD</PublicationType>
+      <DetailViewUrl>https://casaimobiliariaes.com.br/ad/apartamento-2q-suite-no-cond-pracas-reserva-praia-da-baleia-es/</DetailViewUrl>
+      <Media>
+        <Item medium="image" caption="img1" primary="true">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-28-at-22.22.38.jpeg</Item>
+        <Item medium="image" caption="img2">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-28-at-22.22.34.jpeg</Item>
+        <Item medium="image" caption="img3">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-28-at-22.22.35.jpeg</Item>
+        <Item medium="image" caption="img4">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-28-at-22.22.42.jpeg</Item>
+        <Item medium="image" caption="img5">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-28-at-22.22.41.jpeg</Item>
+        <Item medium="image" caption="img6">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-28-at-22.22.40.jpeg</Item>
+        <Item medium="image" caption="img7">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-28-at-22.22.36.jpeg</Item>
+        <Item medium="image" caption="img8">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-28-at-22.22.39.jpeg</Item>
+        <Item medium="image" caption="img9">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-28-at-22.22.37.jpeg</Item>
+        <Item medium="image" caption="img10">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-28-at-22.22.33.jpeg</Item>
+        <Item medium="image" caption="img11">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-28-at-22.24.07.jpeg</Item>
+        <Item medium="image" caption="img12">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-28-at-22.24.20.jpeg</Item>
+        <Item medium="image" caption="img13">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-28-at-23.10.28.jpeg</Item>
+        <Item medium="image" caption="img14">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-28-at-22.22.32.jpeg</Item>
+      </Media>
+      <Details>
+        <UsageType>Residential</UsageType>
+        <PropertyType>Residential / Apartment</PropertyType>
+        <Description><![CDATA[Oportunidade no Condomínio Praças Reserva, na Praia da Baleia Serra-ES Excelente opção para quem busca morar perto da praia, com vista para o mar e pertinho do charme de Manguinhos. Um apartamento bem ventilado, funcional e pronto para receber a sua família com muito conforto. Sobre o apartamento: 2 quartos, sendo 1 suíte aconchegante, Sala ampla, perfeita para dois ambientes, Varanda espaçosa com churrasqueira, Cozinha já equipada com armários modulados e Banheiros Estrutura e lazer do condomínio: O Praças Reserva oferece a praticidade de ter tudo por perto, com elevador e segurança 24 horas. Na área de lazer e conveniência, você conta com: * Piscinas adulto e infantil; * Salão de festas; * Parque e área kids; * Minimercado interno para o dia a dia. Localização: Situado na Praia da Baleia, na Serra, com fácil acesso às praias da região, ao comércio local e a poucos minutos da Praia de Manguinhos. Aceita Financiamento! Agende uma visita! DS]]></Description>
+        <ListPrice currency="BRL">379000</ListPrice>
+        <LivingArea unit="square metres">71</LivingArea>
+        <Bedrooms>2</Bedrooms>
+        <Bathrooms>2</Bathrooms>
+        <Garage type="Parking Space">1</Garage>
+      </Details>
+      <Location displayAddress="Neighborhood">
+        <Country abbreviation="BR">Brasil</Country>
+        <State abbreviation="ES"><![CDATA[Espirito Santo]]></State>
+        <City><![CDATA[Serra]]></City>
+        <Neighborhood><![CDATA[Praia da Baleia]]></Neighborhood>
+        <PostalCode>29160-000</PostalCode>
+      </Location>
+      <ContactInfo>
+        <Name>Casa Imobiliaria ES</Name>
+        <Email>contato@casaimobiliariaes.com.br</Email>
+        <Website>https://casaimobiliariaes.com.br</Website>
+        <Telephone>(27) 3070-4717</Telephone>
+      </ContactInfo>
+    </Listing>
     <Listing>
       <ListingID>LE-32637</ListingID>
       <Title><![CDATA[Vendo apartamento 2 quartos (1 suíte) – Condomínio Mar Mediterrâneo - LE]]></Title>
@@ -754,11 +902,15 @@
         <Item medium="image" caption="img8">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/Quarto-moderno-com-cama-azul-e-armario-bege.png</Item>
         <Item medium="image" caption="img9">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/Corredor-de-Lavanderia-Iluminado.png</Item>
         <Item medium="image" caption="img10">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/Corredor-Externo-Moderno-com-Plantas.png</Item>
+        <Item medium="image" caption="img11">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/Patio-Coberto-Minimalista-com-Portao.png</Item>
+        <Item medium="image" caption="img12">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-29-at-11.44.47-1.jpeg</Item>
+        <Item medium="image" caption="img13">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-29-at-11.44.47.jpeg</Item>
+        <Item medium="image" caption="img14">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-29-at-11.44.45-4.jpeg</Item>
       </Media>
       <Details>
         <UsageType>Residential</UsageType>
         <PropertyType>Residential / Home</PropertyType>
-        <Description><![CDATA[Se você procura um imóvel que reúna conforto, espaço, praticidade e uma localização privilegiada, esta é uma excelente oportunidade para conquistar seu novo lar ou investir em qualidade de vida! Localizada em Portal de Jacaraípe, esta casa oferece um grande diferencial: está próximo a praia e também comércios da região, proporcionando mais comodidade e facilidade no dia a dia. Uma localização ideal para quem deseja aproveitar o melhor do litoral, ter o mar por perto e desfrutar de momentos especiais com a família e os amigos. O imóvel possui um terreno de 150 m² , com 114 m² de área construída , distribuídos em dois pavimentos, proporcionando ambientes bem distribuídos e excelente aproveitamento dos espaços. A residência conta com 2 quartos, sendo 1 suíte , além de 1 banheiro social e 1 lavabo, oferecendo mais conforto, privacidade e praticidade para os moradores e visitantes. A sala ampla proporciona um ambiente aconchegante e confortável, ideal para momentos de convivência e descanso em família. A cozinha também se destaca pelo espaço generoso, permitindo uma excelente organização dos móveis e eletrodomésticos, além de oferecer praticidade para a rotina. Outro grande diferencial é o amplo espaço disponível para a criação de uma área gourmet, perfeito para quem gosta de receber amigos, reunir a família e aproveitar momentos de lazer no conforto de casa. Você terá a liberdade de projetar e personalizar esse ambiente de acordo com seu gosto e estilo. Com dois pavimentos, ambientes espaçosos e uma localização privilegiada em Portal de Jacaraípe, este imóvel reúne características excelentes para quem deseja morar e ter praticidade no dia a dia e desfrutar de mais qualidade de vida. Entre em contato para mais informações e agende sua visita. Venha conhecer essa oportunidade. JH-FB]]></Description>
+        <Description><![CDATA[Se você procura um imóvel que reúna conforto, espaço, praticidade e uma localização privilegiada, esta é uma excelente oportunidade para conquistar seu novo lar ou investir em qualidade de vida! Localizada em Portal de Jacaraípe, esta casa oferece um grande diferencial: está próximo a praia e também comércios da região, proporcionando mais comodidade e facilidade no dia a dia. Uma localização ideal para quem deseja aproveitar o melhor do litoral, ter o mar por perto e desfrutar de momentos especiais com a família e os amigos. O imóvel possui um terreno de 150 m² , com 114 m² de área construída , distribuídos em dois pavimentos, proporcionando ambientes bem distribuídos e excelente aproveitamento dos espaços. A residência conta com 2 quartos, sendo 1 suíte , além de 1 banheiro social e 1 lavabo, oferecendo mais conforto, privacidade e praticidade para os moradores e visitantes. A sala ampla proporciona um ambiente aconchegante e confortável, ideal para momentos de convivência e descanso em família. A cozinha também se destaca pelo espaço generoso, permitindo uma excelente organização dos móveis e eletrodomésticos, além de oferecer praticidade para a rotina. Outro grande diferencial é o amplo espaço disponível para a criação de uma área gourmet, perfeito para quem gosta de receber amigos, reunir a família e aproveitar momentos de lazer no conforto de casa. Você terá a liberdade de projetar e personalizar esse ambiente de acordo com seu gosto e estilo. Com dois pavimentos, ambientes espaçosos e uma localização privilegiada em Portal de Jacaraípe, este imóvel reúne características excelentes para quem deseja morar e ter praticidade no dia a dia e desfrutar de mais qualidade de vida. Entre em contato para mais informações e agende sua visita. Venha conhecer essa oportunidade. JH-FB-LG]]></Description>
         <ListPrice currency="BRL">890000</ListPrice>
         <LivingArea unit="square metres">150</LivingArea>
         <Bedrooms>2</Bedrooms>
@@ -5434,7 +5586,7 @@
         <UsageType>Residential</UsageType>
         <PropertyType>Residential / Penthouse</PropertyType>
         <Description><![CDATA[Cobertura Duplex 3 quartos dos Sonhos no Condominio Spazio Vanguardia, Serra ES. Sabe aquele lugar que une a privacidade de uma casa com a segurança e a estrutura de um clube? Essa cobertura duplex é exatamente isso. Seja para relaxar no fim de semana ou receber os amigos, o pavimento superior é um verdadeiro refúgio particular, contando com uma piscina exclusiva, churrasqueira e uma varanda com vista livre. O que o imóvel oferece: São 3 quartos (sendo 1 suíte aconchegante) é climatizado com ar-condicionado e repleto de móveis planejados de excelente qualidade nos quartos, e nos 3 banheiros, e em uma cozinha totalmente pensada para o dia a dia. A Sala de estar muito espaçosa e iluminada, além de uma área de serviço completa e funcional. Comodidade: 2 vagas de estacionamento. Você e sua família terão acesso a um lazer sem precisar sair de casa: piscinas adulto e infantil, academia moderna, salão de festas, salão de jogos, playground e churrasqueiras . Aceita propostas, financiamento e carro como parte do pagamento! Quer conhecer de perto? Agende sua visita! DS]]></Description>
-        <ListPrice currency="BRL">685000</ListPrice>
+        <ListPrice currency="BRL">650000</ListPrice>
         <LivingArea unit="square metres">130</LivingArea>
         <Bedrooms>3</Bedrooms>
         <Bathrooms>3</Bathrooms>
@@ -10453,58 +10605,6 @@
       </ContactInfo>
     </Listing>
     <Listing>
-      <ListingID>LE-22680</ListingID>
-      <Title><![CDATA[Apartamento 3 quartos c/ vista panorâmica para o mar Ed. Highline Soho - LE]]></Title>
-      <TransactionType>For Sale</TransactionType>
-      <PublicationType>STANDARD</PublicationType>
-      <DetailViewUrl>https://casaimobiliariaes.com.br/ad/apartamento-3-quartos-c-vista-panoramica-para-o-mar-ed-highline-soho/</DetailViewUrl>
-      <Media>
-        <Item medium="image" caption="img1" primary="true">https://casaimobiliariaes.com.br/wp-content/uploads/2026/08/IMG_4074.jpeg</Item>
-        <Item medium="image" caption="img2">https://casaimobiliariaes.com.br/wp-content/uploads/2026/08/IMG_4060.jpeg</Item>
-        <Item medium="image" caption="img3">https://casaimobiliariaes.com.br/wp-content/uploads/2026/08/IMG_4066.jpeg</Item>
-        <Item medium="image" caption="img4">https://casaimobiliariaes.com.br/wp-content/uploads/2026/08/IMG_4062.jpeg</Item>
-        <Item medium="image" caption="img5">https://casaimobiliariaes.com.br/wp-content/uploads/2026/08/IMG_4063.jpeg</Item>
-        <Item medium="image" caption="img6">https://casaimobiliariaes.com.br/wp-content/uploads/2026/08/IMG_4071.jpeg</Item>
-        <Item medium="image" caption="img7">https://casaimobiliariaes.com.br/wp-content/uploads/2026/08/IMG_4070.jpeg</Item>
-        <Item medium="image" caption="img8">https://casaimobiliariaes.com.br/wp-content/uploads/2026/08/IMG_4072.jpeg</Item>
-        <Item medium="image" caption="img9">https://casaimobiliariaes.com.br/wp-content/uploads/2026/08/IMG_4065.jpeg</Item>
-        <Item medium="image" caption="img10">https://casaimobiliariaes.com.br/wp-content/uploads/2026/08/IMG_4069.jpeg</Item>
-        <Item medium="image" caption="img11">https://casaimobiliariaes.com.br/wp-content/uploads/2026/08/IMG_4078.jpeg</Item>
-        <Item medium="image" caption="img12">https://casaimobiliariaes.com.br/wp-content/uploads/2026/08/IMG_4059.jpeg</Item>
-        <Item medium="image" caption="img13">https://casaimobiliariaes.com.br/wp-content/uploads/2026/08/IMG_4073.jpeg</Item>
-        <Item medium="image" caption="img14">https://casaimobiliariaes.com.br/wp-content/uploads/2026/08/IMG_4080.jpeg</Item>
-        <Item medium="image" caption="img15">https://casaimobiliariaes.com.br/wp-content/uploads/2026/08/IMG_4082.jpeg</Item>
-        <Item medium="image" caption="img16">https://casaimobiliariaes.com.br/wp-content/uploads/2026/08/IMG_4083.jpeg</Item>
-        <Item medium="image" caption="img17">https://casaimobiliariaes.com.br/wp-content/uploads/2026/08/IMG_4085.jpeg</Item>
-        <Item medium="image" caption="img18">https://casaimobiliariaes.com.br/wp-content/uploads/2026/08/IMG_4086.jpeg</Item>
-        <Item medium="image" caption="img19">https://casaimobiliariaes.com.br/wp-content/uploads/2026/08/IMG_4087.jpeg</Item>
-        <Item medium="image" caption="img20">https://casaimobiliariaes.com.br/wp-content/uploads/2026/08/IMG_4089.jpeg</Item>
-      </Media>
-      <Details>
-        <UsageType>Residential</UsageType>
-        <PropertyType>Residential / Apartment</PropertyType>
-        <Description><![CDATA[Excelente oportunidade de alto padrão em Vitória, ES. Este magnífico apartamento de 3 quartos no prestigiado Edifício Highline Soho, localizado no nobre bairro Enseada do Suá, possui 96m² de área privativa, destacando-se por sua vista espetacular e permanente para o mar e a Ilha do Frade, varanda integrando toda a extensão do imóvel e uma planta moderna com 1 suíte máster e 2 suítes canadenses. A opção perfeita para quem busca sofisticação, todos os ambientes voltados para o mar e uma das infraestruturas de lazer mais exclusivas da capital. Ficha Técnico-Funcional do Imóvel: Área Privativa Vista: 96m² muito bem distribuídos, com ambientes amplos, iluminados e ventilação abundante, todos com vista privilegiada para o mar. Acomodações: 3 dormitórios, sendo 1 suíte máster com espaço para closet e 2 suítes no formato canadense. Varanda: Sacada privativa contínua cobrindo toda a extensão do apartamento. Banheiros: 3 banheiros no total (2 banheiros atendendo as suítes e 1 lavabo social de apoio). Vagas de Garagem: 2 vagas de garagem cobertas + 12 vagas de estacionamento destinadas a visitantes. Infraestrutura de Clube e Lazer de Alto Padrão: O Edifício Highline Soho oferece uma estrutura de resort urbano completa e sofisticada, contando com 3 piscinas (sendo 2 cobertas e aquecidas e 1 externa ampla), sala de sauna integrada à piscina, academia moderna e completa, brinquedoteca e bicicletário. Para eventos, o condomínio dispõe de 3 salões de festas com cozinhas equipadas e vista para o mar (um deles com churrasqueira e forno de pizza), além de quiosque privativo com churrasqueira. Tudo amparado por portaria e segurança 24h. Localização Estratégica: A Enseada do Suá é um dos endereços corporativos e residenciais mais nobres e valorizados de Vitória, situando-se ao lado da Praia do Canto, do Shopping Vitória, do Tribunal de Justiça, de restaurantes renomados e das melhores opções de conveniência da capital. Informações Comerciais: Valor de Venda: R$ 1.790.000,00 Condomínio: R$ 1.290,00/mês Condições: Imóvel com documentação regularizada e perfeitamente apto para financiamento bancário. Conquiste o seu apartamento dos sonhos com vista definitiva para o mar da Enseada. Entre em contato para agendar sua visita personalizada! LG]]></Description>
-        <ListPrice currency="BRL">1590000</ListPrice>
-        <LivingArea unit="square metres">96</LivingArea>
-        <Bedrooms>3</Bedrooms>
-        <Bathrooms>2</Bathrooms>
-        <Garage type="Parking Space">2</Garage>
-      </Details>
-      <Location displayAddress="Neighborhood">
-        <Country abbreviation="BR">Brasil</Country>
-        <State abbreviation="ES"><![CDATA[Espirito Santo]]></State>
-        <City><![CDATA[Vitória]]></City>
-        <Neighborhood><![CDATA[Enseada do Suá]]></Neighborhood>
-        <PostalCode>29160-000</PostalCode>
-      </Location>
-      <ContactInfo>
-        <Name>Casa Imobiliaria ES</Name>
-        <Email>contato@casaimobiliariaes.com.br</Email>
-        <Website>https://casaimobiliariaes.com.br</Website>
-        <Telephone>(27) 3070-4717</Telephone>
-      </ContactInfo>
-    </Listing>
-    <Listing>
       <ListingID>LE-22627</ListingID>
       <Title><![CDATA[Apartamento 3 Quartos, Suíte | Sol da Manhã | Andar alto - LE]]></Title>
       <TransactionType>For Sale</TransactionType>
@@ -13431,55 +13531,6 @@
         <State abbreviation="ES"><![CDATA[Espirito Santo]]></State>
         <City><![CDATA[Serra]]></City>
         <Neighborhood><![CDATA[Balneário de Carapebus]]></Neighborhood>
-        <PostalCode>29160-000</PostalCode>
-      </Location>
-      <ContactInfo>
-        <Name>Casa Imobiliaria ES</Name>
-        <Email>contato@casaimobiliariaes.com.br</Email>
-        <Website>https://casaimobiliariaes.com.br</Website>
-        <Telephone>(27) 3070-4717</Telephone>
-      </ContactInfo>
-    </Listing>
-    <Listing>
-      <ListingID>LE-16065</ListingID>
-      <Title><![CDATA[Casa disponível para locação em Parque Residencial Mestre Álvaro. - LE]]></Title>
-      <TransactionType>For Sale</TransactionType>
-      <PublicationType>STANDARD</PublicationType>
-      <DetailViewUrl>https://casaimobiliariaes.com.br/ad/casa-a-venda-em-parque-residencial-mestre-alvaro/</DetailViewUrl>
-      <Media>
-        <Item medium="image" caption="img1" primary="true">https://casaimobiliariaes.com.br/wp-content/uploads/2026/05/WhatsApp-Image-2026-05-04-at-17.16.33.jpeg</Item>
-        <Item medium="image" caption="img2">https://casaimobiliariaes.com.br/wp-content/uploads/2026/05/WhatsApp-Image-2026-05-04-at-17.16.33-2.jpeg</Item>
-        <Item medium="image" caption="img3">https://casaimobiliariaes.com.br/wp-content/uploads/2026/05/WhatsApp-Image-2026-05-04-at-17.16.33-1.jpeg</Item>
-        <Item medium="image" caption="img4">https://casaimobiliariaes.com.br/wp-content/uploads/2026/05/WhatsApp-Image-2026-05-04-at-17.16.35.jpeg</Item>
-        <Item medium="image" caption="img5">https://casaimobiliariaes.com.br/wp-content/uploads/2026/05/WhatsApp-Image-2026-05-04-at-17.16.35-1.jpeg</Item>
-        <Item medium="image" caption="img6">https://casaimobiliariaes.com.br/wp-content/uploads/2026/05/WhatsApp-Image-2026-05-04-at-17.16.34.jpeg</Item>
-        <Item medium="image" caption="img7">https://casaimobiliariaes.com.br/wp-content/uploads/2026/05/WhatsApp-Image-2026-05-04-at-17.16.35-2.jpeg</Item>
-        <Item medium="image" caption="img8">https://casaimobiliariaes.com.br/wp-content/uploads/2026/05/WhatsApp-Image-2026-05-04-at-17.16.22.jpeg</Item>
-        <Item medium="image" caption="img9">https://casaimobiliariaes.com.br/wp-content/uploads/2026/05/WhatsApp-Image-2026-05-04-at-17.16.19-2.jpeg</Item>
-        <Item medium="image" caption="img10">https://casaimobiliariaes.com.br/wp-content/uploads/2026/05/WhatsApp-Image-2026-05-04-at-17.16.30.jpeg</Item>
-        <Item medium="image" caption="img11">https://casaimobiliariaes.com.br/wp-content/uploads/2026/05/WhatsApp-Image-2026-05-04-at-17.16.19.jpeg</Item>
-        <Item medium="image" caption="img12">https://casaimobiliariaes.com.br/wp-content/uploads/2026/05/WhatsApp-Image-2026-05-04-at-17.16.19-1.jpeg</Item>
-        <Item medium="image" caption="img13">https://casaimobiliariaes.com.br/wp-content/uploads/2026/05/WhatsApp-Image-2026-05-06-at-14.39.05.jpeg</Item>
-        <Item medium="image" caption="img14">https://casaimobiliariaes.com.br/wp-content/uploads/2026/05/WhatsApp-Image-2026-05-04-at-17.16.18-2.jpeg</Item>
-        <Item medium="image" caption="img15">https://casaimobiliariaes.com.br/wp-content/uploads/2026/05/WhatsApp-Image-2026-05-04-at-17.16.17.jpeg</Item>
-        <Item medium="image" caption="img16">https://casaimobiliariaes.com.br/wp-content/uploads/2026/05/WhatsApp-Image-2026-05-04-at-17.16.17-1.jpeg</Item>
-        <Item medium="image" caption="img17">https://casaimobiliariaes.com.br/wp-content/uploads/2026/05/WhatsApp-Image-2026-05-04-at-17.16.16.jpeg</Item>
-      </Media>
-      <Details>
-        <UsageType>Residential</UsageType>
-        <PropertyType>Residential / Home</PropertyType>
-        <Description><![CDATA[Casa disponível para locação em Parque Residencial Mestre Álvaro. Sua nova casa dos sonhos está aqui — conforto, espaço e lazer completo! Imagine viver em um terreno amplo de 450m², com 230m² de área construída, perfeitamente distribuídos para oferecer conforto e funcionalidade no dia a dia. São 3 dormitórios, sendo 1 suíte aconchegante, sala de estar, sala de jantar e banheiro social, criando um ambiente moderno e ideal para receber convidados. A cozinha prática e bem planejada completa o espaço interno com eficiência. Na área externa, o destaque fica por conta da piscina, perfeita para aproveitar os dias de sol, e do quintal gramado, ideal para crianças, pets e momentos de descanso. O imóvel ainda conta com varanda, canil, lavanderia e 2 vagas de garagem cobertas. Uma oportunidade única para quem busca qualidade de vida, conforto e um excelente espaço para viver bons momentos. Agende sua visita e venha se encantar! BOM/RSR]]></Description>
-        <ListPrice currency="BRL">4500</ListPrice>
-        <LivingArea unit="square metres">450</LivingArea>
-        <Bedrooms>3</Bedrooms>
-        <Bathrooms>1</Bathrooms>
-        <Garage type="Parking Space">2</Garage>
-      </Details>
-      <Location displayAddress="Neighborhood">
-        <Country abbreviation="BR">Brasil</Country>
-        <State abbreviation="ES"><![CDATA[Espirito Santo]]></State>
-        <City><![CDATA[Serra]]></City>
-        <Neighborhood><![CDATA[Parque Residencial Mestre Álvaro]]></Neighborhood>
         <PostalCode>29160-000</PostalCode>
       </Location>
       <ContactInfo>
