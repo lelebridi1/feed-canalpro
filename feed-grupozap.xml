@@ -6,10 +6,637 @@
     <Provider>Casa Imobiliaria ES</Provider>
     <Email>contato@casaimobiliariaes.com.br</Email>
     <ContactName>Casa Imobiliaria ES</ContactName>
-    <PublishDate>2026-12-30T13:43:27</PublishDate>
+    <PublishDate>2026-12-31T13:56:34</PublishDate>
     <Telephone>(27) 3070-4717</Telephone>
   </Header>
   <Listings>
+    <Listing>
+      <ListingID>LE-32764</ListingID>
+      <Title><![CDATA[Loja Comercial para Locação em André Carloni - LE]]></Title>
+      <TransactionType>For Sale</TransactionType>
+      <PublicationType>STANDARD</PublicationType>
+      <DetailViewUrl>https://casaimobiliariaes.com.br/ad/loja-comercial-para-locacao-em-andre-carloni-3/</DetailViewUrl>
+      <Media>
+        <Item medium="image" caption="img1" primary="true">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-24-at-06.10.50-5.jpeg</Item>
+        <Item medium="image" caption="img2">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-24-at-06.10.51-1-1.jpeg</Item>
+        <Item medium="image" caption="img3">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-24-at-06.10.51-2-2.jpeg</Item>
+        <Item medium="image" caption="img4">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-24-at-06.10.51-5.jpeg</Item>
+        <Item medium="image" caption="img5">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-24-at-06.10.50-4-1.jpeg</Item>
+        <Item medium="image" caption="img6">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-24-at-06.10.51-3-2.jpeg</Item>
+        <Item medium="image" caption="img7">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-24-at-06.10.52-3.jpeg</Item>
+      </Media>
+      <Details>
+        <UsageType>Residential</UsageType>
+        <PropertyType>Residential / Apartment</PropertyType>
+        <Description><![CDATA[LOJA PARA ALUGAR EM ANDRÉ CARLONI – SERRA/ES Excelente oportunidade para quem procura um espaço comercial bem localizado! Loja ampla, com 29 m², situada de frente para a rua, em ótima localização e com fácil acesso. Características do imóvel: &#8211; 29 m² de área; &#8211; 1 banheiro; &#8211; Frente para a rua; &#8211; Acesso adaptado para cadeirantes; &#8211; Espaço amplo e funcional. Ideal para diversos tipos de atividade comercial. Entre em contato para mais informações e agende uma visita! RM/LU]]></Description>
+        <ListPrice currency="BRL">1100</ListPrice>
+        <LivingArea unit="square metres">29</LivingArea>
+        <Bathrooms>1</Bathrooms>
+      </Details>
+      <Location displayAddress="Neighborhood">
+        <Country abbreviation="BR">Brasil</Country>
+        <State abbreviation="ES"><![CDATA[Espirito Santo]]></State>
+        <City><![CDATA[Serra]]></City>
+        <Neighborhood><![CDATA[André Carloni]]></Neighborhood>
+        <PostalCode>29160-000</PostalCode>
+      </Location>
+      <ContactInfo>
+        <Name>Casa Imobiliaria ES</Name>
+        <Email>contato@casaimobiliariaes.com.br</Email>
+        <Website>https://casaimobiliariaes.com.br</Website>
+        <Telephone>(27) 3070-4717</Telephone>
+      </ContactInfo>
+    </Listing>
+    <Listing>
+      <ListingID>LE-32754</ListingID>
+      <Title><![CDATA[Loja Comercial para Locação em André Carloni - LE]]></Title>
+      <TransactionType>For Sale</TransactionType>
+      <PublicationType>STANDARD</PublicationType>
+      <DetailViewUrl>https://casaimobiliariaes.com.br/ad/loja-comercial-para-locacao-em-andre-carloni-2/</DetailViewUrl>
+      <Media>
+        <Item medium="image" caption="img1" primary="true">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-24-at-06.10.50-3-1.jpeg</Item>
+        <Item medium="image" caption="img2">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-24-at-06.10.50-1-1.jpeg</Item>
+        <Item medium="image" caption="img3">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-24-at-06.10.50-2-1.jpeg</Item>
+        <Item medium="image" caption="img4">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-24-at-06.10.49-4-2.jpeg</Item>
+        <Item medium="image" caption="img5">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-24-at-06.10.49-1-2.jpeg</Item>
+        <Item medium="image" caption="img6">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-24-at-06.10.52-2.jpeg</Item>
+      </Media>
+      <Details>
+        <UsageType>Residential</UsageType>
+        <PropertyType>Residential / Apartment</PropertyType>
+        <Description><![CDATA[LOJA PARA ALUGAR EM ANDRÉ CARLONI – SERRA/ES Excelente oportunidade para quem procura um espaço comercial bem localizado! Loja ampla, com 31 m², situada de frente para a rua, em ótima localização e com fácil acesso. Características do imóvel: &#8211; 31 m² de área; &#8211; 1 banheiro; &#8211; Frente para a rua; &#8211; Acesso adaptado para cadeirantes; &#8211; Espaço amplo e funcional. Ideal para diversos tipos de atividade comercial. Entre em contato para mais informações e agende uma visita! RM/LU]]></Description>
+        <ListPrice currency="BRL">1200</ListPrice>
+        <LivingArea unit="square metres">31</LivingArea>
+        <Bathrooms>1</Bathrooms>
+      </Details>
+      <Location displayAddress="Neighborhood">
+        <Country abbreviation="BR">Brasil</Country>
+        <State abbreviation="ES"><![CDATA[Espirito Santo]]></State>
+        <City><![CDATA[Serra]]></City>
+        <Neighborhood><![CDATA[André Carloni]]></Neighborhood>
+        <PostalCode>29160-000</PostalCode>
+      </Location>
+      <ContactInfo>
+        <Name>Casa Imobiliaria ES</Name>
+        <Email>contato@casaimobiliariaes.com.br</Email>
+        <Website>https://casaimobiliariaes.com.br</Website>
+        <Telephone>(27) 3070-4717</Telephone>
+      </ContactInfo>
+    </Listing>
+    <Listing>
+      <ListingID>LE-32743</ListingID>
+      <Title><![CDATA[Loja comercial para Locação em André Carloni - LE]]></Title>
+      <TransactionType>For Sale</TransactionType>
+      <PublicationType>STANDARD</PublicationType>
+      <DetailViewUrl>https://casaimobiliariaes.com.br/ad/loja-comercial-para-locacao-em-andre-carloni/</DetailViewUrl>
+      <Media>
+        <Item medium="image" caption="img1" primary="true">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-24-at-06.10.48-3-1.jpeg</Item>
+        <Item medium="image" caption="img2">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-24-at-06.10.48-2-1.jpeg</Item>
+        <Item medium="image" caption="img3">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-24-at-06.10.48-1-1.jpeg</Item>
+        <Item medium="image" caption="img4">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-24-at-06.10.48-4.jpeg</Item>
+        <Item medium="image" caption="img5">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-24-at-06.10.49-1-1.jpeg</Item>
+      </Media>
+      <Details>
+        <UsageType>Residential</UsageType>
+        <PropertyType>Residential / Apartment</PropertyType>
+        <Description><![CDATA[LOJA PARA ALUGAR EM ANDRÉ CARLONI – SERRA/ES Excelente oportunidade para quem procura um espaço comercial bem localizado! Loja ampla, com 35 m², situada de frente para a rua, em ótima localização e com fácil acesso. Características do imóvel: &#8211; 35 m² de área; &#8211; 1 banheiro; &#8211; Frente para a rua; &#8211; Acesso adaptado para cadeirantes; &#8211; Espaço amplo e funcional. Ideal para diversos tipos de atividade comercial. Entre em contato para mais informações e agende uma visita! RM/LU]]></Description>
+        <ListPrice currency="BRL">1300</ListPrice>
+        <LivingArea unit="square metres">35</LivingArea>
+        <Bathrooms>1</Bathrooms>
+      </Details>
+      <Location displayAddress="Neighborhood">
+        <Country abbreviation="BR">Brasil</Country>
+        <State abbreviation="ES"><![CDATA[Espirito Santo]]></State>
+        <City><![CDATA[Serra]]></City>
+        <Neighborhood><![CDATA[André Carloni]]></Neighborhood>
+        <PostalCode>29160-000</PostalCode>
+      </Location>
+      <ContactInfo>
+        <Name>Casa Imobiliaria ES</Name>
+        <Email>contato@casaimobiliariaes.com.br</Email>
+        <Website>https://casaimobiliariaes.com.br</Website>
+        <Telephone>(27) 3070-4717</Telephone>
+      </ContactInfo>
+    </Listing>
+    <Listing>
+      <ListingID>LE-32786</ListingID>
+      <Title><![CDATA[Lindo Térreo com quintal amplo e diferenciado &#8211; Lazer Completo! - LE]]></Title>
+      <TransactionType>For Sale</TransactionType>
+      <PublicationType>STANDARD</PublicationType>
+      <DetailViewUrl>https://casaimobiliariaes.com.br/ad/lindo-terreo-com-quintal-amplo-e-diferenciado-lazer-completo/</DetailViewUrl>
+      <Media>
+        <Item medium="image" caption="img1" primary="true">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-23-at-19.36.38-3-1.jpeg</Item>
+        <Item medium="image" caption="img2">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-23-at-19.36.38-2-1.jpeg</Item>
+        <Item medium="image" caption="img3">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-23-at-19.36.38-4-1.jpeg</Item>
+        <Item medium="image" caption="img4">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-23-at-19.36.38-1-1.jpeg</Item>
+        <Item medium="image" caption="img5">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-23-at-19.36.38-5.jpeg</Item>
+        <Item medium="image" caption="img6">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-23-at-19.36.40-4.jpeg</Item>
+        <Item medium="image" caption="img7">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-23-at-19.36.39-2-1.jpeg</Item>
+        <Item medium="image" caption="img8">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-23-at-19.36.39-3-1.jpeg</Item>
+        <Item medium="image" caption="img9">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-23-at-19.36.39-1-1.jpeg</Item>
+        <Item medium="image" caption="img10">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-23-at-19.36.41-3-1.jpeg</Item>
+        <Item medium="image" caption="img11">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-23-at-19.36.41-1-1.jpeg</Item>
+        <Item medium="image" caption="img12">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-23-at-19.36.41-4.jpeg</Item>
+        <Item medium="image" caption="img13">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-23-at-19.36.40-2-1.jpeg</Item>
+        <Item medium="image" caption="img14">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-23-at-19.36.41-2-1.jpeg</Item>
+        <Item medium="image" caption="img15">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-23-at-19.36.42-1.jpeg</Item>
+        <Item medium="image" caption="img16">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-23-at-19.36.40-1-1.jpeg</Item>
+        <Item medium="image" caption="img17">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-23-at-19.36.39-4-1.jpeg</Item>
+        <Item medium="image" caption="img18">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-23-at-19.36.39-5.jpeg</Item>
+      </Media>
+      <Details>
+        <UsageType>Residential</UsageType>
+        <PropertyType>Residential / Apartment</PropertyType>
+        <Description><![CDATA[LINDO APARTAMENTO TÉRREO COM QUINTAL AMPLO, REFORMADO E DIFERENCIADO NO CONDOMÍNIO TOP LIFE MALLORCA – SÃO DIOGO – SERRA -ES Se você procura espaço, conforto e exclusividade, este apartamento é uma excelente oportunidade! Características do imóvel: sol da manhã!! – 2 quartos mais 1 quarto de escritório; – 2 banheiros; – Cozinha totalmente ampliada, ampla e espaçosa com área de serviço separada; – Super quintal privativo, grande e com área verde; – Apartamento todo reformado; – Piso em porcelanato; – Rebaixamento em gesso; – Ambientes amplos e bem distribuídos. Condomínio com lazer completo: – Piscina; – Salão de festas; – Churrasqueira; – Portaria 24 horas. Um apartamento realmente diferenciado! Térreo, com um quintal enorme, muito espaço e uma área verde que proporciona conforto e qualidade de vida. Uma oportunidade para quem deseja morar com a sensação de ter uma casa, mas com a segurança e a comodidade de um condomínio! RM.]]></Description>
+        <ListPrice currency="BRL">630000</ListPrice>
+        <LivingArea unit="square metres">100</LivingArea>
+        <Bedrooms>2</Bedrooms>
+        <Bathrooms>2</Bathrooms>
+      </Details>
+      <Location displayAddress="Neighborhood">
+        <Country abbreviation="BR">Brasil</Country>
+        <State abbreviation="ES"><![CDATA[Espirito Santo]]></State>
+        <City><![CDATA[Serra]]></City>
+        <Neighborhood><![CDATA[São Diogo I]]></Neighborhood>
+        <PostalCode>29160-000</PostalCode>
+      </Location>
+      <ContactInfo>
+        <Name>Casa Imobiliaria ES</Name>
+        <Email>contato@casaimobiliariaes.com.br</Email>
+        <Website>https://casaimobiliariaes.com.br</Website>
+        <Telephone>(27) 3070-4717</Telephone>
+      </ContactInfo>
+    </Listing>
+    <Listing>
+      <ListingID>LE-33007</ListingID>
+      <Title><![CDATA[Casa em Laranjeiras ideal para Residência ou investimento Comercial - LE]]></Title>
+      <TransactionType>For Sale</TransactionType>
+      <PublicationType>STANDARD</PublicationType>
+      <DetailViewUrl>https://casaimobiliariaes.com.br/ad/casa-em-laranjeiras-ideal-para-residencia-ou-investimento-comercial-2/</DetailViewUrl>
+      <Media>
+        <Item medium="image" caption="img1" primary="true">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-09-15-at-15.09.10-2.jpeg</Item>
+        <Item medium="image" caption="img2">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-09-15-at-15.09.08-3.jpeg</Item>
+        <Item medium="image" caption="img3">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-09-15-at-15.09.07-1.jpeg</Item>
+        <Item medium="image" caption="img4">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-09-15-at-15.09.08-1.jpeg</Item>
+        <Item medium="image" caption="img5">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-09-15-at-15.09.08-2.jpeg</Item>
+        <Item medium="image" caption="img6">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-09-15-at-15.09.07-2.jpeg</Item>
+        <Item medium="image" caption="img7">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-09-15-at-15.09.06-2.jpeg</Item>
+        <Item medium="image" caption="img8">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-09-15-at-15.09.06-3.jpeg</Item>
+        <Item medium="image" caption="img9">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-09-15-at-15.09.06-4.jpeg</Item>
+        <Item medium="image" caption="img10">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-09-15-at-15.09.06.jpeg</Item>
+        <Item medium="image" caption="img11">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-09-15-at-15.09.07.jpeg</Item>
+        <Item medium="image" caption="img12">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-09-15-at-15.09.08-4.jpeg</Item>
+        <Item medium="image" caption="img13">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-09-15-at-15.09.08.jpeg</Item>
+        <Item medium="image" caption="img14">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-09-15-at-15.09.09-1.jpeg</Item>
+        <Item medium="image" caption="img15">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-09-15-at-15.09.09-3.jpeg</Item>
+        <Item medium="image" caption="img16">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-09-15-at-15.09.09.jpeg</Item>
+        <Item medium="image" caption="img17">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-09-15-at-15.09.09-2.jpeg</Item>
+      </Media>
+      <Details>
+        <UsageType>Residential</UsageType>
+        <PropertyType>Residential / Home</PropertyType>
+        <Description><![CDATA[Ótima Oportunidade no Parque Residencial Laranjeiras! Área Total do lote: 292,27m² Área construída casa 80m² 05 quartos | 04 banheiros | local tranquilo. Destaque do imóvel: Essa casa funcionava um Lar de idoso, é bem ampla e arejada, ideias para moradias ou para fins comerciais, ambientes amplose bem iluminados. Sol intermediário. Localização estratégica, bem próximo a Avenida Central de Laranjeiras. Térreo: 05 quartos sendo 05 suítes sala espaçosa, cozinha, varanda, 03 banheiros. Segundo pavimento: 02 quartos, 01 banheiro, cozinha, varanda ampla e lavanderia. OBS: Analisa imóvel ou veículo de menor valor como parte do pagamento. RM.]]></Description>
+        <ListPrice currency="BRL">1450000</ListPrice>
+        <LivingArea unit="square metres">29227</LivingArea>
+        <Bedrooms>5</Bedrooms>
+        <Bathrooms>3</Bathrooms>
+      </Details>
+      <Location displayAddress="Neighborhood">
+        <Country abbreviation="BR">Brasil</Country>
+        <State abbreviation="ES"><![CDATA[Espirito Santo]]></State>
+        <City><![CDATA[Serra]]></City>
+        <Neighborhood><![CDATA[Parque Residencial Laranjeiras]]></Neighborhood>
+        <PostalCode>29160-000</PostalCode>
+      </Location>
+      <ContactInfo>
+        <Name>Casa Imobiliaria ES</Name>
+        <Email>contato@casaimobiliariaes.com.br</Email>
+        <Website>https://casaimobiliariaes.com.br</Website>
+        <Telephone>(27) 3070-4717</Telephone>
+      </ContactInfo>
+    </Listing>
+    <Listing>
+      <ListingID>LE-32984</ListingID>
+      <Title><![CDATA[Apartamento 3Q reformado no Ilha de Vitória Lazer completo! - LE]]></Title>
+      <TransactionType>For Sale</TransactionType>
+      <PublicationType>STANDARD</PublicationType>
+      <DetailViewUrl>https://casaimobiliariaes.com.br/ad/apartamento-3q-reformado-no-ilha-de-vitoria-lazer-completo/</DetailViewUrl>
+      <Media>
+        <Item medium="image" caption="img1" primary="true">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-21-at-10.09.28-1-1.jpeg</Item>
+        <Item medium="image" caption="img2">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-21-at-10.09.27-2-1.jpeg</Item>
+        <Item medium="image" caption="img3">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-21-at-10.09.27-4.jpeg</Item>
+        <Item medium="image" caption="img4">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-21-at-10.09.28-2.jpeg</Item>
+        <Item medium="image" caption="img5">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-21-at-10.09.29.jpeg</Item>
+        <Item medium="image" caption="img6">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-21-at-10.09.30-1.jpeg</Item>
+        <Item medium="image" caption="img7">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-21-at-10.09.34-1-1.jpeg</Item>
+        <Item medium="image" caption="img8">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-21-at-10.09.35-1.jpeg</Item>
+        <Item medium="image" caption="img9">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-21-at-10.09.32-1-1.jpeg</Item>
+        <Item medium="image" caption="img10">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-21-at-10.09.31-1-1.jpeg</Item>
+        <Item medium="image" caption="img11">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-21-at-10.09.33-2.jpeg</Item>
+        <Item medium="image" caption="img12">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-21-at-10.09.32-2.jpeg</Item>
+        <Item medium="image" caption="img13">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-21-at-10.09.33-1-1.jpeg</Item>
+        <Item medium="image" caption="img14">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-21-at-10.09.31-2.jpeg</Item>
+        <Item medium="image" caption="img15">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-13-at-10.09.01-1-2.jpeg</Item>
+        <Item medium="image" caption="img16">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-13-at-10.09.01-7.jpeg</Item>
+        <Item medium="image" caption="img17">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-13-at-10.09.03-1-7.jpeg</Item>
+      </Media>
+      <Details>
+        <UsageType>Residential</UsageType>
+        <PropertyType>Residential / Apartment</PropertyType>
+        <Description><![CDATA[LINDO APARTAMENTO REFORMADO À VENDA – ILHA DE VITÓRIA | COLINA DE LARANJEIRAS Excelente oportunidade! Lindo apartamento totalmente reformado. Características do imóvel: &#8211; 3 quartos; &#8211; Andar alto; &#8211; Sol da manhã; &#8211; Super bem ventilado; &#8211; Piso em porcelanato; &#8211; Banheiro reformado; &#8211; Armários planejados; &#8211; Varanda com fechamento em vidro; &#8211; Rebaixamento em gesso; &#8211; Iluminação planejada; &#8211; 1 vaga de garagem. Condomínio com lazer completo: &#8211; Piscina; &#8211; Salão de festas; &#8211; Churrasqueira; &#8211; Academia; &#8211; Playground; &#8211; Quadra poliesportiva; &#8211; Sala de jogos; &#8211; Sauna; &#8211; Brinquedoteca; &#8211; Portaria 24 horas. Um apartamento moderno, aconchegante e pronto para morar, ideal para quem busca conforto, segurança e qualidade de vida em uma excelente localização! RM.]]></Description>
+        <ListPrice currency="BRL">450000</ListPrice>
+        <LivingArea unit="square metres">70</LivingArea>
+        <Bedrooms>3</Bedrooms>
+        <Bathrooms>1</Bathrooms>
+        <Garage type="Parking Space">1</Garage>
+      </Details>
+      <Location displayAddress="Neighborhood">
+        <Country abbreviation="BR">Brasil</Country>
+        <State abbreviation="ES"><![CDATA[Espirito Santo]]></State>
+        <City><![CDATA[Serra]]></City>
+        <Neighborhood><![CDATA[Colina de Laranjeiras]]></Neighborhood>
+        <PostalCode>29160-000</PostalCode>
+      </Location>
+      <ContactInfo>
+        <Name>Casa Imobiliaria ES</Name>
+        <Email>contato@casaimobiliariaes.com.br</Email>
+        <Website>https://casaimobiliariaes.com.br</Website>
+        <Telephone>(27) 3070-4717</Telephone>
+      </ContactInfo>
+    </Listing>
+    <Listing>
+      <ListingID>LE-32861</ListingID>
+      <Title><![CDATA[Linda Casa Duplex a 200m da Praia de Manguinhos! - LE]]></Title>
+      <TransactionType>For Sale</TransactionType>
+      <PublicationType>STANDARD</PublicationType>
+      <DetailViewUrl>https://casaimobiliariaes.com.br/ad/linda-casa-duplex-a-200m-da-praia-de-manguinhos-2/</DetailViewUrl>
+      <Media>
+        <Item medium="image" caption="img1" primary="true">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-01-at-16.53.46-1.jpeg</Item>
+        <Item medium="image" caption="img2">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-11-12-at-20.00.08.jpeg</Item>
+        <Item medium="image" caption="img3">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-11-12-at-19.35.41.jpeg</Item>
+        <Item medium="image" caption="img4">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-11-12-at-19.35.40-1.jpeg</Item>
+        <Item medium="image" caption="img5">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-11-12-at-19.35.41-1.jpeg</Item>
+        <Item medium="image" caption="img6">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-11-12-at-19.35.38-1.jpeg</Item>
+        <Item medium="image" caption="img7">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-11-12-at-19.35.37-3.jpeg</Item>
+        <Item medium="image" caption="img8">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-11-12-at-19.35.37-2-1.jpeg</Item>
+        <Item medium="image" caption="img9">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-11-12-at-19.35.38-3.jpeg</Item>
+        <Item medium="image" caption="img10">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-11-12-at-19.35.38.jpeg</Item>
+        <Item medium="image" caption="img11">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-11-12-at-19.35.39.jpeg</Item>
+        <Item medium="image" caption="img12">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-11-12-at-19.35.38-2.jpeg</Item>
+        <Item medium="image" caption="img13">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-11-12-at-19.35.39-1.jpeg</Item>
+        <Item medium="image" caption="img14">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-11-12-at-19.35.39-2.jpeg</Item>
+      </Media>
+      <Details>
+        <UsageType>Residential</UsageType>
+        <PropertyType>Residential / Home</PropertyType>
+        <Description><![CDATA[MARAVILHOSA CASA A 200 METROS DA PRAIA – MANGUINHOS Excelente oportunidade! Linda casa em uma das melhores localizações de Manguinhos, a apenas 200 metros da praia, em uma região privilegiada. O imóvel possui 300 m² de área construída, em um terreno de 420 m², com excelente iluminação natural, recebendo 100% do sol da manhã. Características do imóvel: – 04 quartos, sendo 01 suíte; – Ampla sala; – Cozinha espaçosa; – Área de serviço; – Quarto e banheiro no térreo, projetados para atender pessoas com necessidades especiais; – Pé-direito alto; – Ambientes muito ventilados; – Acabamentos em madeira nobre Peroba-Mica; – Garagem para mais de 06 veículos; – Cerca elétrica e câmeras de segurança. Diferenciais: Casa projetada por arquitetos e engenheiros de primeira linha, com excelente projeto arquitetônico, conforto e funcionalidade. Existe a opção de venda com os móveis, em sua maioria da Tok Stok. Documentação em dia, apta para financiamento bancário. Construção concluída em janeiro de 2006. Uma casa especial, que reúne localização privilegiada, conforto, segurança e proximidade com o mar! CEP: 29173-037 RM/JBL.]]></Description>
+        <ListPrice currency="BRL">2400000</ListPrice>
+        <LivingArea unit="square metres">420</LivingArea>
+        <Bedrooms>4</Bedrooms>
+        <Bathrooms>2</Bathrooms>
+      </Details>
+      <Location displayAddress="Neighborhood">
+        <Country abbreviation="BR">Brasil</Country>
+        <State abbreviation="ES"><![CDATA[Espirito Santo]]></State>
+        <City><![CDATA[Serra]]></City>
+        <Neighborhood><![CDATA[Manguinhos]]></Neighborhood>
+        <PostalCode>29160-000</PostalCode>
+      </Location>
+      <ContactInfo>
+        <Name>Casa Imobiliaria ES</Name>
+        <Email>contato@casaimobiliariaes.com.br</Email>
+        <Website>https://casaimobiliariaes.com.br</Website>
+        <Telephone>(27) 3070-4717</Telephone>
+      </ContactInfo>
+    </Listing>
+    <Listing>
+      <ListingID>LE-32958</ListingID>
+      <Title><![CDATA[Casa Linear em Laranjeiras próxima a Avenida Central - LE]]></Title>
+      <TransactionType>For Sale</TransactionType>
+      <PublicationType>STANDARD</PublicationType>
+      <DetailViewUrl>https://casaimobiliariaes.com.br/ad/casa-linear-em-laranjeiras-proxima-a-avenida-central-2/</DetailViewUrl>
+      <Media>
+        <Item medium="image" caption="img1" primary="true">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-09-18-at-14.35.53.jpeg</Item>
+        <Item medium="image" caption="img2">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-09-18-at-14.35.52-2.jpeg</Item>
+        <Item medium="image" caption="img3">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-09-18-at-14.35.54-1.jpeg</Item>
+        <Item medium="image" caption="img4">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-09-18-at-14.35.54-2.jpeg</Item>
+        <Item medium="image" caption="img5">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-09-18-at-14.35.54-3.jpeg</Item>
+        <Item medium="image" caption="img6">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-09-18-at-14.35.55-2.jpeg</Item>
+        <Item medium="image" caption="img7">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-09-18-at-14.35.56-1-1.jpeg</Item>
+        <Item medium="image" caption="img8">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-09-18-at-14.35.56.jpeg</Item>
+        <Item medium="image" caption="img9">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-09-18-at-14.35.58.jpeg</Item>
+        <Item medium="image" caption="img10">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-09-18-at-14.35.59-1.jpeg</Item>
+        <Item medium="image" caption="img11">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-09-18-at-14.35.59-2.jpeg</Item>
+        <Item medium="image" caption="img12">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-09-18-at-14.35.59.jpeg</Item>
+        <Item medium="image" caption="img13">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-09-18-at-14.36.00-1.jpeg</Item>
+        <Item medium="image" caption="img14">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-09-18-at-14.36.01-2.jpeg</Item>
+        <Item medium="image" caption="img15">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-09-18-at-14.36.01.jpeg</Item>
+        <Item medium="image" caption="img16">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-09-18-at-14.36.02-1.jpeg</Item>
+        <Item medium="image" caption="img17">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-09-18-at-14.36.02.jpeg</Item>
+        <Item medium="image" caption="img18">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-09-18-at-14.36.03-1.jpeg</Item>
+        <Item medium="image" caption="img19">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-09-18-at-14.36.03.jpeg</Item>
+      </Media>
+      <Details>
+        <UsageType>Residential</UsageType>
+        <PropertyType>Residential / Home</PropertyType>
+        <Description><![CDATA[CASA LINEAR À VENDA NO PARQUE RESIDENCIAL LARANJEIRAS – SERRA/ES Excelente oportunidade! Casa linear, de frente para a rua, muito bem localizada, próxima à Avenida Central. Características do imóvel: &#8211; 3 quartos; &#8211; 2 banheiros; &#8211; Cozinha enorme e ampla; &#8211; Sala espaçosa para dois ambientes; &#8211; Varanda; &#8211; Quintal; &#8211; Despensa bem grande; &#8211; Terraço com possibilidade de construir um segundo pavimento, podendo até fazer uma segunda casa. Sol da manhã e excelente ventilação! A cozinha oferece um espaço incrível, com possibilidade de criar uma linda área gourmet para receber familiares e amigos. Um imóvel amplo, com grande potencial de ampliação e excelente localização! 📍 Parque Residencial Laranjeiras, próximo à Avenida Central. Entre em contato e agende sua visita! RM.]]></Description>
+        <ListPrice currency="BRL">950000</ListPrice>
+        <LivingArea unit="square metres">265</LivingArea>
+        <Bedrooms>3</Bedrooms>
+        <Bathrooms>2</Bathrooms>
+        <Garage type="Parking Space">2</Garage>
+      </Details>
+      <Location displayAddress="Neighborhood">
+        <Country abbreviation="BR">Brasil</Country>
+        <State abbreviation="ES"><![CDATA[Espirito Santo]]></State>
+        <City><![CDATA[Serra]]></City>
+        <Neighborhood><![CDATA[Parque Residencial Laranjeiras]]></Neighborhood>
+        <PostalCode>29160-000</PostalCode>
+      </Location>
+      <ContactInfo>
+        <Name>Casa Imobiliaria ES</Name>
+        <Email>contato@casaimobiliariaes.com.br</Email>
+        <Website>https://casaimobiliariaes.com.br</Website>
+        <Telephone>(27) 3070-4717</Telephone>
+      </ContactInfo>
+    </Listing>
+    <Listing>
+      <ListingID>LE-32934</ListingID>
+      <Title><![CDATA[Apartamento à venda Térreo 3 quartos suíte canadense em Morada! - LE]]></Title>
+      <TransactionType>For Sale</TransactionType>
+      <PublicationType>STANDARD</PublicationType>
+      <DetailViewUrl>https://casaimobiliariaes.com.br/ad/apartamento-a-venda-terreo-3-quartos-suite-canadense-em-morada/</DetailViewUrl>
+      <Media>
+        <Item medium="image" caption="img1" primary="true">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-16-at-14.28.22-1.jpeg</Item>
+        <Item medium="image" caption="img2">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-16-at-14.17.23-5.jpeg</Item>
+        <Item medium="image" caption="img3">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-16-at-14.17.23-1-1.jpeg</Item>
+        <Item medium="image" caption="img4">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-16-at-14.17.23-2-1.jpeg</Item>
+        <Item medium="image" caption="img5">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-16-at-14.17.22-1-1.jpeg</Item>
+        <Item medium="image" caption="img6">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-16-at-14.17.22-7.jpeg</Item>
+        <Item medium="image" caption="img7">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-16-at-14.17.22-2-1.jpeg</Item>
+        <Item medium="image" caption="img8">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-16-at-14.33.36-1.jpeg</Item>
+        <Item medium="image" caption="img9">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-16-at-14.17.22-3-1.jpeg</Item>
+        <Item medium="image" caption="img10">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-16-at-14.17.23-4-1.jpeg</Item>
+        <Item medium="image" caption="img11">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-16-at-14.17.24-2.jpeg</Item>
+        <Item medium="image" caption="img12">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-09-24-at-14.53.20.jpeg</Item>
+        <Item medium="image" caption="img13">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-16-at-14.17.23-3-1.jpeg</Item>
+        <Item medium="image" caption="img14">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-16-at-14.17.24-1-1.jpeg</Item>
+        <Item medium="image" caption="img15">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-16-at-14.17.25-1-1.jpeg</Item>
+        <Item medium="image" caption="img16">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-16-at-14.17.25-2.jpeg</Item>
+      </Media>
+      <Details>
+        <UsageType>Residential</UsageType>
+        <PropertyType>Residential / Apartment</PropertyType>
+        <Description><![CDATA[Apartamento Térreo à venda no Condomínio Mestre Álvaro em Morada de Laranjeiras – Serra – ES – 03 quartos sendo 01 suíte canadense; – 76m² – Sol da Manhã; – Piso porcelanato, – Fechamento de varanda; – Sala ampla; – Armários na cozinha. – Lazer com piscina, quadra, salão de festas com churrasqueira e portaria 24hs. RM.]]></Description>
+        <ListPrice currency="BRL">440000</ListPrice>
+        <LivingArea unit="square metres">76</LivingArea>
+        <Bedrooms>3</Bedrooms>
+        <Bathrooms>1</Bathrooms>
+      </Details>
+      <Location displayAddress="Neighborhood">
+        <Country abbreviation="BR">Brasil</Country>
+        <State abbreviation="ES"><![CDATA[Espirito Santo]]></State>
+        <City><![CDATA[Serra]]></City>
+        <Neighborhood><![CDATA[Morada de Laranjeiras]]></Neighborhood>
+        <PostalCode>29160-000</PostalCode>
+      </Location>
+      <ContactInfo>
+        <Name>Casa Imobiliaria ES</Name>
+        <Email>contato@casaimobiliariaes.com.br</Email>
+        <Website>https://casaimobiliariaes.com.br</Website>
+        <Telephone>(27) 3070-4717</Telephone>
+      </ContactInfo>
+    </Listing>
+    <Listing>
+      <ListingID>LE-32906</ListingID>
+      <Title><![CDATA[Casa Duplex vista mar à venda em Manguinhos - LE]]></Title>
+      <TransactionType>For Sale</TransactionType>
+      <PublicationType>STANDARD</PublicationType>
+      <DetailViewUrl>https://casaimobiliariaes.com.br/ad/casa-duplex-vista-mar-a-venda-em-manguinhos-2/</DetailViewUrl>
+      <Media>
+        <Item medium="image" caption="img1" primary="true">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-11-11-at-19.06.34-1.jpeg</Item>
+        <Item medium="image" caption="img2">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-11-11-at-19.06.34-2.jpeg</Item>
+        <Item medium="image" caption="img3">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-11-11-at-19.06.37-1.jpeg</Item>
+        <Item medium="image" caption="img4">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-11-11-at-19.07.01.jpeg</Item>
+        <Item medium="image" caption="img5">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-11-11-at-19.06.39-2.jpeg</Item>
+        <Item medium="image" caption="img6">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-11-11-at-19.06.39.jpeg</Item>
+        <Item medium="image" caption="img7">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-11-11-at-19.06.40-2.jpeg</Item>
+        <Item medium="image" caption="img8">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-11-11-at-19.06.40.jpeg</Item>
+        <Item medium="image" caption="img9">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-11-11-at-19.06.42.jpeg</Item>
+        <Item medium="image" caption="img10">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-11-11-at-19.06.44-1.jpeg</Item>
+        <Item medium="image" caption="img11">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-11-11-at-19.06.44-2.jpeg</Item>
+        <Item medium="image" caption="img12">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-11-11-at-19.06.44.jpeg</Item>
+        <Item medium="image" caption="img13">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-11-11-at-19.06.45.jpeg</Item>
+        <Item medium="image" caption="img14">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-11-11-at-19.06.51-4.jpeg</Item>
+        <Item medium="image" caption="img15">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-11-11-at-19.06.52-2.jpeg</Item>
+        <Item medium="image" caption="img16">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-11-11-at-19.06.53-1.jpeg</Item>
+        <Item medium="image" caption="img17">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-11-11-at-19.07.03.jpeg</Item>
+        <Item medium="image" caption="img18">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-11-11-at-19.07.06-1.jpeg</Item>
+      </Media>
+      <Details>
+        <UsageType>Residential</UsageType>
+        <PropertyType>Residential / Home</PropertyType>
+        <Description><![CDATA[Excelente Casa Duplex Vista Mar em Manguinhos !! Imóvel com terreno de 420 m² e área construída de 375 m², oferecendo amplo espaço e conforto. A casa conta com: – 07 quartos, sendo 01 suíte; – 03 banheiros; – 02 cozinhas; – 01 sala; – 04 varandas; – Edícula contendo : Quarto, banheiro, cozinha e área de serviço, totalmente independente. – Linda e ampla área gourmet na parte dos fundos; – Garagem com capacidade para 04 carros. Um imóvel espaçoso, ideal para quem busca conforto, praticidade e ambientes amplos para toda a família! CEP : 29173-037 RM/JBL.]]></Description>
+        <ListPrice currency="BRL">1460000</ListPrice>
+        <LivingArea unit="square metres">420</LivingArea>
+        <Bedrooms>7</Bedrooms>
+        <Bathrooms>3</Bathrooms>
+      </Details>
+      <Location displayAddress="Neighborhood">
+        <Country abbreviation="BR">Brasil</Country>
+        <State abbreviation="ES"><![CDATA[Espirito Santo]]></State>
+        <City><![CDATA[Serra]]></City>
+        <Neighborhood><![CDATA[Manguinhos]]></Neighborhood>
+        <PostalCode>29160-000</PostalCode>
+      </Location>
+      <ContactInfo>
+        <Name>Casa Imobiliaria ES</Name>
+        <Email>contato@casaimobiliariaes.com.br</Email>
+        <Website>https://casaimobiliariaes.com.br</Website>
+        <Telephone>(27) 3070-4717</Telephone>
+      </ContactInfo>
+    </Listing>
+    <Listing>
+      <ListingID>LE-32881</ListingID>
+      <Title><![CDATA[LINDO PORTEIRA FECHADA Cond. Tropical Vivenda &#8211; 2Q Reformado - LE]]></Title>
+      <TransactionType>For Sale</TransactionType>
+      <PublicationType>STANDARD</PublicationType>
+      <DetailViewUrl>https://casaimobiliariaes.com.br/ad/lindo-porteira-fechada-cond-tropical-vivenda-2q-reformado/</DetailViewUrl>
+      <Media>
+        <Item medium="image" caption="img1" primary="true">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-10-08-at-16.47.25.jpeg</Item>
+        <Item medium="image" caption="img2">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-10-30-at-15.04.27-1.jpeg</Item>
+        <Item medium="image" caption="img3">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-10-08-at-16.47.24.jpeg</Item>
+        <Item medium="image" caption="img4">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-10-30-at-15.04.28.jpeg</Item>
+        <Item medium="image" caption="img5">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-10-30-at-15.04.28-1.jpeg</Item>
+        <Item medium="image" caption="img6">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-10-30-at-15.04.27.jpeg</Item>
+        <Item medium="image" caption="img7">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-10-08-at-16.47.25-1.jpeg</Item>
+        <Item medium="image" caption="img8">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-10-08-at-16.47.26-1.jpeg</Item>
+        <Item medium="image" caption="img9">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-10-30-at-15.04.28-2.jpeg</Item>
+        <Item medium="image" caption="img10">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-10-08-at-16.48.16-2.jpeg</Item>
+        <Item medium="image" caption="img11">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-10-08-at-16.48.16-1.jpeg</Item>
+        <Item medium="image" caption="img12">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-10-08-at-16.48.15.jpeg</Item>
+        <Item medium="image" caption="img13">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-10-08-at-16.48.16.jpeg</Item>
+      </Media>
+      <Details>
+        <UsageType>Residential</UsageType>
+        <PropertyType>Residential / Apartment</PropertyType>
+        <Description><![CDATA[Lindo apartamento à venda PORTEIRA FECHADA no Condomínio Tropical Vivenda em Jardim Tropical – Serra – ES 02 quartos reformado Porcelanato 70X70 Fechamento de varanda Frente e vista livre Elevador Painel ripado, marcenaria nova (a instalar), fogão cooktop novo, bancadas em granito, cortinas novas instaladas, mesa, sofá, tudo novo e de bom gosto, pronto para morar!! Lazer com piscina, salão de festas, churrasqueira, quadra, mini mercado. Oportunidade pra quem procura um imóvel pronto para morar! RM / AL]]></Description>
+        <ListPrice currency="BRL">337000</ListPrice>
+        <LivingArea unit="square metres">50</LivingArea>
+        <Bedrooms>2</Bedrooms>
+        <Bathrooms>1</Bathrooms>
+        <Garage type="Parking Space">1</Garage>
+      </Details>
+      <Location displayAddress="Neighborhood">
+        <Country abbreviation="BR">Brasil</Country>
+        <State abbreviation="ES"><![CDATA[Espirito Santo]]></State>
+        <City><![CDATA[Serra]]></City>
+        <Neighborhood><![CDATA[Jardim Tropical]]></Neighborhood>
+        <PostalCode>29160-000</PostalCode>
+      </Location>
+      <ContactInfo>
+        <Name>Casa Imobiliaria ES</Name>
+        <Email>contato@casaimobiliariaes.com.br</Email>
+        <Website>https://casaimobiliariaes.com.br</Website>
+        <Telephone>(27) 3070-4717</Telephone>
+      </ContactInfo>
+    </Listing>
+    <Listing>
+      <ListingID>LE-32836</ListingID>
+      <Title><![CDATA[Apartamento amplo à venda em Jardim da Penha &#8211; Excelente localização! - LE]]></Title>
+      <TransactionType>For Sale</TransactionType>
+      <PublicationType>STANDARD</PublicationType>
+      <DetailViewUrl>https://casaimobiliariaes.com.br/ad/apartamento-amplo-a-venda-em-jardim-da-penha-excelente-localizacao/</DetailViewUrl>
+      <Media>
+        <Item medium="image" caption="img1" primary="true">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-03-at-09.53.44-2.jpeg</Item>
+        <Item medium="image" caption="img2">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-03-at-10.02.54-1.jpeg</Item>
+        <Item medium="image" caption="img3">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-02-at-18.18.36-1-1.jpeg</Item>
+        <Item medium="image" caption="img4">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-03-at-10.02.55-1-1.jpeg</Item>
+        <Item medium="image" caption="img5">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-03-at-10.02.55-2.jpeg</Item>
+        <Item medium="image" caption="img6">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-03-at-09.56.29-1.jpeg</Item>
+        <Item medium="image" caption="img7">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-02-at-18.18.36-3-1.jpeg</Item>
+        <Item medium="image" caption="img8">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-02-at-18.18.36-2-1.jpeg</Item>
+        <Item medium="image" caption="img9">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-03-at-09.53.45-1.jpeg</Item>
+        <Item medium="image" caption="img10">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-03-at-09.53.44-1-1.jpeg</Item>
+      </Media>
+      <Details>
+        <UsageType>Residential</UsageType>
+        <PropertyType>Residential / Apartment</PropertyType>
+        <Description><![CDATA[APARTAMENTO AMPLO À VENDA EM JARDIM DA PENHA &#8211; Próximo a praça dp BH. Excelente oportunidade em uma das melhores localizações de Jardim da Penha! Apartamento grande, com 95 m², muito bem distribuído, espaçoso e bem ventilado, ideal para quem busca conforto e praticidade. Características do imóvel: – 03 quartos – 1 banheiro – Cozinha ampla – Área de serviço totalmente separada – Ambientes espaçosos e bem ventilados – 1 vaga de garagem – Terceiro andar (acesso por escadas 2 lances) – 95 m² – Varanda – Localização privilegiada em Jardim da Penha, próximo a comércios, serviços e facilidades do bairro. Entre em contato e agende sua visita! CEP: 29050-420 RM.]]></Description>
+        <ListPrice currency="BRL">700000</ListPrice>
+        <LivingArea unit="square metres">95</LivingArea>
+        <Bedrooms>3</Bedrooms>
+        <Bathrooms>1</Bathrooms>
+        <Garage type="Parking Space">1</Garage>
+      </Details>
+      <Location displayAddress="Neighborhood">
+        <Country abbreviation="BR">Brasil</Country>
+        <State abbreviation="ES"><![CDATA[Espirito Santo]]></State>
+        <City><![CDATA[Vitória]]></City>
+        <Neighborhood><![CDATA[Jardim da Penha]]></Neighborhood>
+        <PostalCode>29160-000</PostalCode>
+      </Location>
+      <ContactInfo>
+        <Name>Casa Imobiliaria ES</Name>
+        <Email>contato@casaimobiliariaes.com.br</Email>
+        <Website>https://casaimobiliariaes.com.br</Website>
+        <Telephone>(27) 3070-4717</Telephone>
+      </ContactInfo>
+    </Listing>
+    <Listing>
+      <ListingID>LE-32823</ListingID>
+      <Title><![CDATA[Oportunidade! Apartamento Kitnet em Jardim Jardim Camburi - LE]]></Title>
+      <TransactionType>For Sale</TransactionType>
+      <PublicationType>STANDARD</PublicationType>
+      <DetailViewUrl>https://casaimobiliariaes.com.br/ad/oportunidade-apartamento-kitnet-em-jardim-jardim-camburi/</DetailViewUrl>
+      <Media>
+        <Item medium="image" caption="img1" primary="true">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-04-at-07.03.09-2-1.jpeg</Item>
+        <Item medium="image" caption="img2">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-04-at-07.03.09-1-1.jpeg</Item>
+        <Item medium="image" caption="img3">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-04-at-07.03.09-5.jpeg</Item>
+        <Item medium="image" caption="img4">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-04-at-07.03.10-1-1.jpeg</Item>
+        <Item medium="image" caption="img5">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-04-at-07.03.09-3-1.jpeg</Item>
+        <Item medium="image" caption="img6">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-04-at-07.03.09-4-1.jpeg</Item>
+        <Item medium="image" caption="img7">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-04-at-07.03.10-2.jpeg</Item>
+        <Item medium="image" caption="img8">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-04-at-07.03.08-1-1.jpeg</Item>
+        <Item medium="image" caption="img9">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-04-at-07.03.08-2-1.jpeg</Item>
+        <Item medium="image" caption="img10">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-04-at-07.03.08-3-1.jpeg</Item>
+      </Media>
+      <Details>
+        <UsageType>Residential</UsageType>
+        <PropertyType>Residential / Apartment</PropertyType>
+        <Description><![CDATA[KITNET À VENDA EM JARDIM CAMBURI – EXCELENTE OPORTUNIDADE! Ótima oportunidade para morar ou investir em Jardim Camburi! Imóvel localizado em rua super tranquila, em condomínio residencial, familiar e muito agradável. Características do imóvel: – 1 quarto – 1 sala – 1 cozinha – 1 banheiro – Varanda de frente para a rua – Sol da manhã – Super bem ventilado – 1 vaga de garagem coberta Localização privilegiada: Próximo ao Cartório de Jardim Camburi e ao Shopping Plaza, com fácil acesso a comércios e serviços. Valores: R$ 232.000,00 para pagamento à vista. R$ 250.000,00 caso envolva carro ou moto como parte do pagamento. Condomínio: R$ 150,00. ⚠️ Atenção: imóvel não aceita financiamento. Venda somente à vista. Entre em contato para mais informações e agende uma visita! RM.]]></Description>
+        <ListPrice currency="BRL">232000</ListPrice>
+        <LivingArea unit="square metres">39</LivingArea>
+        <Bedrooms>1</Bedrooms>
+        <Bathrooms>1</Bathrooms>
+        <Garage type="Parking Space">1</Garage>
+      </Details>
+      <Location displayAddress="Neighborhood">
+        <Country abbreviation="BR">Brasil</Country>
+        <State abbreviation="ES"><![CDATA[Espirito Santo]]></State>
+        <City><![CDATA[Vitória]]></City>
+        <Neighborhood><![CDATA[Jardim Camburi]]></Neighborhood>
+        <PostalCode>29160-000</PostalCode>
+      </Location>
+      <ContactInfo>
+        <Name>Casa Imobiliaria ES</Name>
+        <Email>contato@casaimobiliariaes.com.br</Email>
+        <Website>https://casaimobiliariaes.com.br</Website>
+        <Telephone>(27) 3070-4717</Telephone>
+      </ContactInfo>
+    </Listing>
+    <Listing>
+      <ListingID>LE-32809</ListingID>
+      <Title><![CDATA[Apartamento TÉRREO 3Q sol da manhã &#8211; Lazer Completo! - LE]]></Title>
+      <TransactionType>For Sale</TransactionType>
+      <PublicationType>STANDARD</PublicationType>
+      <DetailViewUrl>https://casaimobiliariaes.com.br/ad/apartamento-terreo-3q-sol-da-manha-lazer-completo/</DetailViewUrl>
+      <Media>
+        <Item medium="image" caption="img1" primary="true">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-11-14-at-15.40.31-3-1.jpeg</Item>
+        <Item medium="image" caption="img2">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-11-14-at-15.40.31-5.jpeg</Item>
+        <Item medium="image" caption="img3">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-11-14-at-15.40.31-2-1.jpeg</Item>
+        <Item medium="image" caption="img4">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-11-14-at-15.40.31-1-1.jpeg</Item>
+        <Item medium="image" caption="img5">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-11-14-at-15.40.31-4-1.jpeg</Item>
+        <Item medium="image" caption="img6">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-11-14-at-15.40.30-1-1.jpeg</Item>
+        <Item medium="image" caption="img7">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-11-14-at-15.40.30-5.jpeg</Item>
+        <Item medium="image" caption="img8">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-11-14-at-15.40.30-2-1.jpeg</Item>
+        <Item medium="image" caption="img9">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-11-14-at-15.40.30-3-1.jpeg</Item>
+        <Item medium="image" caption="img10">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-11-14-at-15.40.29-1.jpeg</Item>
+        <Item medium="image" caption="img11">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-11-14-at-15.40.30-4-1.jpeg</Item>
+        <Item medium="image" caption="img12">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-13-at-10.09.00-2-4.jpeg</Item>
+        <Item medium="image" caption="img13">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-13-at-10.09.01-6.jpeg</Item>
+        <Item medium="image" caption="img14">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-13-at-10.09.02-1-5.jpeg</Item>
+        <Item medium="image" caption="img15">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-13-at-10.09.02-6.jpeg</Item>
+        <Item medium="image" caption="img16">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-13-at-10.09.03-1-6.jpeg</Item>
+        <Item medium="image" caption="img17">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-13-at-10.09.04-2-3.jpeg</Item>
+        <Item medium="image" caption="img18">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-13-at-10.09.04-3.jpeg</Item>
+        <Item medium="image" caption="img19">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-13-at-10.09.05-1.jpeg</Item>
+        <Item medium="image" caption="img20">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-13-at-10.09.05-2.jpeg</Item>
+      </Media>
+      <Details>
+        <UsageType>Residential</UsageType>
+        <PropertyType>Residential / Apartment</PropertyType>
+        <Description><![CDATA[APARTAMENTO TÉRREO À VENDA – ILHA DE VITÓRIA | COLINA DE LARANJEIRAS – SERRA/ES Excelente oportunidade para você que busca conforto, praticidade e lazer completo para toda a família! Apartamento térreo, sol da manhã, muito bem ventilado e com ótima distribuição dos ambientes. Características do imóvel: – 3 quartos; – 1 banheiro; – Cozinha com espaço adicional, possibilitando a criação de uma lavanderia separada; – Piso laminado; – Rebaixamento em gesso; – Apartamento térreo; – Sol da manhã; – Ambiente bem ventilado. Condomínio com lazer completo: – Piscina; – Churrasqueira; – Salões de festas; – Brinquedoteca; – Sala de jogos; – Sauna; – Portaria 24 horas. Um condomínio pensado para proporcionar conforto, segurança e diversão para toda a família! RM.]]></Description>
+        <ListPrice currency="BRL">450000</ListPrice>
+        <LivingArea unit="square metres">70</LivingArea>
+        <Bedrooms>3</Bedrooms>
+        <Bathrooms>1</Bathrooms>
+        <Garage type="Parking Space">1</Garage>
+      </Details>
+      <Location displayAddress="Neighborhood">
+        <Country abbreviation="BR">Brasil</Country>
+        <State abbreviation="ES"><![CDATA[Espirito Santo]]></State>
+        <City><![CDATA[Serra]]></City>
+        <Neighborhood><![CDATA[Colina de Laranjeiras]]></Neighborhood>
+        <PostalCode>29160-000</PostalCode>
+      </Location>
+      <ContactInfo>
+        <Name>Casa Imobiliaria ES</Name>
+        <Email>contato@casaimobiliariaes.com.br</Email>
+        <Website>https://casaimobiliariaes.com.br</Website>
+        <Telephone>(27) 3070-4717</Telephone>
+      </ContactInfo>
+    </Listing>
     <Listing>
       <ListingID>LE-32718</ListingID>
       <Title><![CDATA[Oportunidade 3quartos à venda no Ilha de Vitória – Lazer Completo - LE]]></Title>
@@ -300,171 +927,6 @@
       </ContactInfo>
     </Listing>
     <Listing>
-      <ListingID>LE-32545</ListingID>
-      <Title><![CDATA[Loja comercial para Locação em André Carlone! - LE]]></Title>
-      <TransactionType>For Sale</TransactionType>
-      <PublicationType>STANDARD</PublicationType>
-      <DetailViewUrl>https://casaimobiliariaes.com.br/ad/loja-comercial-para-locacao-em-andre-carlone-3/</DetailViewUrl>
-      <Media>
-        <Item medium="image" caption="img1" primary="true">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-24-at-06.10.48-3.jpeg</Item>
-        <Item medium="image" caption="img2">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-24-at-06.10.49.jpeg</Item>
-        <Item medium="image" caption="img3">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-24-at-06.10.48-1.jpeg</Item>
-        <Item medium="image" caption="img4">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-24-at-06.10.48-2.jpeg</Item>
-        <Item medium="image" caption="img5">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-24-at-06.10.48.jpeg</Item>
-        <Item medium="image" caption="img6">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-24-at-06.10.49-1.jpeg</Item>
-        <Item medium="image" caption="img7">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-24-at-06.10.49-2.jpeg</Item>
-        <Item medium="image" caption="img8">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-24-at-06.10.49-3.jpeg</Item>
-      </Media>
-      <Details>
-        <UsageType>Residential</UsageType>
-        <PropertyType>Residential / Apartment</PropertyType>
-        <Description><![CDATA[SALA COMERCIAL PARA ALUGAR – 35 m² em André Carlone!! Excelente oportunidade para você que procura um espaço comercial! Sala ampla e espaçosa, com 35 m², 1 banheiro e frente para a rua, proporcionando ótima visibilidade e fácil acesso. Ideal para escritório, consultório ou diversos tipos de atividades comerciais. Entre em contato e agende uma visita! RM/LU.]]></Description>
-        <ListPrice currency="BRL">1300</ListPrice>
-        <LivingArea unit="square metres">35</LivingArea>
-        <Bathrooms>1</Bathrooms>
-      </Details>
-      <Location displayAddress="Neighborhood">
-        <Country abbreviation="BR">Brasil</Country>
-        <State abbreviation="ES"><![CDATA[Espirito Santo]]></State>
-        <City><![CDATA[Serra]]></City>
-        <Neighborhood><![CDATA[André Carloni]]></Neighborhood>
-        <PostalCode>29160-000</PostalCode>
-      </Location>
-      <ContactInfo>
-        <Name>Casa Imobiliaria ES</Name>
-        <Email>contato@casaimobiliariaes.com.br</Email>
-        <Website>https://casaimobiliariaes.com.br</Website>
-        <Telephone>(27) 3070-4717</Telephone>
-      </ContactInfo>
-    </Listing>
-    <Listing>
-      <ListingID>LE-32560</ListingID>
-      <Title><![CDATA[Loja comercial para Locação em André Carlone!! - LE]]></Title>
-      <TransactionType>For Sale</TransactionType>
-      <PublicationType>STANDARD</PublicationType>
-      <DetailViewUrl>https://casaimobiliariaes.com.br/ad/loja-comercial-para-locacao-em-andre-carlone-2/</DetailViewUrl>
-      <Media>
-        <Item medium="image" caption="img1" primary="true">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-24-at-06.10.51-2.jpeg</Item>
-        <Item medium="image" caption="img2">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-24-at-06.10.51-1.jpeg</Item>
-        <Item medium="image" caption="img3">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-24-at-06.10.50.jpeg</Item>
-        <Item medium="image" caption="img4">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-24-at-06.10.50-1.jpeg</Item>
-        <Item medium="image" caption="img5">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-24-at-06.10.50-2.jpeg</Item>
-        <Item medium="image" caption="img6">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-24-at-06.10.51.jpeg</Item>
-        <Item medium="image" caption="img7">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-24-at-06.10.50-3.jpeg</Item>
-        <Item medium="image" caption="img8">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-24-at-06.10.49-4.jpeg</Item>
-        <Item medium="image" caption="img9">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-24-at-06.10.52.jpeg</Item>
-      </Media>
-      <Details>
-        <UsageType>Residential</UsageType>
-        <PropertyType>Residential / Apartment</PropertyType>
-        <Description><![CDATA[SALA COMERCIAL PARA ALUGAR – 31 m² em André Carlone ! Excelente oportunidade para você que procura um espaço comercial! Sala ampla e espaçosa, com 31 m², 1 banheiro, despensa e frente para a rua, proporcionando ótima visibilidade e fácil acesso. Ideal para escritório, consultório ou diversos tipos de atividades comerciais. Entre em contato e agende uma visita! RM/LU.]]></Description>
-        <ListPrice currency="BRL">1200</ListPrice>
-        <LivingArea unit="square metres">31</LivingArea>
-        <Bedrooms>2</Bedrooms>
-        <Bathrooms>1</Bathrooms>
-      </Details>
-      <Location displayAddress="Neighborhood">
-        <Country abbreviation="BR">Brasil</Country>
-        <State abbreviation="ES"><![CDATA[Espirito Santo]]></State>
-        <City><![CDATA[Serra]]></City>
-        <Neighborhood><![CDATA[André Carloni]]></Neighborhood>
-        <PostalCode>29160-000</PostalCode>
-      </Location>
-      <ContactInfo>
-        <Name>Casa Imobiliaria ES</Name>
-        <Email>contato@casaimobiliariaes.com.br</Email>
-        <Website>https://casaimobiliariaes.com.br</Website>
-        <Telephone>(27) 3070-4717</Telephone>
-      </ContactInfo>
-    </Listing>
-    <Listing>
-      <ListingID>LE-32569</ListingID>
-      <Title><![CDATA[Loja comercial para Locação em André Carlone! - LE]]></Title>
-      <TransactionType>For Sale</TransactionType>
-      <PublicationType>STANDARD</PublicationType>
-      <DetailViewUrl>https://casaimobiliariaes.com.br/ad/loja-comercial-para-locacao-em-andre-carlone/</DetailViewUrl>
-      <Media>
-        <Item medium="image" caption="img1" primary="true">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-24-at-06.10.50-4.jpeg</Item>
-        <Item medium="image" caption="img2">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-24-at-06.10.51-2-1.jpeg</Item>
-        <Item medium="image" caption="img3">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-24-at-06.10.51-4.jpeg</Item>
-        <Item medium="image" caption="img4">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-24-at-06.10.49-4-1.jpeg</Item>
-        <Item medium="image" caption="img5">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-24-at-06.10.51-3-1.jpeg</Item>
-        <Item medium="image" caption="img6">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-24-at-06.10.52-1.jpeg</Item>
-      </Media>
-      <Details>
-        <UsageType>Residential</UsageType>
-        <PropertyType>Residential / Apartment</PropertyType>
-        <Description><![CDATA[SALA COMERCIAL PARA ALUGAR – 29 m² em André Carlone &#8211; Serra &#8211; ES Excelente oportunidade para você que procura um espaço comercial! Sala ampla e espaçosa, com 29 m², 1 banheiro, despensa grande e frente para a rua, proporcionando ótima visibilidade e fácil acesso. Ideal para escritório, consultório ou diversos tipos de atividades comerciais. Entre em contato e agende uma visita! RM/LU.]]></Description>
-        <ListPrice currency="BRL">1100</ListPrice>
-        <LivingArea unit="square metres">29</LivingArea>
-      </Details>
-      <Location displayAddress="Neighborhood">
-        <Country abbreviation="BR">Brasil</Country>
-        <State abbreviation="ES"><![CDATA[Espirito Santo]]></State>
-        <City><![CDATA[Serra]]></City>
-        <Neighborhood><![CDATA[André Carloni]]></Neighborhood>
-        <PostalCode>29160-000</PostalCode>
-      </Location>
-      <ContactInfo>
-        <Name>Casa Imobiliaria ES</Name>
-        <Email>contato@casaimobiliariaes.com.br</Email>
-        <Website>https://casaimobiliariaes.com.br</Website>
-        <Telephone>(27) 3070-4717</Telephone>
-      </ContactInfo>
-    </Listing>
-    <Listing>
-      <ListingID>LE-32531</ListingID>
-      <Title><![CDATA[Lindo apartamento Térreo com quintal amplo e diferenciado! - LE]]></Title>
-      <TransactionType>For Sale</TransactionType>
-      <PublicationType>STANDARD</PublicationType>
-      <DetailViewUrl>https://casaimobiliariaes.com.br/ad/lindo-apartamento-terreo-com-quintal-amplo-e-diferenciado/</DetailViewUrl>
-      <Media>
-        <Item medium="image" caption="img1" primary="true">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-23-at-19.36.38-3.jpeg</Item>
-        <Item medium="image" caption="img2">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-23-at-19.36.39-2.jpeg</Item>
-        <Item medium="image" caption="img3">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-23-at-19.36.38-2.jpeg</Item>
-        <Item medium="image" caption="img4">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-23-at-19.36.38-4.jpeg</Item>
-        <Item medium="image" caption="img5">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-23-at-19.36.38.jpeg</Item>
-        <Item medium="image" caption="img6">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-23-at-19.36.38-1.jpeg</Item>
-        <Item medium="image" caption="img7">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-23-at-19.36.39-3.jpeg</Item>
-        <Item medium="image" caption="img8">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-23-at-19.36.39-1.jpeg</Item>
-        <Item medium="image" caption="img9">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-23-at-19.36.41-3.jpeg</Item>
-        <Item medium="image" caption="img10">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-23-at-19.36.41-2.jpeg</Item>
-        <Item medium="image" caption="img11">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-23-at-19.36.41.jpeg</Item>
-        <Item medium="image" caption="img12">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-23-at-19.36.41-1.jpeg</Item>
-        <Item medium="image" caption="img13">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-23-at-19.36.40-2.jpeg</Item>
-        <Item medium="image" caption="img14">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-23-at-19.36.40-1.jpeg</Item>
-        <Item medium="image" caption="img15">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-23-at-19.36.42.jpeg</Item>
-        <Item medium="image" caption="img16">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-23-at-19.36.39-4.jpeg</Item>
-        <Item medium="image" caption="img17">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-23-at-19.36.39.jpeg</Item>
-        <Item medium="image" caption="img18">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-09-22-at-13.18.15.jpeg</Item>
-        <Item medium="image" caption="img19">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-09-22-at-12.47.08.jpeg</Item>
-        <Item medium="image" caption="img20">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-09-22-at-12.47.09-2.jpeg</Item>
-      </Media>
-      <Details>
-        <UsageType>Residential</UsageType>
-        <PropertyType>Residential / Apartment</PropertyType>
-        <Description><![CDATA[LINDO APARTAMENTO TÉRREO COM QUINTAL AMPLO, REFORMADO E DIFERENCIADO NO CONDOMÍNIO TOP LIFE MALLORCA &#8211; SÃO DIOGO &#8211; SERRA -ES Se você procura espaço, conforto e exclusividade, este apartamento é uma excelente oportunidade! Características do imóvel: sol da manhã!! &#8211; 2 quartos mais 1 quarto de escritório; &#8211; 2 banheiros; &#8211; Cozinha totalmente ampliada, ampla e espaçosa com área de serviço separada; &#8211; Super quintal privativo, grande e com área verde; &#8211; Apartamento todo reformado; &#8211; Piso em porcelanato; &#8211; Rebaixamento em gesso; &#8211; Ambientes amplos e bem distribuídos. Condomínio com lazer completo: &#8211; Piscina; &#8211; Salão de festas; &#8211; Churrasqueira; &#8211; Portaria 24 horas. Um apartamento realmente diferenciado! Térreo, com um quintal enorme, muito espaço e uma área verde que proporciona conforto e qualidade de vida. Uma oportunidade para quem deseja morar com a sensação de ter uma casa, mas com a segurança e a comodidade de um condomínio! RM.]]></Description>
-        <ListPrice currency="BRL">630000</ListPrice>
-        <LivingArea unit="square metres">100</LivingArea>
-        <Bedrooms>2</Bedrooms>
-        <Bathrooms>2</Bathrooms>
-        <Garage type="Parking Space">1</Garage>
-      </Details>
-      <Location displayAddress="Neighborhood">
-        <Country abbreviation="BR">Brasil</Country>
-        <State abbreviation="ES"><![CDATA[Espirito Santo]]></State>
-        <City><![CDATA[Serra]]></City>
-        <Neighborhood><![CDATA[São Diogo I]]></Neighborhood>
-        <PostalCode>29160-000</PostalCode>
-      </Location>
-      <ContactInfo>
-        <Name>Casa Imobiliaria ES</Name>
-        <Email>contato@casaimobiliariaes.com.br</Email>
-        <Website>https://casaimobiliariaes.com.br</Website>
-        <Telephone>(27) 3070-4717</Telephone>
-      </ContactInfo>
-    </Listing>
-    <Listing>
       <ListingID>LE-32500</ListingID>
       <Title><![CDATA[CASA + PONTO COMERCIAL PROXIMO A AV PRINCIPAL - LE]]></Title>
       <TransactionType>For Sale</TransactionType>
@@ -538,7 +1000,7 @@
         <UsageType>Residential</UsageType>
         <PropertyType>Residential / Apartment</PropertyType>
         <Description><![CDATA[Sobre R$ 200.000,00 Está procurando um imóvel prático, bem iluminado e pronto para morar ou investir na serra, este apartamento no bairro Taquara I pode ser o seu próximo endereço. Os ambientes contam com boa ventilação e iluminação natural, distribuídos de forma funcional para o dia a dia. o que você encontra no imóvel: sala iluminada com janela ampla e ótima circulação cozinha prática com armários e área de serviço bem aproveitada 2 quartos com boa iluminação natural banheiro com box e acabamento funcional Valor da venda: R$ 200.000,00 . Ideal para quem quer fechar negócio com agilidade e ótimo custo-benefício. Entre em contato agora mesmo para agendar uma visita e garanta essa oportunidade antes que saia do mercado. MG Comodidades do Condomínio *Câmeras de segurança *Portaria 24h. *Salão de festas.]]></Description>
-        <ListPrice currency="BRL">200000</ListPrice>
+        <ListPrice currency="BRL">198000</ListPrice>
         <LivingArea unit="square metres">48</LivingArea>
         <Bedrooms>2</Bedrooms>
         <Bathrooms>1</Bathrooms>
@@ -677,57 +1139,6 @@
         <State abbreviation="ES"><![CDATA[Espirito Santo]]></State>
         <City><![CDATA[Fundão]]></City>
         <Neighborhood><![CDATA[Praia Grande]]></Neighborhood>
-        <PostalCode>29160-000</PostalCode>
-      </Location>
-      <ContactInfo>
-        <Name>Casa Imobiliaria ES</Name>
-        <Email>contato@casaimobiliariaes.com.br</Email>
-        <Website>https://casaimobiliariaes.com.br</Website>
-        <Telephone>(27) 3070-4717</Telephone>
-      </ContactInfo>
-    </Listing>
-    <Listing>
-      <ListingID>LE-32451</ListingID>
-      <Title><![CDATA[Apartamento TÉRREO 3Q sol da manhã &#8211; Colina de Laranjeiras! - LE]]></Title>
-      <TransactionType>For Sale</TransactionType>
-      <PublicationType>STANDARD</PublicationType>
-      <DetailViewUrl>https://casaimobiliariaes.com.br/ad/apartamento-terreo-3q-sol-da-manha-colina-de-laranjeiras/</DetailViewUrl>
-      <Media>
-        <Item medium="image" caption="img1" primary="true">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-11-14-at-15.40.31-3.jpeg</Item>
-        <Item medium="image" caption="img2">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-11-14-at-15.40.31.jpeg</Item>
-        <Item medium="image" caption="img3">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-11-14-at-15.40.31-1.jpeg</Item>
-        <Item medium="image" caption="img4">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-11-14-at-15.40.31-2.jpeg</Item>
-        <Item medium="image" caption="img5">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-11-14-at-15.40.31-4.jpeg</Item>
-        <Item medium="image" caption="img6">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-11-14-at-15.40.29.jpeg</Item>
-        <Item medium="image" caption="img7">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-11-14-at-15.40.30-1.jpeg</Item>
-        <Item medium="image" caption="img8">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-11-14-at-15.40.30.jpeg</Item>
-        <Item medium="image" caption="img9">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-11-14-at-15.40.30-2.jpeg</Item>
-        <Item medium="image" caption="img10">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-11-14-at-15.40.30-3.jpeg</Item>
-        <Item medium="image" caption="img11">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-11-14-at-15.40.30-4.jpeg</Item>
-        <Item medium="image" caption="img12">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-13-at-10.09.00-2-2.jpeg</Item>
-        <Item medium="image" caption="img13">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-13-at-10.09.00-5.jpeg</Item>
-        <Item medium="image" caption="img14">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-13-at-10.09.01-4.jpeg</Item>
-        <Item medium="image" caption="img15">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-13-at-10.09.02-4.jpeg</Item>
-        <Item medium="image" caption="img16">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-13-at-10.09.03-1-4.jpeg</Item>
-        <Item medium="image" caption="img17">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-13-at-10.09.03-2-2.jpeg</Item>
-        <Item medium="image" caption="img18">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-13-at-10.09.03-4.jpeg</Item>
-        <Item medium="image" caption="img19">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-13-at-10.09.04-1-3.jpeg</Item>
-        <Item medium="image" caption="img20">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-13-at-10.09.04-2-2.jpeg</Item>
-      </Media>
-      <Details>
-        <UsageType>Residential</UsageType>
-        <PropertyType>Residential / Apartment</PropertyType>
-        <Description><![CDATA[APARTAMENTO TÉRREO À VENDA – ILHA DE VITÓRIA | COLINA DE LARANJEIRAS – SERRA/ES Excelente oportunidade para você que busca conforto, praticidade e lazer completo para toda a família! Apartamento térreo, sol da manhã, muito bem ventilado e com ótima distribuição dos ambientes. Características do imóvel: &#8211; 3 quartos; &#8211; 1 banheiro; &#8211; Cozinha com espaço adicional, possibilitando a criação de uma lavanderia separada; &#8211; Piso laminado; &#8211; Rebaixamento em gesso; &#8211; Apartamento térreo; &#8211; Sol da manhã; &#8211; Ambiente bem ventilado. Condomínio com lazer completo: &#8211; Piscina; &#8211; Churrasqueira; &#8211; Salões de festas; &#8211; Brinquedoteca; &#8211; Sala de jogos; &#8211; Sauna; &#8211; Portaria 24 horas. Um condomínio pensado para proporcionar conforto, segurança e diversão para toda a família! RM. Venha conhecer e se encantar com essa oportunidade!]]></Description>
-        <ListPrice currency="BRL">450000</ListPrice>
-        <LivingArea unit="square metres">65</LivingArea>
-        <Bedrooms>3</Bedrooms>
-        <Bathrooms>1</Bathrooms>
-      </Details>
-      <Location displayAddress="Neighborhood">
-        <Country abbreviation="BR">Brasil</Country>
-        <State abbreviation="ES"><![CDATA[Espirito Santo]]></State>
-        <City><![CDATA[Serra]]></City>
-        <Neighborhood><![CDATA[Colina de Laranjeiras]]></Neighborhood>
         <PostalCode>29160-000</PostalCode>
       </Location>
       <ContactInfo>
@@ -2035,49 +2446,6 @@
       </ContactInfo>
     </Listing>
     <Listing>
-      <ListingID>LE-31274</ListingID>
-      <Title><![CDATA[Apartamento kitnet em Jardim Camburi! - LE]]></Title>
-      <TransactionType>For Sale</TransactionType>
-      <PublicationType>STANDARD</PublicationType>
-      <DetailViewUrl>https://casaimobiliariaes.com.br/ad/apartamento-kitnet-em-jardim-camburi/</DetailViewUrl>
-      <Media>
-        <Item medium="image" caption="img1" primary="true">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-04-at-07.03.09-2.jpeg</Item>
-        <Item medium="image" caption="img2">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-04-at-07.03.09.jpeg</Item>
-        <Item medium="image" caption="img3">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-04-at-07.03.10-1.jpeg</Item>
-        <Item medium="image" caption="img4">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-04-at-07.03.09-1.jpeg</Item>
-        <Item medium="image" caption="img5">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-04-at-07.03.09-3.jpeg</Item>
-        <Item medium="image" caption="img6">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-04-at-07.03.09-4.jpeg</Item>
-        <Item medium="image" caption="img7">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-04-at-07.03.08.jpeg</Item>
-        <Item medium="image" caption="img8">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-04-at-07.03.08-1.jpeg</Item>
-        <Item medium="image" caption="img9">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-04-at-07.03.08-2.jpeg</Item>
-        <Item medium="image" caption="img10">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-04-at-07.03.08-3.jpeg</Item>
-        <Item medium="image" caption="img11">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-04-at-07.03.10.jpeg</Item>
-      </Media>
-      <Details>
-        <UsageType>Residential</UsageType>
-        <PropertyType>Residential / Apartment</PropertyType>
-        <Description><![CDATA[KITNET À VENDA EM JARDIM CAMBURI – EXCELENTE OPORTUNIDADE! Ótima oportunidade para morar ou investir em Jardim Camburi! Imóvel localizado em rua super tranquila, em condomínio residencial, familiar e muito agradável. Características do imóvel: &#8211; 1 quarto &#8211; 1 sala &#8211; 1 cozinha &#8211; 1 banheiro &#8211; Varanda de frente para a rua &#8211; Sol da manhã &#8211; Super bem ventilado &#8211; 1 vaga de garagem coberta Localização privilegiada: Próximo ao Cartório de Jardim Camburi e ao Shopping Plaza, com fácil acesso a comércios e serviços. Valores: R$ 232.000,00 para pagamento à vista. R$ 250.000,00 caso envolva carro ou moto como parte do pagamento. Condomínio: R$ 150,00. ⚠️ Atenção: imóvel não aceita financiamento. Venda somente à vista. Entre em contato para mais informações e agende uma visita! RM.]]></Description>
-        <ListPrice currency="BRL">232000</ListPrice>
-        <LivingArea unit="square metres">39</LivingArea>
-        <Bedrooms>1</Bedrooms>
-        <Bathrooms>1</Bathrooms>
-        <Garage type="Parking Space">1</Garage>
-      </Details>
-      <Location displayAddress="Neighborhood">
-        <Country abbreviation="BR">Brasil</Country>
-        <State abbreviation="ES"><![CDATA[Espirito Santo]]></State>
-        <City><![CDATA[Vitória]]></City>
-        <Neighborhood><![CDATA[Jardim Camburi]]></Neighborhood>
-        <PostalCode>29160-000</PostalCode>
-      </Location>
-      <ContactInfo>
-        <Name>Casa Imobiliaria ES</Name>
-        <Email>contato@casaimobiliariaes.com.br</Email>
-        <Website>https://casaimobiliariaes.com.br</Website>
-        <Telephone>(27) 3070-4717</Telephone>
-      </ContactInfo>
-    </Listing>
-    <Listing>
       <ListingID>LE-31243</ListingID>
       <Title><![CDATA[OPORTUNIDADE 2 CASAS + PONTO COMERCIAL – PARQUE RES. LARANJEIRAS - LE]]></Title>
       <TransactionType>For Sale</TransactionType>
@@ -2382,7 +2750,7 @@
         <UsageType>Residential</UsageType>
         <PropertyType>Residential / Apartment</PropertyType>
         <Description><![CDATA[Sobre. More em um dos bairros mais desejados de Vitória, com conforto, segurança e qualidade de vida! Excelente oportunidade para morar ou investir, um dos bairros mais valorizados e completos de Vitória/ES, ideal para quem busca praticidade no dia a dia sem abrir mão do conforto e do lazer. Este apartamento de frente, localizado em andar alto e com privilegiado sol da manhã, reúne características muito desejadas por quem procura um imóvel diferenciado com área de 100m². Características do imóvel 3 quartos, sendo 1 suíte; Elevadores. Apartamento de frente; Sol da manhã. Varanda. 2 vagas de garagem soltas e cobertas. Lazer completo na cobertura Uma estrutura perfeita para aproveitar momentos especiais com a família e os amigos, sem precisar sair de casa: Piscina; Sauna; Academia; Salão de festas. Churrasqueira; Brinquedoteca. Segurança e comodidade Condomínio com excelente estrutura de lazer; Duas vagas de garagem independentes e cobertas. Localização: BENTO FERREIRA– Vitória/ES. Uma excelente oportunidade para quem deseja viver com conforto em uma das regiões mais procuradas da capital capixaba, com lazer completo, segurança e praticidade. Entre em contato e agende sua visita! Venha conhecer de perto essa oportunidade e descubra seu próximo endereço. MONTE CARLO CEP 29050680. MG/JH]]></Description>
-        <ListPrice currency="BRL">1361391</ListPrice>
+        <ListPrice currency="BRL">1402505</ListPrice>
         <LivingArea unit="square metres">100</LivingArea>
         <Bedrooms>3</Bedrooms>
         <Bathrooms>2</Bathrooms>
@@ -2433,7 +2801,7 @@
         <UsageType>Residential</UsageType>
         <PropertyType>Residential / Apartment</PropertyType>
         <Description><![CDATA[More em um dos bairros mais desejados de Vitória, com conforto, segurança e qualidade de vida! Excelente oportunidade para morar ou investir, um dos bairros mais valorizados e completos de Vitória/ES, ideal para quem busca praticidade no dia a dia sem abrir mão do conforto e do lazer. Este apartamento de frente, localizado em andar alto e com privilegiado sol da manhã, reúne características muito desejadas por quem procura um imóvel diferenciado com área de 117m². Características do imóvel 3 quartos, sendo 1 suíte; Elevadores. Apartamento de frente; Sol da manhã. Varanda. 2 vagas de garagem soltas e cobertas. Lazer completo na cobertura Uma estrutura perfeita para aproveitar momentos especiais com a família e os amigos, sem precisar sair de casa: Piscina; Sauna; Academia; Salão de festas. Churrasqueira; Brinquedoteca. Segurança e comodidade Condomínio com excelente estrutura de lazer; Duas vagas de garagem independentes e cobertas. Localização: BENTO FERREIRA– Vitória/ES. Uma excelente oportunidade para quem deseja viver com conforto em uma das regiões mais procuradas da capital capixaba, com lazer completo, segurança e praticidade. Entre em contato e agende sua visita! Venha conhecer de perto essa oportunidade e descubra seu próximo endereço. ED. MONTE CARLO. CEP. 29050-680 MG/JH]]></Description>
-        <ListPrice currency="BRL">1644456</ListPrice>
+        <ListPrice currency="BRL">1694119</ListPrice>
         <LivingArea unit="square metres">117</LivingArea>
         <Bedrooms>3</Bedrooms>
         <Bathrooms>2</Bathrooms>
@@ -2475,7 +2843,7 @@
         <UsageType>Residential</UsageType>
         <PropertyType>Residential / Apartment</PropertyType>
         <Description><![CDATA[More em um dos bairros mais desejados de Vitória/ES, com conforto, segurança e qualidade de vida! Este apartamento em Bento Ferreira, um dos bairros mais valorizados e completos da capital capixaba, é uma excelente oportunidade para quem busca praticidade no dia a dia sem abrir mão do conforto e do lazer. O imóvel conta com 2 quartos, todos com varanda, 70 m² de área útil e sol da manhã, proporcionando ambientes agradáveis, bem iluminados e ventilados. Dispõe ainda de 1 ou 2 vagas de garagem soltas e cobertas, oferecendo mais comodidade e praticidade. O condomínio possui lazer completo na cobertura, com piscina, sauna, academia, salão de festas e churrasqueira, uma estrutura ideal para aproveitar momentos especiais com a família e os amigos sem precisar sair de casa. Conta também com excelente estrutura de lazer, segurança e comodidade. Localizado em Bento Ferreira, Vitória/ES, o imóvel reúne características muito desejadas por quem procura um apartamento diferenciado para morar ou investir, em uma das regiões mais procuradas da cidade. Entre em contato e agende sua visita! Venha conhecer de perto essa oportunidade e descobrir seu próximo endereço. MG/JH ED. MONTE CARLO. CEP. 29050-680.]]></Description>
-        <ListPrice currency="BRL">990000</ListPrice>
+        <ListPrice currency="BRL">1020140</ListPrice>
         <LivingArea unit="square metres">70</LivingArea>
         <Bedrooms>2</Bedrooms>
         <Bathrooms>2</Bathrooms>
@@ -4326,54 +4694,6 @@
       </ContactInfo>
     </Listing>
     <Listing>
-      <ListingID>LE-29731</ListingID>
-      <Title><![CDATA[Linda Casa Duplex a 200m da Praia de Manguinhos! - LE]]></Title>
-      <TransactionType>For Sale</TransactionType>
-      <PublicationType>STANDARD</PublicationType>
-      <DetailViewUrl>https://casaimobiliariaes.com.br/ad/linda-casa-duplex-a-200m-da-praia-de-manguinhos/</DetailViewUrl>
-      <Media>
-        <Item medium="image" caption="img1" primary="true">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-01-at-16.53.47.jpeg</Item>
-        <Item medium="image" caption="img2">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-01-at-16.53.46.jpeg</Item>
-        <Item medium="image" caption="img3">https://casaimobiliariaes.com.br/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-12-at-19.35.39-3.jpeg</Item>
-        <Item medium="image" caption="img4">https://casaimobiliariaes.com.br/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-12-at-19.35.40-2.jpeg</Item>
-        <Item medium="image" caption="img5">https://casaimobiliariaes.com.br/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-12-at-19.35.40.jpeg</Item>
-        <Item medium="image" caption="img6">https://casaimobiliariaes.com.br/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-12-at-19.35.40-1.jpeg</Item>
-        <Item medium="image" caption="img7">https://casaimobiliariaes.com.br/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-12-at-19.35.41-1.jpeg</Item>
-        <Item medium="image" caption="img8">https://casaimobiliariaes.com.br/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-12-at-19.35.39-1.jpeg</Item>
-        <Item medium="image" caption="img9">https://casaimobiliariaes.com.br/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-12-at-19.35.39-2.jpeg</Item>
-        <Item medium="image" caption="img10">https://casaimobiliariaes.com.br/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-12-at-19.35.35.jpeg</Item>
-        <Item medium="image" caption="img11">https://casaimobiliariaes.com.br/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-12-at-19.35.39.jpeg</Item>
-        <Item medium="image" caption="img12">https://casaimobiliariaes.com.br/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-12-at-19.35.37.jpeg</Item>
-        <Item medium="image" caption="img13">https://casaimobiliariaes.com.br/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-12-at-19.35.37-2.jpeg</Item>
-        <Item medium="image" caption="img14">https://casaimobiliariaes.com.br/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-12-at-19.35.38-2.jpeg</Item>
-        <Item medium="image" caption="img15">https://casaimobiliariaes.com.br/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-12-at-19.35.38-3.jpeg</Item>
-        <Item medium="image" caption="img16">https://casaimobiliariaes.com.br/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-12-at-19.35.36.jpeg</Item>
-      </Media>
-      <Details>
-        <UsageType>Residential</UsageType>
-        <PropertyType>Residential / Home</PropertyType>
-        <Description><![CDATA[CASA A 200 METROS DA PRAIA – MANGUINHOS Excelente oportunidade! Linda casa em uma das melhores localizações de Manguinhos, a apenas 200 metros da praia, em uma região privilegiada. O imóvel possui 300 m² de área construída, em um terreno de 420 m², com excelente iluminação natural, recebendo 100% do sol da manhã. Características do imóvel: &#8211; 04 quartos, sendo 01 suíte; &#8211; Ampla sala; &#8211; Cozinha espaçosa; &#8211; Área de serviço; &#8211; Quarto e banheiro no térreo, projetados para atender pessoas com necessidades especiais; &#8211; Pé-direito alto; &#8211; Ambientes muito ventilados; &#8211; Acabamentos em madeira nobre Peroba-Mica; &#8211; Garagem para mais de 06 veículos; &#8211; Cerca elétrica e câmeras de segurança. Diferenciais: Casa projetada por arquitetos e engenheiros de primeira linha, com excelente projeto arquitetônico, conforto e funcionalidade. Existe a opção de venda com os móveis, em sua maioria da Tok Stok. Documentação em dia, apta para financiamento bancário. Construção concluída em janeiro de 2006. Uma casa especial, que reúne localização privilegiada, conforto, segurança e proximidade com o mar! CEP: 29173-037 RM/JBL.]]></Description>
-        <ListPrice currency="BRL">2400000</ListPrice>
-        <LivingArea unit="square metres">420</LivingArea>
-        <Bedrooms>4</Bedrooms>
-        <Bathrooms>2</Bathrooms>
-        <Garage type="Parking Space">6</Garage>
-      </Details>
-      <Location displayAddress="Neighborhood">
-        <Country abbreviation="BR">Brasil</Country>
-        <State abbreviation="ES"><![CDATA[Espirito Santo]]></State>
-        <City><![CDATA[Serra]]></City>
-        <Neighborhood><![CDATA[Manguinhos]]></Neighborhood>
-        <PostalCode>29160-000</PostalCode>
-      </Location>
-      <ContactInfo>
-        <Name>Casa Imobiliaria ES</Name>
-        <Email>contato@casaimobiliariaes.com.br</Email>
-        <Website>https://casaimobiliariaes.com.br</Website>
-        <Telephone>(27) 3070-4717</Telephone>
-      </ContactInfo>
-    </Listing>
-    <Listing>
       <ListingID>LE-29621</ListingID>
       <Title><![CDATA[Galpão na BR-101 com 2 docas e pátio de manobra para locação - LE]]></Title>
       <TransactionType>For Sale</TransactionType>
@@ -4478,8 +4798,8 @@
       <Details>
         <UsageType>Residential</UsageType>
         <PropertyType>Residential / Apartment</PropertyType>
-        <Description><![CDATA[Sobre Excelente apartamento mobiliado com 3 quartos 2 banheiros sendo um social um de serviço, para locação em Castelândia, Serra – ES Se procura espaço, conforto e uma excelente localização para a sua família, esta é a oportunidade ideal! Este fantástico apto que se destaca-se pelas divisões, bem distribuídos e por uma excelente área exterior. Características do Imóvel: 3 Quartos amplos e bem arejados Sala de estar acolhedora para momentos em família Cozinha com bom espaço para refeições Banheiro social Área de serviço. Aluguel: R$ 2.000,00, mais o condominio R$ 500.00 IPTU: R$ 200,00 (Média) Disposto a negociações. Garantias aceitas para locação pela imobiliária: caução no valor equivalente a 3 (três) meses de aluguel ou seguro fiança . Localizada num bairro residencial tranquilo, com comércio local próximo, escolas e fácil acesso aos transportes públicos da região da Serra. MG Comodidades do Imóvel Área de serviço. Cozinha. Portaria. Salão de festa. Churrasqueira. Excelente localização, próximo a: Farmácias; • Supermercados; • Shopping; • Escolas; • Fácil acesso aos principais serviços e comércios da região. Agende sua visita e venha conhecer seu novo lar!]]></Description>
-        <ListPrice currency="BRL">2000</ListPrice>
+        <Description><![CDATA[Excelente apartamento mobiliado com 3 quartos 2 banheiros sendo um social um de serviço, para locação em Castelândia, Serra – ES Se procura espaço, conforto e uma excelente localização para a sua família, esta é a oportunidade ideal! Este fantástico apto que se destaca-se pelas divisões, bem distribuídos e por uma excelente área exterior. Características do Imóvel: 3 Quartos amplos e bem arejados Sala de estar acolhedora para momentos em família Cozinha com bom espaço para refeições Banheiro social Área de serviço. Aluguel: R$ 1.900,00 mais o condominio R$ 500.00 IPTU: R$ 200,00 (Média) Disposto a negociações. Garantias aceitas para locação pela imobiliária: caução no valor equivalente a 3 (três) meses de aluguel ou seguro fiança . Localizada num bairro residencial tranquilo, com comércio local próximo, escolas e fácil acesso aos transportes públicos da região da Serra. MG Comodidades do Imóvel Área de serviço. Cozinha. Portaria. Salão de festa. Churrasqueira. Excelente localização, próximo a: Farmácias; • Supermercados; • Shopping; • Escolas; • Fácil acesso aos principais serviços e comércios da região. Agende sua visita e venha conhecer seu novo lar!]]></Description>
+        <ListPrice currency="BRL">1900</ListPrice>
         <LivingArea unit="square metres">65</LivingArea>
         <Bedrooms>3</Bedrooms>
         <Bathrooms>1</Bathrooms>
@@ -4525,58 +4845,6 @@
         <State abbreviation="ES"><![CDATA[Espirito Santo]]></State>
         <City><![CDATA[Serra]]></City>
         <Neighborhood><![CDATA[São Francisco]]></Neighborhood>
-        <PostalCode>29160-000</PostalCode>
-      </Location>
-      <ContactInfo>
-        <Name>Casa Imobiliaria ES</Name>
-        <Email>contato@casaimobiliariaes.com.br</Email>
-        <Website>https://casaimobiliariaes.com.br</Website>
-        <Telephone>(27) 3070-4717</Telephone>
-      </ContactInfo>
-    </Listing>
-    <Listing>
-      <ListingID>LE-29565</ListingID>
-      <Title><![CDATA[Casa Duplex vista mar à venda em Manguinhos!! - LE]]></Title>
-      <TransactionType>For Sale</TransactionType>
-      <PublicationType>STANDARD</PublicationType>
-      <DetailViewUrl>https://casaimobiliariaes.com.br/ad/casa-duplex-vista-mar-a-venda-em-manguinhos/</DetailViewUrl>
-      <Media>
-        <Item medium="image" caption="img1" primary="true">https://casaimobiliariaes.com.br/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-11-at-19.06.34-1.jpeg</Item>
-        <Item medium="image" caption="img2">https://casaimobiliariaes.com.br/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-11-at-19.06.37-1.jpeg</Item>
-        <Item medium="image" caption="img3">https://casaimobiliariaes.com.br/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-11-at-19.06.37-2.jpeg</Item>
-        <Item medium="image" caption="img4">https://casaimobiliariaes.com.br/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-11-at-19.06.44.jpeg</Item>
-        <Item medium="image" caption="img5">https://casaimobiliariaes.com.br/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-11-at-19.06.39-2.jpeg</Item>
-        <Item medium="image" caption="img6">https://casaimobiliariaes.com.br/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-11-at-19.06.45.jpeg</Item>
-        <Item medium="image" caption="img7">https://casaimobiliariaes.com.br/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-11-at-19.06.51-2.jpeg</Item>
-        <Item medium="image" caption="img8">https://casaimobiliariaes.com.br/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-11-at-19.06.40-2.jpeg</Item>
-        <Item medium="image" caption="img9">https://casaimobiliariaes.com.br/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-11-at-19.06.50-1.jpeg</Item>
-        <Item medium="image" caption="img10">https://casaimobiliariaes.com.br/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-11-at-19.06.55-4.jpeg</Item>
-        <Item medium="image" caption="img11">https://casaimobiliariaes.com.br/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-11-at-19.06.54-3.jpeg</Item>
-        <Item medium="image" caption="img12">https://casaimobiliariaes.com.br/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-11-at-19.06.53.jpeg</Item>
-        <Item medium="image" caption="img13">https://casaimobiliariaes.com.br/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-11-at-19.06.52.jpeg</Item>
-        <Item medium="image" caption="img14">https://casaimobiliariaes.com.br/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-11-at-19.07.03.jpeg</Item>
-        <Item medium="image" caption="img15">https://casaimobiliariaes.com.br/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-11-at-19.07.01-1-1.jpeg</Item>
-        <Item medium="image" caption="img16">https://casaimobiliariaes.com.br/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-11-at-19.07.01.jpeg</Item>
-        <Item medium="image" caption="img17">https://casaimobiliariaes.com.br/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-11-at-20.02.25.jpeg</Item>
-        <Item medium="image" caption="img18">https://casaimobiliariaes.com.br/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-11-at-19.07.06.jpeg</Item>
-        <Item medium="image" caption="img19">https://casaimobiliariaes.com.br/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-11-at-19.06.42.jpeg</Item>
-        <Item medium="image" caption="img20">https://casaimobiliariaes.com.br/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-11-at-19.06.44-2.jpeg</Item>
-      </Media>
-      <Details>
-        <UsageType>Residential</UsageType>
-        <PropertyType>Residential / Home</PropertyType>
-        <Description><![CDATA[Excelente Casa Duplex Vista Mar em Manguinhos !! Imóvel com terreno de 420 m² e área construída de 375 m², oferecendo amplo espaço e conforto. A casa conta com: &#8211; 07 quartos, sendo 01 suíte; &#8211; 03 banheiros; &#8211; 02 cozinhas; &#8211; 01 sala; &#8211; 04 varandas; &#8211; Edícula contendo : Quarto, banheiro, cozinha e área de serviço, totalmente independente. &#8211; Linda e ampla área gourmet na parte dos fundos; &#8211; Garagem com capacidade para 04 carros. Um imóvel espaçoso, ideal para quem busca conforto, praticidade e ambientes amplos para toda a família! CEP : 29173-037 RM/JBL.]]></Description>
-        <ListPrice currency="BRL">1460000</ListPrice>
-        <LivingArea unit="square metres">420</LivingArea>
-        <Bedrooms>7</Bedrooms>
-        <Bathrooms>3</Bathrooms>
-        <Garage type="Parking Space">4</Garage>
-      </Details>
-      <Location displayAddress="Neighborhood">
-        <Country abbreviation="BR">Brasil</Country>
-        <State abbreviation="ES"><![CDATA[Espirito Santo]]></State>
-        <City><![CDATA[Serra]]></City>
-        <Neighborhood><![CDATA[Manguinhos]]></Neighborhood>
         <PostalCode>29160-000</PostalCode>
       </Location>
       <ContactInfo>
@@ -5270,38 +5538,6 @@
         <State abbreviation="ES"><![CDATA[Espirito Santo]]></State>
         <City><![CDATA[Serra]]></City>
         <Neighborhood><![CDATA[Morada de Laranjeiras]]></Neighborhood>
-        <PostalCode>29160-000</PostalCode>
-      </Location>
-      <ContactInfo>
-        <Name>Casa Imobiliaria ES</Name>
-        <Email>contato@casaimobiliariaes.com.br</Email>
-        <Website>https://casaimobiliariaes.com.br</Website>
-        <Telephone>(27) 3070-4717</Telephone>
-      </ContactInfo>
-    </Listing>
-    <Listing>
-      <ListingID>LE-28862</ListingID>
-      <Title><![CDATA[LOTE À VENDA EM MANGUINHOS – SERRA/ES - LE]]></Title>
-      <TransactionType>For Sale</TransactionType>
-      <PublicationType>STANDARD</PublicationType>
-      <DetailViewUrl>https://casaimobiliariaes.com.br/ad/lote-a-venda-em-manguinhos-serra-es-2/</DetailViewUrl>
-      <Media>
-        <Item medium="image" caption="img1" primary="true">https://casaimobiliariaes.com.br/wp-content/uploads/2026/11/93efee10-f163-42c0-a1bf-f51d49c46b8a.jpg</Item>
-        <Item medium="image" caption="img2">https://casaimobiliariaes.com.br/wp-content/uploads/2026/11/652f75ab-1ebd-4afe-8236-1e4a1ece916f.jpg</Item>
-        <Item medium="image" caption="img3">https://casaimobiliariaes.com.br/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-04-at-14.06.58-1.jpeg</Item>
-      </Media>
-      <Details>
-        <UsageType>Residential</UsageType>
-        <PropertyType>Residential / Land Lot</PropertyType>
-        <Description><![CDATA[LOTE À VENDA EM MANGUINHOS – SERRA/ES Excelente oportunidade de investimento em Manguinhos, uma das regiões mais desejadas do litoral capixaba! Lote com 300 m², localizado em rua principal, com duas frentes e acesso por uma ótima rua lateral. Uma localização estratégica que oferece praticidade, visibilidade e versatilidade para diferentes projetos. Ideal para construção residencial ou para quem busca investir em uma região com grande potencial de valorização. Destaques do imóvel: Área total de 300 m² Localização em rua principal Duas frentes Potencial para projetos residenciais Localização privilegiada em Manguinhos, Serra – ES Valor de venda: R$ 650.000,00 Uma excelente oportunidade para construir ou investir no litoral capixaba! Entre em contato para mais informações e agende uma visita. PA]]></Description>
-        <ListPrice currency="BRL">650000</ListPrice>
-        <LivingArea unit="square metres">300</LivingArea>
-      </Details>
-      <Location displayAddress="Neighborhood">
-        <Country abbreviation="BR">Brasil</Country>
-        <State abbreviation="ES"><![CDATA[Espirito Santo]]></State>
-        <City><![CDATA[Serra]]></City>
-        <Neighborhood><![CDATA[Manguinhos]]></Neighborhood>
         <PostalCode>29160-000</PostalCode>
       </Location>
       <ContactInfo>
