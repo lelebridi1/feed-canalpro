@@ -6,10 +6,59 @@
     <Provider>Casa Imobiliaria ES</Provider>
     <Email>contato@casaimobiliariaes.com.br</Email>
     <ContactName>Casa Imobiliaria ES</ContactName>
-    <PublishDate>2026-12-31T13:56:34</PublishDate>
+    <PublishDate>2027-01-01T14:34:02</PublishDate>
     <Telephone>(27) 3070-4717</Telephone>
   </Header>
   <Listings>
+    <Listing>
+      <ListingID>LE-33046</ListingID>
+      <Title><![CDATA[Apartamento 3 quartos, 1 suíte na quadra do mar da Praia de Itaparica - LE]]></Title>
+      <TransactionType>For Sale</TransactionType>
+      <PublicationType>STANDARD</PublicationType>
+      <DetailViewUrl>https://casaimobiliariaes.com.br/ad/apartamento-3-quartos-1-suite-na-quadra-do-mar-da-praia-de-itaparica/</DetailViewUrl>
+      <Media>
+        <Item medium="image" caption="img1" primary="true">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-29-at-12.33.37-2.jpeg</Item>
+        <Item medium="image" caption="img2">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-29-at-12.33.38.jpeg</Item>
+        <Item medium="image" caption="img3">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-29-at-12.33.41.jpeg</Item>
+        <Item medium="image" caption="img4">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-29-at-12.33.37-5.jpeg</Item>
+        <Item medium="image" caption="img5">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-29-at-12.33.39.jpeg</Item>
+        <Item medium="image" caption="img6">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-29-at-12.33.37-3.jpeg</Item>
+        <Item medium="image" caption="img7">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-29-at-12.33.39-2.jpeg</Item>
+        <Item medium="image" caption="img8">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-29-at-12.33.40-3.jpeg</Item>
+        <Item medium="image" caption="img9">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-29-at-12.33.38-1.jpeg</Item>
+        <Item medium="image" caption="img10">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-29-at-12.33.37-1.jpeg</Item>
+        <Item medium="image" caption="img11">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-29-at-12.33.40.jpeg</Item>
+        <Item medium="image" caption="img12">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-29-at-12.33.37.jpeg</Item>
+        <Item medium="image" caption="img13">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-29-at-12.33.41-2.jpeg</Item>
+        <Item medium="image" caption="img14">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-29-at-12.33.41-1.jpeg</Item>
+        <Item medium="image" caption="img15">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-29-at-12.33.40-2.jpeg</Item>
+        <Item medium="image" caption="img16">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-29-at-12.33.37-4.jpeg</Item>
+        <Item medium="image" caption="img17">https://casaimobiliariaes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-29-at-12.33.39-1.jpeg</Item>
+      </Media>
+      <Details>
+        <UsageType>Residential</UsageType>
+        <PropertyType>Residential / Apartment</PropertyType>
+        <Description><![CDATA[Se você procura morar a poucos passos da praia em Vila Velha sem abrir mão de uma planta ampla e conforto térmico, este apartamento no Ed. Europa Tower reúne os atributos que mais pesam na decisão de compra. Situado em um condomínio na quadra do mar da Praia de Itaparica — onde parte das unidades disputa a fachada frontal —, este imóvel em andar alto oferece vista lateral para o mar associada a sol da manhã e ventilação cruzada . Na prática, são ambientes iluminados logo cedo, circulação real de ar e melhor desempenho no dia a dia ao longo de todo o ano. Com 123 m² de área privativa, a distribuição acomoda 3 quartos, sendo 1 suíte e 2 varandas , equilibrando convivência, privacidade e espaços abertos para aproveitar a brisa. Condomínio e lazer: Piscinas (adulto e infantil), sauna e áreas de convivência/gourmet com churrasqueira Salão de festas, salão de jogos, brinquedoteca e playground Academia, quadra poliesportiva, bicicletário e espaços de apoio (sujeitos à confirmação de itens ativos e regras do condomínio) Acesso estruturado e proximidade imediata com o calçadão, ciclovia, comércio, serviços e vias de acesso da região Ficha técnica: Empreendimento: Ed. Europa Tower — Praia de Itaparica, Vila Velha/ES Área privativa: 123 m² Dormitórios: 3 quartos (1 suíte) Varandas: 2 Posição / Orientação: Andar alto, vista lateral para o mar, sol da manhã e ventilação cruzada Vagas de garagem: 2 vagas de garagem soltas e cobertas Condomínio: R$700,00 IPTU: R$1.900,00 Agende já uma visita para conferir esse impecável apartamento. LU/BOM]]></Description>
+        <ListPrice currency="BRL">1650000</ListPrice>
+        <LivingArea unit="square metres">123</LivingArea>
+        <Bedrooms>3</Bedrooms>
+        <Bathrooms>1</Bathrooms>
+        <Garage type="Parking Space">2</Garage>
+      </Details>
+      <Location displayAddress="Neighborhood">
+        <Country abbreviation="BR">Brasil</Country>
+        <State abbreviation="ES"><![CDATA[Espirito Santo]]></State>
+        <City><![CDATA[Vila Velha]]></City>
+        <Neighborhood><![CDATA[Praia de Itaparica]]></Neighborhood>
+        <PostalCode>29100-000</PostalCode>
+      </Location>
+      <ContactInfo>
+        <Name>Casa Imobiliaria ES</Name>
+        <Email>contato@casaimobiliariaes.com.br</Email>
+        <Website>https://casaimobiliariaes.com.br</Website>
+        <Telephone>(27) 3070-4717</Telephone>
+      </ContactInfo>
+    </Listing>
     <Listing>
       <ListingID>LE-32764</ListingID>
       <Title><![CDATA[Loja Comercial para Locação em André Carloni - LE]]></Title>
